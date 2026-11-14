@@ -195,15 +195,40 @@ Settings are `DIGM_*` environment variables. They are commented near the top of 
 ## Repository layout
 
 ```
-docs/overview.svg      the diagram at the top of this page
+digm/                    the library
+  config.py              DIGMConfig: every knob in one place
+  scoring.py             query-free per-head scores (KeyDiff-style cosine, norms)
+  selection.py           which tokens to keep: budgets, sinks, recency, question, per-head top-k
+  compaction.py          copy kept K/V into the first slots of a request's own blocks
+  vllm_integration.py    DIGMvLLM: block freeing, RoPE offset, preemption restore inside vLLM
+benchmarks/
+  stage1.py              correctness + RULER accuracy (identity / permutation checks)
+  throughput.py          many requests at once: Full KV vs DIGM
+tests/
+  test_cpu_equivalence.py   no GPU needed: library == paper script on random KV
+  run_equivalence.sh        on a GPU: library and paper script give identical stage-1 results
 paper_artifact/
-  digm_vllm_v18.py     the script behind the paper's serving results (system + benchmarks in one file)
-  run_lab_tue.sh       governor vs trigger vs sensitivity-aware governor; LongBench serving
-  run_lab_wed.sh       sensitivity-aware governor with a 25% floor (final policy); more seeds
-  results/             raw summaries from those two scripts
+  digm_vllm_v18.py       the exact script behind the paper's numbers (kept unchanged)
+  run_lab_tue.sh, run_lab_wed.sh, results/
+docs/overview.svg
 ```
 
-`digm_vllm_v18.py` is one file on purpose: it is the exact code that produced the numbers.
+The paper's numbers come from `paper_artifact/digm_vllm_v18.py`, kept unchanged so they can be reproduced exactly. The `digm/` library gives the same results (checked by `tests/`) and is the code to build on. Stress, long-prompt, LongBench and serving benchmarks and the governor still live in the paper script for now.
+
+### Using the library
+
+```python
+import os; os.environ["VLLM_ENABLE_V1_MULTIPROCESSING"] = "0"
+from vllm import LLM, SamplingParams
+from digm import DIGMConfig, DIGMvLLM
+
+llm = LLM("AMead10/Llama-3.2-3B-Instruct-AWQ", enable_prefix_caching=False, enforce_eager=True, async_scheduling=False)
+digm = DIGMvLLM(llm, DIGMConfig(keep=0.25, sel="head:cos"), num_kv_heads=8, head_dim=128)
+
+# after a request's prompt is prefilled (see benchmarks/stage1.py for the full loop):
+#   keep = digm.select_keep(rid, n_ctx, n)   # n_ctx = context length, n = prompt length
+#   digm.evict(rid, keep, n)                 # frees ~75% of its KV blocks back to vLLM
+```
 
 ## Try it on your hardware
 
@@ -224,8 +249,8 @@ Run the quick check and the "any GPU" serving command, then open an issue using 
 
 ## Roadmap
 
-- Split the script into a small library (core, benchmark, scoring).
-- Port to the current vLLM release.
+- Move the remaining benchmarks and the governor into the library.
+- A vLLM plugin built on vLLM's block-eviction API (PR #53871).
 - Larger models and multi-GPU.
 
 ## Contributing
