@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use DIGM, please cite it as below."
+title: "DIGM: Dynamic Importance-Gated Memory for KV-cache eviction in vLLM"
+type: software
+authors:
+  - given-names: "Sai Jathin"
+    family-names: "Bhupalam"
+    affiliation: "M S Ramaiah Institute of Technology, Bengaluru"
+  - given-names: "Naveen"
+    family-names: "N C"
+    affiliation: "M S Ramaiah Institute of Technology, Bengaluru"
+repository-code: "https://github.com/bhupalamjathin-svg/DIGM"
+license: Apache-2.0

@@ -26,11 +26,8 @@ Before you open a pull request:
 
 By opening a pull request you agree that:
 
-- your contribution is licensed under this repository's licence (see `LICENSE.md`), and
-- the maintainers may also release it under a different licence later, for example Apache-2.0.
+- your contribution is licensed under the Apache License 2.0 (see `LICENSE`).
 
-The method is covered by a pending patent (see the README).
+## Collaboration
 
-## Commercial use and collaboration
-
-Open an issue titled "Commercial use" or "Collaboration" and the authors will get back to you.
+Open an issue titled "Collaboration" and the authors will get back to you.

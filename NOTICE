@@ -1,0 +1,5 @@
+DIGM (Dynamic Importance-Gated Memory)
+Copyright 2026 Sai Jathin Bhupalam and Naveen N C
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is built to run on vLLM (https://github.com/vllm-project/vllm), which is also licensed under Apache-2.0.

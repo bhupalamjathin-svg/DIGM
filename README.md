@@ -5,8 +5,7 @@ KV-cache eviction for LLM serving, built on vLLM</p>
 <p align="center">
 <img alt="vLLM 0.30.0 | 0.33.0" src="https://img.shields.io/badge/vLLM-0.30.0%20%7C%200.33.0-blue">
 <img alt="status: research prototype" src="https://img.shields.io/badge/status-research%20prototype-orange">
-<img alt="patent pending" src="https://img.shields.io/badge/patent-pending-lightgrey">
-<img alt="licence: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-green">
+<img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue">
 </p>
 
 <p align="center">
@@ -259,15 +258,11 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for
 
 ## Citation
 
-Will be added with the preprint.
+See [CITATION.cff](CITATION.cff), or use GitHub's "Cite this repository" button. The preprint link will be added here.
 
-## Patent and licence
+## Licence
 
-Patent pending: Indian Patent Application No. 202641128952.
-
-Licence: [PolyForm Noncommercial 1.0.0](LICENSE.md). You may use, change and share this code for research, study and other non-commercial purposes. For commercial use, please open an issue to contact the authors.
-
-Required Notice: Copyright (c) 2026 Sai Jathin Bhupalam and Naveen N C
+[Apache License 2.0](LICENSE). Copyright 2026 Sai Jathin Bhupalam and Naveen N C (see [NOTICE](NOTICE)).
 
 ## Acknowledgements
 
