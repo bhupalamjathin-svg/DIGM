@@ -82,7 +82,19 @@ def demo(args) -> int:
 
     from . import DIGMConfig, DIGMRunner, GovernorConfig, make_llm
 
-    llm = make_llm(args.model, max_model_len=args.max_model_len, gpu_memory_utilization=args.gpu_util,
+    max_len = args.max_model_len
+    if args.pool_blocks:
+        # vLLM refuses to start if one max-length request can't fit in the pool, so cap the length to the pool
+        # (one block of headroom). RULER prompts are ~ctx tokens, so this only needs to cover ctx + gen.
+        cap = (args.pool_blocks - 1) * 16
+        if cap < args.ctx + args.gen + 256:
+            print(f"--pool-blocks {args.pool_blocks} is too small for {args.ctx}-token prompts; "
+                  f"use at least {(args.ctx + args.gen + 256) // 16 + 2}.")
+            return 2
+        if cap < max_len:
+            print(f"KV pool limited to {args.pool_blocks} blocks: capping max_model_len {max_len} -> {cap}")
+            max_len = cap
+    llm = make_llm(args.model, max_model_len=max_len, gpu_memory_utilization=args.gpu_util,
                    enforce_eager=True, num_gpu_blocks_override=args.pool_blocks)
     tok = llm.get_tokenizer()
     ds = load_dataset("simonjegou/ruler", str(args.ctx))["test"]
