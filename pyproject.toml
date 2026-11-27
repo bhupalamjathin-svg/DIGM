@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "digm-vllm"
-version = "0.2.0"
+version = "0.3.0"
 description = "Training-free KV-cache eviction inside vLLM (research prototype)"
 readme = "README.md"
 license = "Apache-2.0"
@@ -28,6 +28,9 @@ classifiers = [
 
 [project.optional-dependencies]
 benchmarks = ["datasets", "transformers"]
+
+[project.scripts]
+digm = "digm.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/bhupalamjathin-svg/DIGM"

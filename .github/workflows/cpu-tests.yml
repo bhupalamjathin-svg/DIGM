@@ -1,0 +1,24 @@
+name: CPU tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install torch (CPU) and the digm package without vLLM
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --no-deps -e .
+      - name: digm check
+        run: digm check
+      - name: Selection and compaction match the paper script
+        run: python tests/test_cpu_equivalence.py
+      - name: Governor matches the paper script
+        run: python tests/test_governor.py

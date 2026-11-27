@@ -6,6 +6,8 @@ KV-cache eviction for LLM serving, built on vLLM</p>
 <img alt="vLLM 0.30.0 | 0.33.0" src="https://img.shields.io/badge/vLLM-0.30.0%20%7C%200.33.0-blue">
 <img alt="status: research prototype" src="https://img.shields.io/badge/status-research%20prototype-orange">
 <img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue">
+<a href="https://pypi.org/project/digm-vllm/"><img alt="PyPI" src="https://img.shields.io/pypi/v/digm-vllm"></a>
+<a href="https://pepy.tech/projects/digm-vllm"><img alt="downloads" src="https://static.pepy.tech/badge/digm-vllm"></a>
 </p>
 
 <p align="center">
@@ -114,11 +116,39 @@ python3 -m venv ~/vllm_env && source ~/vllm_env/bin/activate
 pip install -r requirements.txt
 ```
 
-To use only the `digm` library (scoring, selection, compaction, vLLM integration) in your own code, install it from PyPI instead:
+### Try it in five minutes
 
 ```bash
-pip install digm-vllm
+pip install "digm-vllm[benchmarks]"   # installs vLLM too; use a fresh environment
+digm check                            # CPU self-test, no GPU needed
+digm demo --n 16                      # GPU: Full KV vs DIGM on 16 RULER prompts with Llama-3.2-3B (AWQ)
+digm demo --n 32 --pool-blocks 400    # emulate a small GPU so the memory governor has work to do
 ```
+
+`digm demo` prints accuracy, the fraction of context kept and the time per mode, and checks that evicting with
+"keep everything" reproduces Full KV exactly. If you run it, please share the output in a
+[Results on my hardware](https://github.com/bhupalamjathin-svg/DIGM/issues/new?template=results-on-my-hardware.md) issue,
+whether it works or not.
+
+Use it from Python:
+
+```python
+import digm
+from vllm import SamplingParams
+
+llm = digm.make_llm("Qwen/Qwen2.5-3B-Instruct-AWQ", max_model_len=8192)
+runner = digm.DIGMRunner(llm, digm.DIGMConfig(keep=0.25), mode="elastic")   # or "static", "full"
+outs = runner.generate(prompts, SamplingParams(max_tokens=64, temperature=0))
+print(outs[0]["text"], outs[0]["kept"])
+```
+
+`mode="static"` keeps `keep` of each prompt's context right after prefill (the paper's DIGM); `mode="elastic"`
+evicts nothing until the KV pool runs short, then shrinks running requests (the memory governor). The last 64
+tokens of each prompt (the question) are always kept; pass `n_ctx=[...]` for an exact context/question split.
+
+Hardware: tested on RTX 4070 and RTX 4080 with vLLM 0.30 and 0.33. GPUs where vLLM uses Triton attention
+instead of FlashAttention (for example Colab's T4) store the KV cache in a different layout that DIGM does
+not support yet.
 
 Models and datasets download from Hugging Face on first run (`simonjegou/ruler`, `Xnhyacinth/LongBench`).
 

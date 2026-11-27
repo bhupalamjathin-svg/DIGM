@@ -12,11 +12,13 @@ Tested with vLLM 0.30.0, 0.33.0 and the PR #53871 branch. It touches vLLM intern
 untested versions may break. Create the LLM with enable_prefix_caching=False and
 VLLM_ENABLE_V1_MULTIPROCESSING=0.
 """
+from dataclasses import replace
+
 import torch
 
 from .config import DIGMConfig
 from .compaction import slots_of, compact
-from .selection import select_keep as _select_keep
+from .selection import perhead_scores as _perhead_scores, select_keep as _select_keep
 
 
 def relax_kv_memory_check():
@@ -106,6 +108,12 @@ class DIGMvLLM:
 
     def select_keep(self, rid, n_ctx, n):
         return _select_keep(self.cfg, self.ctx_kv_fn(rid, n_ctx), n_ctx, n, self.L, self.H, self.D, self.dev)
+
+    def scores(self, rid, n_ctx):
+        """(L, H, n_ctx) per-head scores of a request's first n_ctx tokens, stored in half precision like the
+        paper script (only for sel="head:<kind>")."""
+        S = _perhead_scores(self.cfg, self.ctx_kv_fn(rid, n_ctx), self.L, self.D)
+        return S if self.cfg.head_sinks else S.half()
 
     def release(self, rid):
         """Call when a request finishes: its worker slot's offset goes back to 0."""
@@ -222,3 +230,38 @@ class DIGMvLLM:
         self.offset[idx] += d
         self.evicted[rid]["idx"] = idx
         return d
+
+    # ---------------- shrinking a running request (used by the governor) ----------------
+    @torch.no_grad()
+    def shrink(self, rid, m, new_kc, cache_scores=True):
+        """Cut a RUNNING request's context from m["kc"] to new_kc kept tokens. Question tokens and generated
+        tokens are kept, and positions stay original (the offset grows). With sel="head:<kind>" and
+        cache_scores, the request is scored once and later shrinks reuse the scores (m["S"]).
+        m needs n (prompt tokens), n_ctx and kc. Returns the number of blocks given back to vLLM."""
+        req = self.sched.requests[rid]
+        kc, q = m["kc"], m["n"] - m["n_ctx"]
+        kp = kc + q
+        if new_kc >= kc or int(req.num_computed_tokens) < kp:
+            return 0
+        idx = self.runner.req_states.req_id_to_index[rid]
+        off_old = int(self.offset[idx])
+        use_cache = cache_scores and self.cfg.sel.startswith("head:")
+        S = m.get("S")
+        if use_cache:
+            if S is None or S.shape[-1] != kc:
+                S = self.scores(rid, kc)
+                m["scored"] = m.get("scored", 0) + 1
+            keep_ctx = S.float().topk(new_kc, dim=-1).indices.sort(dim=-1).values     # (L, H, new_kc)
+        else:
+            cfg = replace(self.cfg, budget=new_kc)
+            keep_ctx = _select_keep(cfg, self.ctx_kv_fn(rid, kc), kc, kc, self.L, self.H, self.D, self.dev)
+        qpos = torch.arange(kc, kp, device=self.dev)
+        keep = torch.cat([keep_ctx, qpos]) if keep_ctx.dim() == 1 else \
+            torch.cat([keep_ctx, qpos.view(1, 1, -1).expand(keep_ctx.shape[0], keep_ctx.shape[1], -1)], dim=-1)
+        free0 = self.pool.get_num_free_blocks()
+        self.evict(rid, keep, kp)                    # sets offset = kp - kept; add what was removed before
+        self.offset[self.runner.req_states.req_id_to_index[rid]] += off_old
+        m["kc"] = int(keep.shape[-1]) - q
+        if use_cache:
+            m["S"] = torch.gather(S, -1, keep_ctx)  # scores follow their tokens into the new slots
+        return self.pool.get_num_free_blocks() - free0
