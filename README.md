@@ -114,6 +114,12 @@ python3 -m venv ~/vllm_env && source ~/vllm_env/bin/activate
 pip install -r requirements.txt
 ```
 
+To use only the `digm` library (scoring, selection, compaction, vLLM integration) in your own code, install it from PyPI instead:
+
+```bash
+pip install digm-vllm
+```
+
 Models and datasets download from Hugging Face on first run (`simonjegou/ruler`, `Xnhyacinth/LongBench`).
 
 **Quick check (3B model)**
