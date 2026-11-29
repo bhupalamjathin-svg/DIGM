@@ -10,6 +10,19 @@ KV-cache eviction for LLM serving, built on vLLM</p>
 <a href="https://pepy.tech/projects/digm-vllm"><img alt="downloads" src="https://static.pepy.tech/badge/digm-vllm"></a>
 </p>
 
+<table align="center"><tr><td>
+
+**Keep 25% of the KV cache, serve 1.4–1.8× more tokens per second.** DIGM evicts the least important cached tokens inside a stock vLLM engine, only when GPU memory runs short, at a cost of 2.0–3.4 LongBench points on 7–8B models ([results](#results)).
+
+**Try it in five minutes** on your own GPU ([details](#try-it-in-five-minutes)):
+
+```bash
+pip install "digm-vllm[benchmarks]"   # installs vLLM too; use a fresh environment
+digm demo
+```
+
+</td></tr></table>
+
 <p align="center">
 <a href="#about">About</a> ·
 <a href="#results">Results</a> ·
