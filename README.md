@@ -318,3 +318,8 @@ See [CITATION.cff](CITATION.cff), or use GitHub's "Cite this repository" button.
 DIGM is built on [vLLM](https://github.com/vllm-project/vllm). Accuracy is measured on RULER and LongBench.
 
 The idea, experiments and results are the authors'. An AI assistant was used to write the code. The authors ran every experiment and checked the results.
+
+## Authors
+
+- **Sai Jathin Bhupalam**, B.E. CSE (AI/ML), Ramaiah Institute of Technology, Bengaluru. KV-cache and LLM inference efficiency. [GitHub](https://github.com/bhupalamjathin-svg) · [LinkedIn](https://www.linkedin.com/in/sai-jathin-bhupalam-502b88344/)
+- **Dr. Naveen N C**, Professor, Ramaiah Institute of Technology, Bengaluru. Research guide and co-inventor of DIGM. [LinkedIn](https://www.linkedin.com/in/dr-naveen-n-c-b1b17345/)
