@@ -1,0 +1,48 @@
+# Dev ablation (seed 1), question in prefill, keep 0.25, 20 prompts per model (lengths ~2K/4K, 10 depths).
+# Produced by digm_ablate_q.py on 2026-12-02. The original log files were deleted by mistake; this file is the
+# terminal output of that run, copied verbatim.
+
+DEV ablation, question IN prefill: Qwen/Qwen3-0.6B (28 layers), mk, seed 1, keep 0.25, 20 prompts
+
+config                                             acc    sec
+full cache                                       20/20     12
+snapkv (all layers)                               2/20     11
+chunkkv (snapkv all layers, chunk 20)            18/20     14
+-------------------------------------------------------------
+L7 norm  chunk8   (current DIGM)                  9/20     11
+L7 norm  chunk20                                  9/20     12
+L7 query chunk8                                  15/20     13
+L7 query chunk20                                 14/20     11
+L7 both  chunk8                                   9/20     12
+L7 both  chunk20                                  9/20     12
+L14 norm  chunk8                                  8/20     12
+L14 norm  chunk20                                 5/20     11
+L14 query chunk8                                 20/20     11
+L14 query chunk20                                20/20     12
+L14 both  chunk8                                  9/20     12
+L14 both  chunk20                                 8/20     13
+
+All DIGM rows: one scoring layer, recent share 0.25, 4 sinks, query window 64.
+
+DEV ablation, question IN prefill: Qwen/Qwen3-1.7B (28 layers), mk, seed 1, keep 0.25, 20 prompts
+
+config                                             acc    sec
+full cache                                       20/20     18
+snapkv (all layers)                               3/20     17
+chunkkv (snapkv all layers, chunk 20)            18/20     19
+-------------------------------------------------------------
+L7 norm  chunk8   (current DIGM)                 15/20     17
+L7 norm  chunk20                                 15/20     16
+L7 query chunk8                                  19/20     16
+L7 query chunk20                                 18/20     16
+L7 both  chunk8                                  16/20     16
+L7 both  chunk20                                 15/20     21
+L14 norm  chunk8                                  3/20     19
+L14 norm  chunk20                                 2/20     16
+L14 query chunk8                                 20/20     16
+L14 query chunk20                                20/20     16
+L14 both  chunk8                                  5/20     16
+L14 both  chunk20                                 3/20     16
+
+All DIGM rows: one scoring layer, recent share 0.25, 4 sinks, query window 64.
+Locked from this run: layer = num_layers / 2, query-only, chunk 8 (chunk 8 and 20 tied; 8 kept for consistency).
