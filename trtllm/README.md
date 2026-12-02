@@ -83,7 +83,7 @@ decoding, test seed 0. Keep = share of prompt tokens retained.
 
 | Method | 0.6B, 25% | 0.6B, 50% | 1.7B, 25% | 1.7B, 50% |
 |---|---|---|---|---|
-| full cache | 28/30 | | 29/30 | |
+| full cache (reference, 100% kept) | 28/30 | 28/30 | 29/30 | 29/30 |
 | DIGM | 20/30 | 24/30 | 24/30 | 28/30 |
 | window (4 sinks + recent) | 7/30 | 15/30 | 7/30 | 15/30 |
 
@@ -91,7 +91,7 @@ decoding, test seed 0. Keep = share of prompt tokens retained.
 
 | Method | 0.6B, 25% | 0.6B, 50% | 1.7B, 25% | 1.7B, 50% |
 |---|---|---|---|---|
-| full cache | 27/30 | | 29/30 | |
+| full cache (reference, 100% kept) | 27/30 | 27/30 | 29/30 | 29/30 |
 | DIGM | 18/30 | 23/30 | 24/30 | 29/30 |
 | KeyDiff | 1/30 | 10/30 | 13/30 | 25/30 |
 | ChunkKV (SnapKV, chunk 20) | 7/30 | 14/30 | 11/30 | 19/30 |
