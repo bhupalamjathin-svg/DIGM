@@ -1,0 +1,36 @@
+[cost] Qwen/Qwen3-1.7B (28 layers), keep 0.25, batch 1, question in prefill, 7 repeats (median), 64 decode tokens, NVIDIA GeForce RTX 4070 Laptop GPU
+[cost] len  4026  full KV                        prefill    603.3 ms  (+    0.0 ms vs full)  decode   28.0 tok/s  KV kept  4026  peak    3949 MiB
+[cost] len  4026  DIGM-Q (1 layer, query-aware)  prefill    671.2 ms  (+   67.9 ms vs full)  decode   30.0 tok/s  KV kept  1006  peak    3612 MiB
+[cost] len  4026  DIGM (key norm)                prefill    647.5 ms  (+   44.2 ms vs full)  decode   30.2 tok/s  KV kept  1006  peak    3612 MiB
+[cost] len  4026  SnapKV (all layers)            prefill    642.3 ms  (+   39.0 ms vs full)  decode   31.5 tok/s  KV kept  1006  peak    3612 MiB
+[cost] len  4026  ChunkKV (all layers)           prefill    811.8 ms  (+  208.5 ms vs full)  decode   33.5 tok/s  KV kept   986  peak    3612 MiB
+[cost] len  8023  full KV                        prefill   1241.5 ms  (+    0.0 ms vs full)  decode   25.7 tok/s  KV kept  8023  peak    4580 MiB
+[cost] len  8023  DIGM-Q (1 layer, query-aware)  prefill   1217.1 ms  (+  -24.4 ms vs full)  decode   33.0 tok/s  KV kept  2005  peak    3923 MiB
+[cost] len  8023  DIGM (key norm)                prefill   1184.4 ms  (+  -57.1 ms vs full)  decode   32.9 tok/s  KV kept  2005  peak    3922 MiB
+[cost] len  8023  SnapKV (all layers)            prefill   1216.7 ms  (+  -24.8 ms vs full)  decode   34.8 tok/s  KV kept  2005  peak    3923 MiB
+[cost] len  8023  ChunkKV (all layers)           prefill   1676.3 ms  (+  434.7 ms vs full)  decode   34.2 tok/s  KV kept  1983  peak    3922 MiB
+[cost] len 12015  full KV                        prefill   1927.4 ms  (+    0.0 ms vs full)  decode   21.8 tok/s  KV kept 12015  peak    5221 MiB
+[cost] len 12015  DIGM-Q (1 layer, query-aware)  prefill   1953.2 ms  (+   25.8 ms vs full)  decode   34.3 tok/s  KV kept  3003  peak    4236 MiB
+[cost] len 12015  DIGM (key norm)                prefill   1942.6 ms  (+   15.1 ms vs full)  decode   33.2 tok/s  KV kept  3003  peak    4236 MiB
+[cost] len 12015  SnapKV (all layers)            prefill   2444.9 ms  (+  517.5 ms vs full)  decode   28.1 tok/s  KV kept  3003  peak    4236 MiB
+[cost] len 12015  ChunkKV (all layers)           prefill   3407.5 ms  (+ 1480.1 ms vs full)  decode   26.9 tok/s  KV kept  2995  peak    4235 MiB
+
+=== scoring + compaction cost, Qwen/Qwen3-1.7B, keep 0.25 (median of 7) ===
+ tokens  method                         prefill ms  overhead ms  decode tok/s  KV kept  peak MiB
+   4026  full KV                             603.3         +0.0          28.0     4026      3949
+   4026  DIGM-Q (1 layer, query-aware)       671.2        +67.9          30.0     1006      3612
+   4026  DIGM (key norm)                     647.5        +44.2          30.2     1006      3612
+   4026  SnapKV (all layers)                 642.3        +39.0          31.5     1006      3612
+   4026  ChunkKV (all layers)                811.8       +208.5          33.5      986      3612
+   8023  full KV                            1241.5         +0.0          25.7     8023      4580
+   8023  DIGM-Q (1 layer, query-aware)      1217.1        -24.4          33.0     2005      3923
+   8023  DIGM (key norm)                    1184.4        -57.1          32.9     2005      3922
+   8023  SnapKV (all layers)                1216.7        -24.8          34.8     2005      3923
+   8023  ChunkKV (all layers)               1676.3       +434.7          34.2     1983      3922
+  12015  full KV                            1927.4         +0.0          21.8    12015      5221
+  12015  DIGM-Q (1 layer, query-aware)      1953.2        +25.8          34.3     3003      4236
+  12015  DIGM (key norm)                    1942.6        +15.1          33.2     3003      4236
+  12015  SnapKV (all layers)                2444.9       +517.5          28.1     3003      4236
+  12015  ChunkKV (all layers)               3407.5      +1480.1          26.9     2995      4235
+
+overhead = prefill time with the method minus full-KV prefill (scoring + selection + compaction).

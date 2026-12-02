@@ -1,0 +1,26 @@
+[cost] Qwen/Qwen3-1.7B (28 layers), keep 0.25, batch 1, question in prefill, 7 repeats (median), 64 decode tokens, NVIDIA GeForce RTX 4070 Laptop GPU
+[cost] len  8023  full KV                        prefill   1203.7 ms  (+    0.0 ms vs full)  decode   19.3 tok/s  KV kept  8023  peak    4581 MiB
+[cost] len  8023  ChunkKV (all layers)           prefill   2590.7 ms  (+ 1387.0 ms vs full)  decode   24.1 tok/s  KV kept  1983  peak    3922 MiB
+[cost] len  8023  SnapKV (all layers)            prefill   1656.4 ms  (+  452.6 ms vs full)  decode   23.9 tok/s  KV kept  2005  peak    3923 MiB
+[cost] len  8023  DIGM (key norm)                prefill   1580.9 ms  (+  377.2 ms vs full)  decode   23.9 tok/s  KV kept  2005  peak    3923 MiB
+[cost] len  8023  DIGM-Q (1 layer, query-aware)  prefill   1619.0 ms  (+  415.3 ms vs full)  decode   24.0 tok/s  KV kept  2005  peak    3923 MiB
+[cost] len 12015  full KV                        prefill   2808.1 ms  (+    0.0 ms vs full)  decode   15.2 tok/s  KV kept 12015  peak    5221 MiB
+[cost] len 12015  ChunkKV (all layers)           prefill   3989.7 ms  (+ 1181.6 ms vs full)  decode   23.4 tok/s  KV kept  2995  peak    4235 MiB
+[cost] len 12015  SnapKV (all layers)            prefill   2560.1 ms  (+ -248.1 ms vs full)  decode   22.8 tok/s  KV kept  3003  peak    4236 MiB
+[cost] len 12015  DIGM (key norm)                prefill   2297.2 ms  (+ -510.9 ms vs full)  decode   26.4 tok/s  KV kept  3003  peak    4236 MiB
+[cost] len 12015  DIGM-Q (1 layer, query-aware)  prefill   2553.9 ms  (+ -254.2 ms vs full)  decode   24.1 tok/s  KV kept  3003  peak    4236 MiB
+
+=== scoring + compaction cost, Qwen/Qwen3-1.7B, keep 0.25 (median of 7) ===
+ tokens  method                         prefill ms  overhead ms  decode tok/s  KV kept  peak MiB
+   8023  full KV                            1203.7         +0.0          19.3     8023      4581
+   8023  ChunkKV (all layers)               2590.7      +1387.0          24.1     1983      3922
+   8023  SnapKV (all layers)                1656.4       +452.6          23.9     2005      3923
+   8023  DIGM (key norm)                    1580.9       +377.2          23.9     2005      3923
+   8023  DIGM-Q (1 layer, query-aware)      1619.0       +415.3          24.0     2005      3923
+  12015  full KV                            2808.1         +0.0          15.2    12015      5221
+  12015  ChunkKV (all layers)               3989.7      +1181.6          23.4     2995      4235
+  12015  SnapKV (all layers)                2560.1       -248.1          22.8     3003      4236
+  12015  DIGM (key norm)                    2297.2       -510.9          26.4     3003      4236
+  12015  DIGM-Q (1 layer, query-aware)      2553.9       -254.2          24.1     3003      4236
+
+overhead = prefill time with the method minus full-KV prefill (scoring + selection + compaction).
