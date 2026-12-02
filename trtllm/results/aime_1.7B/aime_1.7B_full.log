@@ -1,0 +1,178 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[aime] Qwen/Qwen3-1.7B: 30 problems, prompt tokens min 47 / median 128 / max 848; max new tokens 16384
+[12/02/2026-11:00:23] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/02/2026-11:00:23] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/02/2026-11:00:23] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 35.42it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<07:29,  1.39it/s]Loading weights concurrently:  31%|███       | 192/624 [00:00<00:01, 314.54it/s]Loading weights concurrently:  48%|████▊     | 300/624 [00:01<00:01, 317.24it/s]Loading weights concurrently:  60%|█████▉    | 374/624 [00:01<00:00, 265.04it/s]Loading weights concurrently:  68%|██████▊   | 426/624 [00:01<00:00, 257.74it/s]Loading weights concurrently:  82%|████████▏ | 509/624 [00:01<00:00, 330.85it/s]Loading weights concurrently:  91%|█████████ | 566/624 [00:02<00:00, 355.79it/s]Loading weights concurrently:  99%|█████████▊| 616/624 [00:02<00:00, 350.25it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:02<00:00, 273.84it/s]
+[12/02/2026-11:00:35] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33719296 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33697024 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+Processed requests:   0%|          | 0/30 [00:00<?, ?it/s]Processed requests:   3%|▎         | 1/30 [01:13<35:29, 73.43s/it]Processed requests:   7%|▋         | 2/30 [06:00<1:32:52, 199.03s/it]Processed requests:  13%|█▎        | 4/30 [06:11<33:38, 77.64s/it]   Processed requests:  17%|█▋        | 5/30 [07:37<33:24, 80.20s/it]Processed requests:  23%|██▎       | 7/30 [12:11<41:00, 106.97s/it]Processed requests:  30%|███       | 9/30 [15:25<36:01, 102.92s/it]Processed requests:  33%|███▎      | 10/30 [18:57<42:26, 127.30s/it]Processed requests:  37%|███▋      | 11/30 [22:33<47:04, 148.67s/it]Processed requests:  40%|████      | 12/30 [25:55<48:42, 162.37s/it]Processed requests:  43%|████▎     | 13/30 [29:07<48:15, 170.34s/it]Processed requests:  47%|████▋     | 14/30 [32:29<47:44, 179.03s/it]Processed requests:  50%|█████     | 15/30 [35:52<46:28, 185.93s/it]Processed requests:  60%|██████    | 18/30 [40:25<26:45, 133.81s/it]Processed requests:  63%|██████▎   | 19/30 [43:38<26:45, 145.96s/it]Processed requests:  67%|██████▋   | 20/30 [47:05<26:40, 160.07s/it]Processed requests:  70%|███████   | 21/30 [50:35<25:50, 172.33s/it]Processed requests:  73%|███████▎  | 22/30 [53:58<24:00, 180.12s/it]Processed requests:  77%|███████▋  | 23/30 [57:22<21:47, 186.76s/it]Processed requests:  80%|████████  | 24/30 [58:36<15:32, 155.35s/it]Processed requests:  83%|████████▎ | 25/30 [59:04<09:55, 119.03s/it]Processed requests:  87%|████████▋ | 26/30 [1:03:12<10:25, 156.27s/it]Processed requests:  90%|█████████ | 27/30 [1:05:47<07:47, 155.80s/it]Processed requests:  93%|█████████▎| 28/30 [1:08:34<05:18, 159.21s/it]Processed requests:  97%|█████████▋| 29/30 [1:11:45<02:48, 168.49s/it]Processed requests: 100%|██████████| 30/30 [1:14:48<00:00, 173.08s/it]Processed requests: 100%|██████████| 30/30 [1:14:48<00:00, 149.63s/it]
+[aime] full                               correct 10/30 (boxed 14)  evicted 0/0 prompts, retained 0/0 prompt tokens  mean output 13108 tokens  (4489s)
+[12/02/2026-12:16:00] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/02/2026-12:16:00] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/02/2026-12:16:00] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 38.07it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:03<37:32,  3.62s/it]Loading weights concurrently:   0%|          | 2/624 [00:03<16:03,  1.55s/it]Loading weights concurrently:  11%|█         | 66/624 [00:03<00:16, 33.44it/s]Loading weights concurrently:  15%|█▌        | 94/624 [00:04<00:12, 43.73it/s]Loading weights concurrently:  19%|█▉        | 121/624 [00:04<00:08, 56.22it/s]Loading weights concurrently:  22%|██▏       | 139/624 [00:04<00:09, 48.80it/s]Loading weights concurrently:  24%|██▍       | 152/624 [00:05<00:11, 40.79it/s]Loading weights concurrently:  26%|██▋       | 165/624 [00:05<00:09, 46.82it/s]Loading weights concurrently:  29%|██▊       | 179/624 [00:05<00:09, 49.34it/s]Loading weights concurrently:  30%|███       | 188/624 [00:05<00:08, 53.51it/s]Loading weights concurrently:  32%|███▏      | 197/624 [00:06<00:09, 46.33it/s]Loading weights concurrently:  33%|███▎      | 209/624 [00:06<00:07, 55.45it/s]Loading weights concurrently:  35%|███▍      | 217/624 [00:06<00:08, 46.63it/s]Loading weights concurrently:  40%|███▉      | 248/624 [00:06<00:05, 68.64it/s]Loading weights concurrently:  41%|████      | 256/624 [00:07<00:06, 54.49it/s]Loading weights concurrently:  42%|████▏     | 263/624 [00:07<00:06, 53.58it/s]Loading weights concurrently:  45%|████▍     | 278/624 [00:07<00:07, 45.63it/s]Loading weights concurrently:  46%|████▋     | 289/624 [00:07<00:06, 52.46it/s]Loading weights concurrently:  48%|████▊     | 298/624 [00:07<00:05, 55.98it/s]Loading weights concurrently:  49%|████▉     | 305/624 [00:08<00:05, 57.80it/s]Loading weights concurrently:  52%|█████▏    | 322/624 [00:08<00:04, 73.45it/s]Loading weights concurrently:  53%|█████▎    | 333/624 [00:08<00:03, 80.23it/s]Loading weights concurrently:  56%|█████▋    | 352/624 [00:08<00:02, 97.84it/s]Loading weights concurrently:  58%|█████▊    | 364/624 [00:08<00:02, 97.69it/s]Loading weights concurrently:  62%|██████▏   | 386/624 [00:08<00:01, 126.40it/s]Loading weights concurrently:  65%|██████▌   | 407/624 [00:08<00:01, 145.46it/s]Loading weights concurrently:  69%|██████▉   | 432/624 [00:09<00:02, 93.97it/s] Loading weights concurrently:  71%|███████▏  | 445/624 [00:09<00:01, 89.67it/s]Loading weights concurrently:  73%|███████▎  | 457/624 [00:09<00:01, 90.73it/s]Loading weights concurrently:  75%|███████▌  | 468/624 [00:09<00:01, 92.32it/s]Loading weights concurrently:  78%|███████▊  | 488/624 [00:09<00:01, 107.49it/s]Loading weights concurrently:  80%|████████  | 500/624 [00:10<00:01, 65.51it/s] Loading weights concurrently:  83%|████████▎ | 517/624 [00:10<00:01, 71.45it/s]Loading weights concurrently:  84%|████████▍ | 527/624 [00:10<00:02, 43.44it/s]Loading weights concurrently:  86%|████████▌ | 534/624 [00:11<00:02, 41.19it/s]Loading weights concurrently:  90%|█████████ | 562/624 [00:11<00:00, 63.85it/s]Loading weights concurrently:  92%|█████████▏| 571/624 [00:11<00:00, 65.66it/s]Loading weights concurrently:  94%|█████████▍| 586/624 [00:11<00:00, 72.34it/s]Loading weights concurrently:  95%|█████████▌| 595/624 [00:11<00:00, 50.89it/s]Loading weights concurrently:  98%|█████████▊| 614/624 [00:12<00:00, 67.92it/s]Loading weights concurrently: 100%|█████████▉| 623/624 [00:12<00:00, 40.98it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:12<00:00, 49.22it/s]
+[DIGM] bound (digm, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33719296 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33694976 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+Processed requests:   0%|          | 0/30 [00:00<?, ?it/s]Processed requests:   3%|▎         | 1/30 [01:13<35:30, 73.45s/it][DIGM] request 8: prompt 1480 -> kept 1024 (+0 tail), freed 456 tokens
+[DIGM] request 7: prompt 5754 -> kept 1024 (+0 tail), freed 4730 tokens
+[DIGM] request 8: prompt 2902 -> kept 1024 (+0 tail), freed 1878 tokens
+Processed requests:   7%|▋         | 2/30 [03:41<54:49, 117.47s/it][DIGM] request 9: prompt 1953 -> kept 1024 (+0 tail), freed 929 tokens
+Processed requests:  13%|█▎        | 4/30 [04:21<24:27, 56.44s/it] [DIGM] request 12: prompt 2497 -> kept 1024 (+0 tail), freed 1473 tokens
+Processed requests:  17%|█▋        | 5/30 [05:39<26:17, 63.10s/it][DIGM] request 11: prompt 3521 -> kept 1024 (+0 tail), freed 2497 tokens
+[DIGM] request 13: prompt 2800 -> kept 1024 (+0 tail), freed 1776 tokens
+[DIGM] request 14: prompt 1670 -> kept 1024 (+0 tail), freed 646 tokens
+[DIGM] request 13: prompt 4177 -> kept 1024 (+0 tail), freed 3153 tokens
+[DIGM] request 14: prompt 1959 -> kept 1024 (+0 tail), freed 935 tokens
+Processed requests:  23%|██▎       | 7/30 [09:46<35:02, 91.42s/it][DIGM] request 12: prompt 7938 -> kept 1024 (+0 tail), freed 6914 tokens
+[DIGM] request 13: prompt 6673 -> kept 1024 (+0 tail), freed 5649 tokens
+[DIGM] request 14: prompt 3271 -> kept 1024 (+0 tail), freed 2247 tokens
+[DIGM] request 15: prompt 3681 -> kept 1024 (+0 tail), freed 2657 tokens
+[DIGM] request 14: prompt 8040 -> kept 1024 (+0 tail), freed 7016 tokens
+[DIGM] request 15: prompt 5120 -> kept 1024 (+0 tail), freed 4096 tokens
+Processed requests:  30%|███       | 9/30 [12:54<32:19, 92.36s/it][DIGM] request 13: prompt 14354 -> kept 1024 (+0 tail), freed 13330 tokens
+Processed requests:  33%|███▎      | 10/30 [13:46<27:49, 83.48s/it][DIGM] request 17: prompt 1796 -> kept 1024 (+0 tail), freed 772 tokens
+[DIGM] request 16: prompt 4906 -> kept 1024 (+0 tail), freed 3882 tokens
+[DIGM] request 17: prompt 2948 -> kept 1024 (+0 tail), freed 1924 tokens
+Processed requests:  37%|███▋      | 11/30 [16:06<30:41, 96.91s/it][DIGM] request 15: prompt 12801 -> kept 1024 (+0 tail), freed 11777 tokens
+Processed requests:  40%|████      | 12/30 [17:26<27:46, 92.60s/it][DIGM] request 18: prompt 3134 -> kept 1024 (+0 tail), freed 2110 tokens
+[DIGM] request 19: prompt 1285 -> kept 1024 (+0 tail), freed 261 tokens
+[DIGM] request 18: prompt 4760 -> kept 1024 (+0 tail), freed 3736 tokens
+[DIGM] request 19: prompt 1670 -> kept 1024 (+0 tail), freed 646 tokens
+Processed requests:  43%|████▎     | 13/30 [20:00<30:55, 109.17s/it][DIGM] request 17: prompt 10629 -> kept 1024 (+0 tail), freed 9605 tokens
+[DIGM] request 19: prompt 3719 -> kept 1024 (+0 tail), freed 2695 tokens
+[DIGM] request 20: prompt 2775 -> kept 1024 (+0 tail), freed 1751 tokens
+[DIGM] request 21: prompt 1377 -> kept 1024 (+0 tail), freed 353 tokens
+Processed requests:  47%|████▋     | 14/30 [22:12<30:49, 115.60s/it][DIGM] request 20: prompt 4376 -> kept 1024 (+0 tail), freed 3352 tokens
+[DIGM] request 21: prompt 1760 -> kept 1024 (+0 tail), freed 736 tokens
+[DIGM] request 22: prompt 1409 -> kept 1024 (+0 tail), freed 385 tokens
+Processed requests:  50%|█████     | 15/30 [23:08<24:38, 98.55s/it] [DIGM] request 21: prompt 3425 -> kept 1024 (+0 tail), freed 2401 tokens
+[DIGM] request 23: prompt 3259 -> kept 1024 (+0 tail), freed 2235 tokens
+[DIGM] request 22: prompt 5638 -> kept 1024 (+0 tail), freed 4614 tokens
+[DIGM] request 23: prompt 4537 -> kept 1024 (+0 tail), freed 3513 tokens
+Processed requests:  57%|█████▋    | 17/30 [26:43<22:14, 102.67s/it][DIGM] request 21: prompt 9919 -> kept 1024 (+0 tail), freed 8895 tokens
+[DIGM] request 23: prompt 6201 -> kept 1024 (+0 tail), freed 5177 tokens
+[DIGM] request 24: prompt 3351 -> kept 1024 (+0 tail), freed 2327 tokens
+[DIGM] request 23: prompt 10074 -> kept 1024 (+0 tail), freed 9050 tokens
+Processed requests:  60%|██████    | 18/30 [29:11<22:42, 113.52s/it][DIGM] request 26: prompt 2114 -> kept 1024 (+0 tail), freed 1090 tokens
+Processed requests:  67%|██████▋   | 20/30 [30:48<14:29, 86.92s/it] [DIGM] request 25: prompt 5147 -> kept 1024 (+0 tail), freed 4123 tokens
+[DIGM] request 26: prompt 3331 -> kept 1024 (+0 tail), freed 2307 tokens
+[DIGM] request 27: prompt 1924 -> kept 1024 (+0 tail), freed 900 tokens
+[DIGM] request 27: prompt 2595 -> kept 1024 (+0 tail), freed 1571 tokens
+Processed requests:  70%|███████   | 21/30 [33:20<15:15, 101.69s/it][DIGM] request 25: prompt 9372 -> kept 1024 (+0 tail), freed 8348 tokens
+[DIGM] request 26: prompt 5796 -> kept 1024 (+0 tail), freed 4772 tokens
+[DIGM] request 28: prompt 3169 -> kept 1024 (+0 tail), freed 2145 tokens
+Processed requests:  73%|███████▎  | 22/30 [35:57<15:21, 115.13s/it][DIGM] request 27: prompt 8643 -> kept 1024 (+0 tail), freed 7619 tokens
+[DIGM] request 28: prompt 5026 -> kept 1024 (+0 tail), freed 4002 tokens
+[DIGM] request 29: prompt 1857 -> kept 1024 (+0 tail), freed 833 tokens
+Processed requests:  77%|███████▋  | 23/30 [37:23<12:32, 107.54s/it][DIGM] request 28: prompt 7427 -> kept 1024 (+0 tail), freed 6403 tokens
+[DIGM] request 29: prompt 2498 -> kept 1024 (+0 tail), freed 1474 tokens
+[DIGM] request 30: prompt 2796 -> kept 1024 (+0 tail), freed 1772 tokens
+[DIGM] request 29: prompt 6023 -> kept 1024 (+0 tail), freed 4999 tokens
+Processed requests:  80%|████████  | 24/30 [38:53<10:17, 102.99s/it][DIGM] request 32: prompt 3681 -> kept 1024 (+0 tail), freed 2657 tokens
+Processed requests:  87%|████████▋ | 26/30 [41:28<06:07, 91.91s/it] [DIGM] request 31: prompt 5170 -> kept 1024 (+0 tail), freed 4146 tokens
+[DIGM] request 32: prompt 4915 -> kept 1024 (+0 tail), freed 3891 tokens
+[DIGM] request 33: prompt 1761 -> kept 1024 (+0 tail), freed 737 tokens
+[DIGM] request 33: prompt 2369 -> kept 1024 (+0 tail), freed 1345 tokens
+Processed requests:  90%|█████████ | 27/30 [43:51<05:12, 104.00s/it][DIGM] request 31: prompt 9102 -> kept 1024 (+0 tail), freed 8078 tokens
+[DIGM] request 32: prompt 7187 -> kept 1024 (+0 tail), freed 6163 tokens
+Processed requests:  93%|█████████▎| 28/30 [46:30<03:55, 117.88s/it][DIGM] request 33: prompt 8292 -> kept 1024 (+0 tail), freed 7268 tokens
+Processed requests:  97%|█████████▋| 29/30 [47:10<01:37, 97.24s/it] Processed requests: 100%|██████████| 30/30 [49:04<00:00, 101.82s/it]Processed requests: 100%|██████████| 30/30 [49:04<00:00, 98.15s/it] 
+[aime] digm budget 1024                   correct 8/30 (boxed 11)  evicted 63/93 prompts, retained 70293/299515 prompt tokens  mean output 13578 tokens  (2945s)
+[12/02/2026-13:05:50] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/02/2026-13:05:50] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/02/2026-13:05:50] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 222.69it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<02:42,  3.84it/s]Loading weights concurrently:  20%|██        | 125/624 [00:00<00:01, 435.18it/s]Loading weights concurrently:  31%|███▏      | 196/624 [00:00<00:00, 430.19it/s]Loading weights concurrently:  41%|████      | 256/624 [00:00<00:00, 474.01it/s]Loading weights concurrently:  50%|█████     | 314/624 [00:00<00:00, 401.54it/s]Loading weights concurrently:  58%|█████▊    | 362/624 [00:00<00:00, 410.91it/s]Loading weights concurrently:  66%|██████▌   | 409/624 [00:01<00:00, 339.79it/s]Loading weights concurrently:  72%|███████▏  | 449/624 [00:01<00:00, 349.92it/s]Loading weights concurrently:  78%|███████▊  | 488/624 [00:01<00:00, 221.01it/s]Loading weights concurrently:  83%|████████▎ | 519/624 [00:01<00:00, 183.54it/s]Loading weights concurrently:  87%|████████▋ | 544/624 [00:01<00:00, 192.25it/s]Loading weights concurrently:  92%|█████████▏| 571/624 [00:02<00:00, 190.61it/s]Loading weights concurrently:  95%|█████████▌| 594/624 [00:02<00:00, 162.71it/s]Loading weights concurrently:  98%|█████████▊| 613/624 [00:02<00:00, 140.61it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:02<00:00, 229.07it/s]
+[DIGM] bound (digm, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 23, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33719296 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 23, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33694720 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+Processed requests:   0%|          | 0/30 [00:00<?, ?it/s][DIGM] request 4: prompt 47 -> kept 23 (+0 tail), freed 24 tokens
+[DIGM] request 5: prompt 176 -> kept 23 (+0 tail), freed 153 tokens
+[DIGM] request 6: prompt 131 -> kept 23 (+0 tail), freed 108 tokens
+[DIGM] request 7: prompt 74 -> kept 23 (+0 tail), freed 51 tokens
+[DIGM] request 8: prompt 101 -> kept 23 (+0 tail), freed 78 tokens
+[DIGM] request 8: prompt 1839 -> kept 23 (+0 tail), freed 1816 tokens
+[DIGM] request 7: prompt 5844 -> kept 23 (+0 tail), freed 5821 tokens
+[DIGM] request 9: prompt 99 -> kept 23 (+0 tail), freed 76 tokens
+[DIGM] request 10: prompt 161 -> kept 23 (+0 tail), freed 138 tokens
+Processed requests:   3%|▎         | 1/30 [02:50<1:22:27, 170.62s/it][DIGM] request 11: prompt 138 -> kept 23 (+0 tail), freed 115 tokens
+[DIGM] request 12: prompt 123 -> kept 23 (+0 tail), freed 100 tokens
+Processed requests:  13%|█▎        | 4/30 [03:59<22:03, 50.89s/it]   [DIGM] request 13: prompt 527 -> kept 23 (+0 tail), freed 504 tokens
+[DIGM] request 12: prompt 3098 -> kept 23 (+0 tail), freed 3075 tokens
+[DIGM] request 13: prompt 2706 -> kept 23 (+0 tail), freed 2683 tokens
+Processed requests:  20%|██        | 6/30 [08:16<33:53, 84.73s/it][DIGM] request 10: prompt 8239 -> kept 23 (+0 tail), freed 8216 tokens
+[DIGM] request 12: prompt 6916 -> kept 23 (+0 tail), freed 6893 tokens
+[DIGM] request 14: prompt 848 -> kept 23 (+0 tail), freed 825 tokens
+[DIGM] request 13: prompt 5244 -> kept 23 (+0 tail), freed 5221 tokens
+[DIGM] request 15: prompt 128 -> kept 23 (+0 tail), freed 105 tokens
+[DIGM] request 16: prompt 97 -> kept 23 (+0 tail), freed 74 tokens
+[DIGM] request 16: prompt 2406 -> kept 23 (+0 tail), freed 2383 tokens
+Processed requests:  23%|██▎       | 7/30 [11:10<40:37, 106.00s/it][DIGM] request 15: prompt 3885 -> kept 23 (+0 tail), freed 3862 tokens
+[DIGM] request 17: prompt 151 -> kept 23 (+0 tail), freed 128 tokens
+[DIGM] request 18: prompt 94 -> kept 23 (+0 tail), freed 71 tokens
+Processed requests:  30%|███       | 9/30 [11:37<24:00, 68.61s/it] [DIGM] request 19: prompt 106 -> kept 23 (+0 tail), freed 83 tokens
+Processed requests:  40%|████      | 12/30 [11:54<11:46, 39.27s/it][DIGM] request 20: prompt 54 -> kept 23 (+0 tail), freed 31 tokens
+[DIGM] request 21: prompt 242 -> kept 23 (+0 tail), freed 219 tokens
+[DIGM] request 21: prompt 3085 -> kept 23 (+0 tail), freed 3062 tokens
+[DIGM] request 22: prompt 212 -> kept 23 (+0 tail), freed 189 tokens
+Processed requests:  47%|████▋     | 14/30 [14:17<13:07, 49.20s/it][DIGM] request 22: prompt 1598 -> kept 23 (+0 tail), freed 1575 tokens
+[DIGM] request 23: prompt 506 -> kept 23 (+0 tail), freed 483 tokens
+[DIGM] request 23: prompt 2692 -> kept 23 (+0 tail), freed 2669 tokens
+[DIGM] request 24: prompt 597 -> kept 23 (+0 tail), freed 574 tokens
+[DIGM] request 25: prompt 108 -> kept 23 (+0 tail), freed 85 tokens
+[DIGM] request 25: prompt 536 -> kept 23 (+0 tail), freed 513 tokens
+[DIGM] request 24: prompt 2396 -> kept 23 (+0 tail), freed 2373 tokens
+[DIGM] request 25: prompt 983 -> kept 23 (+0 tail), freed 960 tokens
+[DIGM] request 25: prompt 2593 -> kept 23 (+0 tail), freed 2570 tokens
+[DIGM] request 26: prompt 271 -> kept 23 (+0 tail), freed 248 tokens
+Processed requests:  57%|█████▋    | 17/30 [17:57<12:43, 58.76s/it][DIGM] request 22: prompt 6952 -> kept 23 (+0 tail), freed 6929 tokens
+[DIGM] request 25: prompt 4094 -> kept 23 (+0 tail), freed 4071 tokens
+[DIGM] request 26: prompt 1260 -> kept 23 (+0 tail), freed 1237 tokens
+[DIGM] request 27: prompt 99 -> kept 23 (+0 tail), freed 76 tokens
+[DIGM] request 27: prompt 4429 -> kept 23 (+0 tail), freed 4406 tokens
+[DIGM] request 26: prompt 7030 -> kept 23 (+0 tail), freed 7007 tokens
+[DIGM] request 27: prompt 6199 -> kept 23 (+0 tail), freed 6176 tokens
+Processed requests:  63%|██████▎   | 19/30 [21:22<12:59, 70.83s/it][DIGM] request 25: prompt 12775 -> kept 23 (+0 tail), freed 12752 tokens
+[DIGM] request 28: prompt 85 -> kept 23 (+0 tail), freed 62 tokens
+Processed requests:  73%|███████▎  | 22/30 [21:31<06:05, 45.66s/it][DIGM] request 29: prompt 74 -> kept 23 (+0 tail), freed 51 tokens
+[DIGM] request 29: prompt 3826 -> kept 23 (+0 tail), freed 3803 tokens
+[DIGM] request 28: prompt 5503 -> kept 23 (+0 tail), freed 5480 tokens
+[DIGM] request 30: prompt 203 -> kept 23 (+0 tail), freed 180 tokens
+[DIGM] request 29: prompt 5468 -> kept 23 (+0 tail), freed 5445 tokens
+[DIGM] request 31: prompt 131 -> kept 23 (+0 tail), freed 108 tokens
+Processed requests:  77%|███████▋  | 23/30 [24:37<07:46, 66.70s/it][DIGM] request 32: prompt 109 -> kept 23 (+0 tail), freed 86 tokens
+[DIGM] request 32: prompt 3685 -> kept 23 (+0 tail), freed 3662 tokens
+[DIGM] request 31: prompt 5101 -> kept 23 (+0 tail), freed 5078 tokens
+[DIGM] request 32: prompt 5189 -> kept 23 (+0 tail), freed 5166 tokens
+Processed requests:  87%|████████▋ | 26/30 [28:04<04:30, 67.55s/it][DIGM] request 30: prompt 8885 -> kept 23 (+0 tail), freed 8862 tokens
+[DIGM] request 33: prompt 89 -> kept 23 (+0 tail), freed 66 tokens
+Processed requests:  90%|█████████ | 27/30 [30:36<04:02, 80.93s/it]Processed requests: 100%|██████████| 30/30 [30:36<00:00, 61.23s/it]
+[aime] digm forced 50% of shortest        correct 0/30 (boxed 23)  evicted 60/60 prompts, retained 1380/140237 prompt tokens  mean output 9303 tokens  (1837s)
+
+=== AIME 2025, Qwen/Qwen3-1.7B, greedy, max 16384 new tokens ===
+config                                correct   evicted   prompt kept  mean out
+full                                    10/30     0/0        0/0          13108
+digm budget 1024                         8/30    63/93   70293/299515     13578
+digm forced 50% of shortest              0/30    60/60    1380/140237      9303

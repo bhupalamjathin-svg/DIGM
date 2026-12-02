@@ -1,0 +1,41 @@
+[
+  {
+    "config": "full",
+    "budget": null,
+    "correct": 10,
+    "answered": 14,
+    "total": 30,
+    "prompts_evicted": 0,
+    "prompts_seen": 0,
+    "prompt_tokens_retained": 0,
+    "prompt_tokens_total": 0,
+    "mean_generated": 13108,
+    "seconds": 4489
+  },
+  {
+    "config": "digm budget 1024",
+    "budget": 1024,
+    "correct": 8,
+    "answered": 11,
+    "total": 30,
+    "prompts_evicted": 63,
+    "prompts_seen": 93,
+    "prompt_tokens_retained": 70293,
+    "prompt_tokens_total": 299515,
+    "mean_generated": 13578,
+    "seconds": 2945
+  },
+  {
+    "config": "digm forced 50% of shortest",
+    "budget": 23,
+    "correct": 0,
+    "answered": 23,
+    "total": 30,
+    "prompts_evicted": 60,
+    "prompts_seen": 60,
+    "prompt_tokens_retained": 1380,
+    "prompt_tokens_total": 140237,
+    "mean_generated": 9303,
+    "seconds": 1837
+  }
+]

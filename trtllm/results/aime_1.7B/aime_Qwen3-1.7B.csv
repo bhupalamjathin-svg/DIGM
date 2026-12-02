@@ -1,0 +1,91 @@
+config,problem,prompt_tokens,correct,generated_tokens,boxed
+full,0,47,1,3797,70
+full,1,176,1,16384,588
+full,2,131,1,7610,16
+full,3,74,1,8196,117
+full,4,101,1,9557,279
+full,5,99,1,3655,504
+full,6,161,0,16384,
+full,7,138,1,4973,77
+full,8,123,0,16384,
+full,9,527,0,16384,
+full,10,848,0,16384,
+full,11,128,0,16384,
+full,12,97,0,16013,\dfrac{407}{2}
+full,13,151,0,16384,
+full,14,94,0,16384,
+full,15,106,1,6544,468
+full,16,54,1,5551,49
+full,17,242,0,16384,
+full,18,212,0,16384,
+full,19,506,0,16384,
+full,20,597,0,16384,
+full,21,108,0,16384,
+full,22,271,0,16384,
+full,23,99,0,10828,150
+full,24,85,0,8837,9
+full,25,74,0,16384,
+full,26,203,1,14064,19
+full,27,131,0,15098,208
+full,28,109,0,16384,
+full,29,89,0,16384,
+digm budget 1024,0,47,1,3797,70
+digm budget 1024,1,176,1,10305,588
+digm budget 1024,2,131,1,7682,16
+digm budget 1024,3,74,1,10197,117
+digm budget 1024,4,101,0,10745,423
+digm budget 1024,5,99,1,3575,504
+digm budget 1024,6,161,0,16384,
+digm budget 1024,7,138,1,6139,77
+digm budget 1024,8,123,0,16384,
+digm budget 1024,9,527,0,16384,
+digm budget 1024,10,848,0,16384,
+digm budget 1024,11,128,0,16384,
+digm budget 1024,12,97,0,16384,
+digm budget 1024,13,151,0,16384,
+digm budget 1024,14,94,0,16384,
+digm budget 1024,15,106,1,6678,468
+digm budget 1024,16,54,0,16384,
+digm budget 1024,17,242,0,16384,
+digm budget 1024,18,212,1,12353,106
+digm budget 1024,19,506,0,16384,
+digm budget 1024,20,597,0,16384,
+digm budget 1024,21,108,0,16384,
+digm budget 1024,22,271,0,16384,
+digm budget 1024,23,99,0,16384,
+digm budget 1024,24,85,0,11206,9
+digm budget 1024,25,74,0,13361,2
+digm budget 1024,26,203,0,16384,
+digm budget 1024,27,131,0,16384,
+digm budget 1024,28,109,0,16384,
+digm budget 1024,29,89,0,16384,
+digm forced 50% of shortest,0,47,0,8295,0
+digm forced 50% of shortest,1,176,0,3428,2
+digm forced 50% of shortest,2,131,0,6856,19683
+digm forced 50% of shortest,3,74,0,10609,\infty
+digm forced 50% of shortest,4,101,0,3779,8181819
+digm forced 50% of shortest,5,99,0,16384,
+digm forced 50% of shortest,6,161,0,16384,
+digm forced 50% of shortest,7,138,0,3340,25
+digm forced 50% of shortest,8,123,0,16384,y = x^2 - 1
+digm forced 50% of shortest,9,527,0,7721,7
+digm forced 50% of shortest,10,848,0,3685,0
+digm forced 50% of shortest,11,128,0,5926,"\text{The set of points } (x, y, z) \text{ such that } x + y + z = 75 \text{ and } x, y, z > 0"
+digm forced 50% of shortest,12,97,0,3603,\dfrac{1}{4}
+digm forced 50% of shortest,13,151,0,8839,14
+digm forced 50% of shortest,14,94,0,2945,2043231
+digm forced 50% of shortest,15,106,0,5666,6
+digm forced 50% of shortest,16,54,0,16384,
+digm forced 50% of shortest,17,242,0,7350,12
+digm forced 50% of shortest,18,212,0,16384,
+digm forced 50% of shortest,19,506,0,3398,60^\circ
+digm forced 50% of shortest,20,597,0,3688,10
+digm forced 50% of shortest,21,108,0,13084,-1
+digm forced 50% of shortest,22,271,0,16384,
+digm forced 50% of shortest,23,99,0,14327,41
+digm forced 50% of shortest,24,85,0,6620,16!
+digm forced 50% of shortest,25,74,0,16384,
+digm forced 50% of shortest,26,203,0,16384,
+digm forced 50% of shortest,27,131,0,10981,\dfrac{2}{3}
+digm forced 50% of shortest,28,109,0,7088,\sqrt{5}
+digm forced 50% of shortest,29,89,0,6795,419904
