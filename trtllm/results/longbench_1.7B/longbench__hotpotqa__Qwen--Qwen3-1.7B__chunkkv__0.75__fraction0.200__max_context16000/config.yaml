@@ -1,0 +1,26 @@
+dataset: longbench
+data_dir: hotpotqa
+model: Qwen/Qwen3-1.7B
+device: null
+press_name: chunkkv
+compression_ratio: 0.75
+key_channel_compression_ratio: null
+fraction: 0.2
+max_new_tokens: null
+max_context_length: 16000
+query_aware: false
+needle_depth: null
+compression_interval: null
+target_size: null
+hidden_states_buffer_size: null
+output_dir: /home/sjai/digm_lb/longbench_results
+log_level: INFO
+model_kwargs:
+  attn_implementation: sdpa
+  dtype: bfloat16
+  device_map: auto
+trust_remote_code: false
+press_init_command: ChunkKVPress(press=SnapKVPress(compression_ratio=0.75, window_size=64,
+  kernel_size=5), chunk_length=20)
+seed: 42
+fp8: false
