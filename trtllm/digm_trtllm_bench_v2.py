@@ -98,7 +98,7 @@ def main():
     configs = []
     for pol in a.policies.split(","):
         if pol == "digm":
-            configs += [(f"digm L{proto.SCORE_LAYER} c{proto.CHUNK} r{r:g}", "digm", r) for r in recents]
+            configs += [(f"digm L{proto.SCORE_LAYER if proto.SCORE_LAYER is not None else 'auto'} c{proto.CHUNK} r{r:g}", "digm", r) for r in recents]
         else:
             configs.append((pol, pol, proto.RECENT_FRAC))
     for label, pol, r in configs:

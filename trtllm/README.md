@@ -41,13 +41,15 @@ export PMIX_MCA_gds=hash TLLM_WORKER_USE_SINGLE_PROCESS=1
 | `digm_tasks.py` | Prompt generators (passkey; RULER-style multi-key NIAH) shared by both |
 | `digm_ablate.py` | Dev-set ablation (score layer, keep high/low, chunk size, recent share). Refuses the test seed. |
 | `digm_needle_retention.py` | Diagnostic: share of the target needle's tokens each method keeps |
+| `digm_ablate_q.py` | Dev-set ablation with the question in prefill: norm-only vs query-aware single-layer scoring, chunk size |
 | `results/` | CSV outputs of the runs reported below, and the dev ablation log |
 
 ## How to run
 
 Put all `.py` files in one folder. Settings come from environment variables:
-`DIGM_MODEL` (default `Qwen/Qwen3-0.6B`), `DIGM_LAYER`, `DIGM_CHUNK`, `DIGM_RECENT`, `DIGM_MAX_SEQ` (8192),
-`DIGM_MEM_FRAC` (KV share of free GPU memory, default 0.4).
+`DIGM_MODEL` (default `Qwen/Qwen3-0.6B`), `DIGM_LAYER` (default: number of layers / 4, read from the model),
+`DIGM_CHUNK` (8), `DIGM_RECENT` (0.25), `DIGM_MAX_SEQ` (8192), `DIGM_MEM_FRAC` (KV share of free GPU memory, 0.4).
+Geometry (layers, KV heads, head size, page size, pools) is read from the model and the KV cache manager, not hard-coded.
 
 ```bash
 # Sanity: budget = prompt length, compaction runs, output must match the stock engine exactly
@@ -83,7 +85,7 @@ decoding, test seed 0. Keep = share of prompt tokens retained.
 
 | Method | 0.6B, 25% | 0.6B, 50% | 1.7B, 25% | 1.7B, 50% |
 |---|---|---|---|---|
-| full cache (reference, 100% kept) | 28/30 | 28/30 | 29/30 | 29/30 |
+| full cache | 28/30 | | 29/30 | |
 | DIGM | 20/30 | 24/30 | 24/30 | 28/30 |
 | window (4 sinks + recent) | 7/30 | 15/30 | 7/30 | 15/30 |
 
@@ -91,7 +93,7 @@ decoding, test seed 0. Keep = share of prompt tokens retained.
 
 | Method | 0.6B, 25% | 0.6B, 50% | 1.7B, 25% | 1.7B, 50% |
 |---|---|---|---|---|
-| full cache (reference, 100% kept) | 27/30 | 27/30 | 29/30 | 29/30 |
+| full cache | 27/30 | | 29/30 | |
 | DIGM | 18/30 | 23/30 | 24/30 | 29/30 |
 | KeyDiff | 1/30 | 10/30 | 13/30 | 25/30 |
 | ChunkKV (SnapKV, chunk 20) | 7/30 | 14/30 | 11/30 | 19/30 |

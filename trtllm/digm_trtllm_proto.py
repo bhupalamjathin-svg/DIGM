@@ -29,10 +29,11 @@ import torch
 import torch.nn.functional as F
 
 MODEL = os.environ.get("DIGM_MODEL", "Qwen/Qwen3-0.6B")
-SCORE_LAYER = int(os.environ.get("DIGM_LAYER", "1"))
+_L = os.environ.get("DIGM_LAYER")
+SCORE_LAYER = int(_L) if _L else None   # None: num_layers // 4, derived from the model at bind time
 # DIGM defaults from the kvpress implementation (recent_frac can be overridden for ablations)
-N_SINK, RECENT_FRAC, POOL = 4, float(os.environ.get("DIGM_RECENT", "0.5")), 5
-CHUNK = int(os.environ.get("DIGM_CHUNK", "1"))   # >1: average scores over fixed chunks, keep whole chunks
+N_SINK, RECENT_FRAC, POOL = 4, float(os.environ.get("DIGM_RECENT", "0.25")), 5
+CHUNK = int(os.environ.get("DIGM_CHUNK", "8"))   # >1: average scores over fixed chunks, keep whole chunks
 MAX_SEQ = int(os.environ.get("DIGM_MAX_SEQ", "8192"))
 MEM_FRAC = float(os.environ.get("DIGM_MEM_FRAC", "0.4"))
 POLICY = os.environ.get("DIGM_POLICY", "digm")  # "digm" | "window" (control: sinks + most recent only)
@@ -114,6 +115,9 @@ def install_digm():
                 layer_pool_ids=tuple(int(m.layer_to_pool_mapping_dict[m.layer_offsets[l]]) for l in layers),
             )
             self._layers = layers
+            self.score_layer = SCORE_LAYER if SCORE_LAYER is not None else len(layers) // 4
+            if not 0 <= self.score_layer < len(layers):
+                raise ValueError(f"[DIGM] score layer {self.score_layer} outside 0..{len(layers) - 1}")
             self._layout = layout
             dev = layout["layer_pools"][0].device
             cap = int(m.max_batch_size)
@@ -133,13 +137,13 @@ def install_digm():
                 layout, block_offsets=self._bo_dev, kept_ordinals=self._kept,
                 source_lengths=self._src_len, dense_destination_bases=self._dst_base,
                 dense_move_offsets=self._move_off, protected_tail_capacity=self._tail_cap),)
-            print(f"[DIGM] bound ({POLICY}, layer {SCORE_LAYER}, chunk {CHUNK}, recent {RECENT_FRAC}): {len(layers)} layers, score layer {SCORE_LAYER}, budget {self.budget}, "
+            print(f"[DIGM] bound ({POLICY}, layer {self.score_layer}, chunk {CHUNK}, recent {RECENT_FRAC}): {len(layers)} layers, score layer {self.score_layer}, budget {self.budget}, "
                   f"tail cap {self._tail_cap}, {int(m.tokens_per_block)}-token pages", flush=True)
 
         def _layer_keys(self, rid: int, P: int) -> torch.Tensor:
             m = self.kv_cache_manager
-            pages = m.get_batch_cache_indices([rid], layer_idx=SCORE_LAYER)[0]
-            buf = self._layout["layer_pools"][SCORE_LAYER]
+            pages = m.get_batch_cache_indices([rid], layer_idx=self.score_layer)[0]
+            buf = self._layout["layer_pools"][self.score_layer]
             k = buf[torch.as_tensor(pages, device=buf.device, dtype=torch.long), 0]   # [nb, H, T, D]
             H, D = k.shape[1], k.shape[3]
             return k.permute(1, 0, 2, 3).reshape(H, -1, D)[:, :P]
@@ -214,7 +218,8 @@ def install_digm():
                 if k < 2:
                     cache = self.kv_cache_manager.kv_cache_map.get(req.py_request_id)
                     n, c = _ntok(req), int(req.py_num_compressed_tokens)
-                    _trace(f"decode step {k + 1} end", req, cache, kv_stored=n - c)
+                    # the token sampled this step is already appended; its KV is written next step
+                    _trace(f"decode step {k + 1} end", req, cache, kv_stored=n - 1 - c)
                 self._steps[req.py_request_id] = k + 1
 
     # KVCM V2's history_length is monotonic and must stay <= capacity. The context update sets it to

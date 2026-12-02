@@ -1,0 +1,271 @@
+task,model,press,keep,length,ctx,kept,depth,answer,found,output
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,1972,1972,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,2011,2011,0.15,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,2050,2050,0.25,4601660,1,4601660. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,1963,1963,0.35,1314206,1,1314206. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,2044,2044,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,1998,1998,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,2056,2056,0.65,2838676,1,2838676. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,1976,1976,0.75,7763937,1,7763937. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,1982,1982,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,full,1.0,2000,2046,2046,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,4022,4022,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,3969,3969,0.15,8933525,1,8933525. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,3919,3919,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,4088,4088,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,4028,4028,0.45,7527393,1,7527393. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,3929,3929,0.55,9475091,1,9475091. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,3940,3940,0.65,8817698,1,8817698. The special magic number for velvet-or
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,3912,3912,0.75,5118201,1,5118201. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,4012,4012,0.85,4822505,1,4822505. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,4000,3980,3980,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,6967,6967,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,7018,7018,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,7005,7005,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,6971,6971,0.35,9019222,1,9019222. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,7378,7378,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,7237,7237,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,6919,6919,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,6979,6979,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,7116,7116,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,full,1.0,7000,6786,6786,0.95,7486705,1,7486705. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,1972,493,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,2011,502,0.15,3337438,0,3337.  The special magic number for frozen-meado
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,2050,512,0.25,4601660,1,4601660. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,1963,490,0.35,1314206,1,"1314206. To solve this, you need to"
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,2044,511,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,1998,499,0.55,9244368,0,9244339. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,2056,514,0.65,2838676,0,"3248563. Wait, let me check the text"
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,1976,494,0.75,7763937,1,7763937. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,1982,495,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,digmv,0.25,2000,2046,511,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,4022,1005,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,3969,992,0.15,8933525,1,8933525. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,3919,979,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,4088,1022,0.35,5662236,0,566222.  The special magic number for golden-ot
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,4028,1007,0.45,7527393,1,7527393. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,3929,982,0.55,9475091,1,"9475091.  Now, the question is: What"
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,3940,985,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,3912,978,0.75,5118201,0,5118200.  The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,4012,1003,0.85,4822505,1,4822505.  The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,digmv,0.25,4000,3980,995,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,6967,1741,0.05,3537338,1,3537338.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,7018,1754,0.15,4985637,1,"4985637.  Now, the question is: What"
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,7005,1751,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,6971,1742,0.35,9019222,1,9019222.  The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,7378,1844,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,7237,1809,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,6919,1729,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,6979,1744,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,7116,1779,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,digmv,0.25,7000,6786,1696,0.95,7486705,1,7486705. The special magic number for quiet-sum
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,1972,986,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,2011,1005,0.15,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,2050,1025,0.25,4601660,1,4601660. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,1963,981,0.35,1314206,1,1314206. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,2044,1022,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,1998,999,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,2056,1028,0.65,2838676,1,2838676. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,1976,988,0.75,7763937,1,7763937. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,1982,991,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,digmv,0.5,2000,2046,1023,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,4022,2011,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,3969,1984,0.15,8933525,1,8933525. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,3919,1959,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,4088,2044,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,4028,2014,0.45,7527393,1,7527393. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,3929,1964,0.55,9475091,1,9475091. The special magic number for crimson-at
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,3940,1970,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,3912,1956,0.75,5118201,0,5118200.  The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,4012,2006,0.85,4822505,1,"4822505.  Now, the question is: What"
+mk,Qwen/Qwen3-1.7B,digmv,0.5,4000,3980,1990,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,6967,3483,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,7018,3509,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,7005,3502,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,6971,3485,0.35,9019222,1,9019222. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,7378,3689,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,7237,3618,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,6919,3459,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,6979,3489,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,7116,3558,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,digmv,0.5,7000,6786,3393,0.95,7486705,1,7486705. The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,1972,493,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,2011,502,0.15,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,2050,512,0.25,4601660,1,4601660. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,1963,490,0.35,1314206,1,1314206. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,2044,511,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,1998,499,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,2056,514,0.65,2838676,1,2838676. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,1976,494,0.75,7763937,1,7763937. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,1982,495,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,digmq,0.25,2000,2046,511,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,4022,1005,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,3969,992,0.15,8933525,1,8933525. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,3919,979,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,4088,1022,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,4028,1007,0.45,7527393,1,7527393. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,3929,982,0.55,9475091,1,9475091. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,3940,985,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,3912,978,0.75,5118201,1,5118201. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,4012,1003,0.85,4822505,1,4822505. The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,digmq,0.25,4000,3980,995,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,6967,1741,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,7018,1754,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,7005,1751,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,6971,1742,0.35,9019222,1,9019222. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,7378,1844,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,7237,1809,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,6919,1729,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,6979,1744,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,7116,1779,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,digmq,0.25,7000,6786,1696,0.95,7486705,1,7486705. The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,1972,986,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,2011,1005,0.15,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,2050,1025,0.25,4601660,1,4601660. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,1963,981,0.35,1314206,1,1314206. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,2044,1022,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,1998,999,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,2056,1028,0.65,2838676,1,2838676. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,1976,988,0.75,7763937,1,7763937. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,1982,991,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,digmq,0.5,2000,2046,1023,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,4022,2011,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,3969,1984,0.15,8933525,1,8933525. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,3919,1959,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,4088,2044,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,4028,2014,0.45,7527393,1,7527393. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,3929,1964,0.55,9475091,1,9475091. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,3940,1970,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,3912,1956,0.75,5118201,1,5118201. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,4012,2006,0.85,4822505,1,4822505. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.5,4000,3980,1990,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,6967,3483,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,7018,3509,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,7005,3502,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,6971,3485,0.35,9019222,1,9019222. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,7378,3689,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,7237,3618,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,6919,3459,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,6979,3489,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,7116,3558,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,digmq,0.5,7000,6786,3393,0.95,7486705,1,7486705. The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,1972,472,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,2011,491,0.15,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,2050,490,0.25,4601660,1,4601660. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,1963,463,0.35,1314206,1,1314206. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,2044,484,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,1998,498,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,2056,496,0.65,2838676,1,2838676. The special magic number for bright-c
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,1976,476,0.75,7763937,1,7763937. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,1982,482,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,2000,2046,486,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,4022,982,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,3969,969,0.15,8933525,1,8933525. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,3919,979,0.25,3654821,1,3654821. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,4088,1008,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,4028,988,0.45,7527393,1,7527393. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,3929,969,0.55,9475091,1,9475091. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,3940,980,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,3912,972,0.75,5118201,1,5118201. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,4012,992,0.85,4822505,1,4822505. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,4000,3980,980,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,6967,1727,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,7018,1738,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,7005,1725,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,6971,1731,0.35,9019222,1,9019222. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,7378,1838,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,7237,1797,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,6919,1719,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,6979,1739,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,7116,1776,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,chunkkv,0.25,7000,6786,1686,0.95,7486705,1,7486705. The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,1972,972,0.05,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,2011,991,0.15,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,2050,1010,0.25,4601660,1,4601660. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,1963,963,0.35,1314206,1,1314206. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,2044,1004,0.45,8034982,1,8034982. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,1998,998,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,2056,1016,0.65,2838676,1,2838676. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,1976,976,0.75,7763937,1,7763937. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,1982,982,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,2000,2046,1006,0.95,7919275,1,7919275. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,4022,2002,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,3969,1969,0.15,8933525,1,8933525. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,3919,1959,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,4088,2028,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,4028,2008,0.45,7527393,1,7527393. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,3929,1949,0.55,9475091,1,9475091. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,3940,1960,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,3912,1952,0.75,5118201,1,5118201. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,4012,1992,0.85,4822505,1,4822505. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,4000,3980,1980,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,6967,3467,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,7018,3498,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,7005,3485,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,6971,3471,0.35,9019222,1,9019222. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,7378,3678,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,7237,3617,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,6919,3459,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,6979,3479,0.75,5353212,1,5353212. The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,7116,3556,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,chunkkv,0.5,7000,6786,3386,0.95,7486705,1,7486705. The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,1972,493,0.05,9922008,0,992000000000000
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,2011,502,0.15,3337438,1,33374383.  The special magic number for frozen
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,2050,512,0.25,4601660,1,4601660. The special magic number for hollow-p
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,1963,490,0.35,1314206,0,1314567890 The special magic number
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,2044,511,0.45,8034982,0,80931271. The special magic number for golden
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,1998,499,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,2056,514,0.65,2838676,0,2863528. The special magic number for bright-c
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,1976,494,0.75,7763937,0,777777777777777
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,1982,495,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,2000,2046,511,0.95,7919275,0,7917917.  The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,4022,1005,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,3969,992,0.15,8933525,0,"8935251.  Now, the question is: What"
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,3919,979,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,4088,1022,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,4028,1007,0.45,7527393,0,752752752752752
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,3929,982,0.55,9475091,1,9475091. The special magic number for crimson-at
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,3940,985,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,3912,978,0.75,5118201,1,5118201.  The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,4012,1003,0.85,4822505,0,48225005.  The special magic number for lunar
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,4000,3980,995,0.95,9149825,1,9149825. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,6967,1741,0.05,3537338,1,3537338.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,7018,1754,0.15,4985637,1,"4985637.  Now, the question is: What"
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,7005,1751,0.25,6528392,0,652839.  The special magic number for amber-falc
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,6971,1742,0.35,9019222,1,90192222.  The special magic number for silent
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,7378,1844,0.45,8948819,0,8948419. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,7237,1809,0.55,2979831,0,2978431. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,6919,1729,0.65,6469339,0,22910744. The special magic number for copper
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,6979,1744,0.75,5353212,0,535353535353535
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,7116,1779,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,snapkv,0.25,7000,6786,1696,0.95,7486705,1,7486705.  The special magic number for quiet-sum
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,1972,986,0.05,9922008,1,"9922008.  Now, using this number, what"
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,2011,1005,0.15,3337438,1,33374383.  The special magic number for frozen
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,2050,1025,0.25,4601660,1,4601660. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,1963,981,0.35,1314206,1,1314206. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,2044,1022,0.45,8034982,0,80345780. The special magic number for golden
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,1998,999,0.55,9244368,1,9244368. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,2056,1028,0.65,2838676,0,2837654. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,1976,988,0.75,7763937,0,7763957. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,1982,991,0.85,8195383,1,8195383. The special magic number for rusty-com
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,2000,2046,1023,0.95,7919275,1,7919275.  The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,4022,2011,0.05,5720867,1,5720867. The special magic number for granite-
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,3969,1984,0.15,8933525,0,893525. The special magic number for hollow-pine
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,3919,1959,0.25,3654821,1,3654821.  The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,4088,2044,0.35,5662236,1,5662236. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,4028,2014,0.45,7527393,0,7527390. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,3929,1964,0.55,9475091,1,"9475091.  Now, the question is: What"
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,3940,1970,0.65,8817698,1,8817698. To find the special magic number for
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,3912,1956,0.75,5118201,1,5118201.  The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,4012,2006,0.85,4822505,1,4822505.  The special magic number for lunar-b
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,4000,3980,1990,0.95,9149825,1,9149825.  The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,6967,3483,0.05,3537338,1,3537338. The special magic number for rapid-w
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,7018,3509,0.15,4985637,1,4985637. The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,7005,3502,0.25,6528392,1,6528392. The special magic number for amber-f
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,6971,3485,0.35,9019222,1,9019222.  The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,7378,3689,0.45,8948819,1,8948819. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,7237,3618,0.55,2979831,1,2979831. The special magic number for electric-m
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,6919,3459,0.65,6469339,0,2290744. The special magic number for copper-l
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,6979,3489,0.75,5353212,1,5353212.  The special magic number for scarlet
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,7116,3558,0.85,2862469,1,2862469. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,snapkv,0.5,7000,6786,3393,0.95,7486705,1,7486705.  The special magic number for quiet-sum

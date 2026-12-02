@@ -1,0 +1,34 @@
+[kvpress] model Qwen/Qwen3-1.7B, task mk, seed 0, 30 prompts; digmv = {'score_layer': 7, 'chunk': 8, 'recent_frac': 0.25}; digmq = {'score_layer': 14, 'mix': 'query', 'chunk': 8, 'recent_frac': 0.25}; question appended after compression
+[kvpress] full               keep=1.0   len~2000: 10/10 (7.9s)
+[kvpress] full               keep=1.0   len~4000: 10/10 (10.5s)
+[kvpress] full               keep=1.0   len~7000: 9/10 (16.2s)
+[kvpress] digmv              keep=0.25  len~2000: 6/10 (7.0s)
+[kvpress] digmv              keep=0.25  len~4000: 8/10 (9.9s)
+[kvpress] digmv              keep=0.25  len~7000: 10/10 (15.1s)
+[kvpress] digmv              keep=0.5   len~2000: 10/10 (6.9s)
+[kvpress] digmv              keep=0.5   len~4000: 9/10 (10.1s)
+[kvpress] digmv              keep=0.5   len~7000: 10/10 (15.4s)
+[kvpress] digmq              keep=0.25  len~2000: 4/10 (7.0s)
+[kvpress] digmq              keep=0.25  len~4000: 2/10 (10.1s)
+[kvpress] digmq              keep=0.25  len~7000: 2/10 (15.5s)
+[kvpress] digmq              keep=0.5   len~2000: 6/10 (7.0s)
+[kvpress] digmq              keep=0.5   len~4000: 5/10 (10.4s)
+[kvpress] digmq              keep=0.5   len~7000: 6/10 (16.1s)
+[kvpress] chunkkv            keep=0.25  len~2000: 4/10 (8.5s)
+[kvpress] chunkkv            keep=0.25  len~4000: 2/10 (12.7s)
+[kvpress] chunkkv            keep=0.25  len~7000: 5/10 (19.9s)
+[kvpress] chunkkv            keep=0.5   len~2000: 6/10 (9.8s)
+[kvpress] chunkkv            keep=0.5   len~4000: 4/10 (15.4s)
+[kvpress] chunkkv            keep=0.5   len~7000: 9/10 (25.4s)
+
+=== kvpress mk accuracy, Qwen/Qwen3-1.7B, question after (found / prompts) ===
+press                 keep   len~2000   len~4000   len~7000     total
+full                  1.00      10/10      10/10       9/10     29/30
+digmv                 0.25       6/10       8/10      10/10     24/30
+digmv                 0.50      10/10       9/10      10/10     29/30
+digmq                 0.25       4/10       2/10       2/10      8/30
+digmq                 0.50       6/10       5/10       6/10     17/30
+chunkkv               0.25       4/10       2/10       5/10     11/30
+chunkkv               0.50       6/10       4/10       9/10     19/30
+
+[kvpress] wrote /home/sjai/digm_v3/trtllm/kvpress_mk_Qwen3-1.7B.csv

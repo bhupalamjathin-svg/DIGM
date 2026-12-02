@@ -1,0 +1,42 @@
+[kvpress] model Qwen/Qwen3-1.7B, task mk, seed 0, 30 prompts; digmv = {'score_layer': 7, 'chunk': 8, 'recent_frac': 0.25}; digmq = {'score_layer': 14, 'mix': 'query', 'chunk': 8, 'recent_frac': 0.25}; question IN prefill (compressed with context)
+[kvpress] full               keep=1.0   len~2000: 10/10 (8.2s)
+[kvpress] full               keep=1.0   len~4000: 10/10 (9.8s)
+[kvpress] full               keep=1.0   len~7000: 9/10 (15.6s)
+[kvpress] digmv              keep=0.25  len~2000: 7/10 (6.9s)
+[kvpress] digmv              keep=0.25  len~4000: 8/10 (9.6s)
+[kvpress] digmv              keep=0.25  len~7000: 9/10 (14.7s)
+[kvpress] digmv              keep=0.5   len~2000: 10/10 (6.6s)
+[kvpress] digmv              keep=0.5   len~4000: 9/10 (9.7s)
+[kvpress] digmv              keep=0.5   len~7000: 9/10 (14.9s)
+[kvpress] digmq              keep=0.25  len~2000: 10/10 (6.7s)
+[kvpress] digmq              keep=0.25  len~4000: 10/10 (9.7s)
+[kvpress] digmq              keep=0.25  len~7000: 9/10 (15.0s)
+[kvpress] digmq              keep=0.5   len~2000: 10/10 (6.7s)
+[kvpress] digmq              keep=0.5   len~4000: 10/10 (9.8s)
+[kvpress] digmq              keep=0.5   len~7000: 9/10 (15.2s)
+[kvpress] chunkkv            keep=0.25  len~2000: 10/10 (7.9s)
+[kvpress] chunkkv            keep=0.25  len~4000: 10/10 (11.9s)
+[kvpress] chunkkv            keep=0.25  len~7000: 9/10 (18.9s)
+[kvpress] chunkkv            keep=0.5   len~2000: 10/10 (8.8s)
+[kvpress] chunkkv            keep=0.5   len~4000: 10/10 (14.0s)
+[kvpress] chunkkv            keep=0.5   len~7000: 9/10 (22.5s)
+[kvpress] snapkv             keep=0.25  len~2000: 4/10 (7.0s)
+[kvpress] snapkv             keep=0.25  len~4000: 7/10 (9.9s)
+[kvpress] snapkv             keep=0.25  len~7000: 5/10 (15.3s)
+[kvpress] snapkv             keep=0.5   len~2000: 7/10 (6.7s)
+[kvpress] snapkv             keep=0.5   len~4000: 8/10 (9.9s)
+[kvpress] snapkv             keep=0.5   len~7000: 9/10 (15.5s)
+
+=== kvpress mk accuracy, Qwen/Qwen3-1.7B, question in prefill (found / prompts) ===
+press                 keep   len~2000   len~4000   len~7000     total
+full                  1.00      10/10      10/10       9/10     29/30
+digmv                 0.25       7/10       8/10       9/10     24/30
+digmv                 0.50      10/10       9/10       9/10     28/30
+digmq                 0.25      10/10      10/10       9/10     29/30
+digmq                 0.50      10/10      10/10       9/10     29/30
+chunkkv               0.25      10/10      10/10       9/10     29/30
+chunkkv               0.50      10/10      10/10       9/10     29/30
+snapkv                0.25       4/10       7/10       5/10     16/30
+snapkv                0.50       7/10       8/10       9/10     24/30
+
+[kvpress] wrote /home/sjai/digm_v3/trtllm/kvpress_mk_Qwen3-1.7B_qin.csv

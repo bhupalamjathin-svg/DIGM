@@ -67,6 +67,7 @@ class DIGMPress(ScorerPress):
 
 
 DIGMV = dict(score_layer=1, chunk=1, recent_frac=0.5)   # set from --digm-* flags
+DIGMQ = dict(score_layer=14, mix="query", chunk=8, recent_frac=0.25)   # set from --digmq-* flags
 
 
 def make_press(name, cr):
@@ -76,6 +77,9 @@ def make_press(name, cr):
         return DIGMPress(compression_ratio=cr)
     if name == "digmv":
         return DIGMPress(compression_ratio=cr, **DIGMV)
+    if name == "digmq":   # single-layer, question-aware, chunked (see digm_ablate_q.py)
+        from digm_ablate_q import DIGMQPress
+        return DIGMQPress(compression_ratio=cr, **DIGMQ)
     if name == "chunkkv":
         if not hasattr(kvpress, "ChunkKVPress"):
             return "missing"
@@ -169,7 +173,11 @@ def main():
     ap.add_argument("--digm-layer", type=int, default=1, help="'digmv' press: score layer")
     ap.add_argument("--digm-chunk", type=int, default=1, help="'digmv' press: chunk size")
     ap.add_argument("--digm-recent", type=float, default=0.5, help="'digmv' press: recent share of the budget")
+    ap.add_argument("--digmq-layer", type=int, default=14, help="'digmq' press: score layer")
+    ap.add_argument("--digmq-chunk", type=int, default=8, help="'digmq' press: chunk size")
+    ap.add_argument("--digmq-mix", default="query", choices=["norm", "query", "both"])
     a = ap.parse_args()
+    DIGMQ.update(score_layer=a.digmq_layer, chunk=a.digmq_chunk, mix=a.digmq_mix)
     DIGMV.update(score_layer=a.digm_layer, chunk=a.digm_chunk, recent_frac=a.digm_recent)
     global QIN
     QIN = a.question_in_prefill
@@ -186,7 +194,7 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(a.model, attn_implementation="sdpa", device_map="cuda:0",
                                                  **dtype_kw).eval()
     cases = digm_tasks.make_cases(tok, a.task, lengths, depths, seed=a.seed)
-    print(f"[kvpress] model {a.model}, task {a.task}, seed {a.seed}, {len(cases)} prompts; digmv = {DIGMV}; "
+    print(f"[kvpress] model {a.model}, task {a.task}, seed {a.seed}, {len(cases)} prompts; digmv = {DIGMV}; digmq = {DIGMQ}; "
           f"question {'IN prefill (compressed with context)' if QIN else 'appended after compression'}",
           flush=True)
     rows, presses = [], [p for p in a.presses.split(",") if p]
