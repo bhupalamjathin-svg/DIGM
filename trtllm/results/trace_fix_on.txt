@@ -1,0 +1,12 @@
+[TRACE] prompt 1495 tokens, budget 352, chunked prefill 512, 32-token pages, history fix ON
+[12/02/2026-03:06:33] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[TRACE] prefill chunk end (KVCM update)    req=4  tokens=513  compressed=0  capacity=512  history=0  chunk_end_pos=512  history_update=held at 0 (workaround)
+[TRACE] prefill chunk end (KVCM update)    req=4  tokens=1495  compressed=0  capacity=1024  history=0  chunk_end_pos=1024  history_update=held at 0 (workaround)
+[TRACE] prefill chunk end (KVCM update)    req=4  tokens=1496  compressed=0  capacity=1495  history=0  chunk_end_pos=1495  history_update=held at 0 (workaround)
+[TRACE] prefill end, before compaction     req=4  tokens=1496  compressed=0  capacity=1495  history=0  kv_stored=1495
+[TRACE] after compaction + resize          req=4  tokens=1496  compressed=1143  capacity=352  history=0  kv_stored=352
+[TRACE] decode step 1 begin (after prepare) req=4  tokens=1496  compressed=1143  capacity=353  history=0  new_token_rope_pos=1495  new_token_physical_slot=352
+[TRACE] decode step 1 end                  req=4  tokens=1497  compressed=1143  capacity=353  history=0  kv_stored=354
+[TRACE] decode step 2 begin (after prepare) req=4  tokens=1497  compressed=1143  capacity=354  history=0  new_token_rope_pos=1496  new_token_physical_slot=353
+[TRACE] decode step 2 end                  req=4  tokens=1498  compressed=1143  capacity=-1  history=-1  kv_stored=355
+[TRACE] output: ' 68'

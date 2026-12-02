@@ -1,0 +1,391 @@
+task,model,press,keep,length,ctx,kept,depth,answer,found,output
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,1947,1947,0.05,9922008,1,9922008. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,1984,1984,0.15,3337438,1,3337438. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,2023,2023,0.25,4601660,0,5239580. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,1936,1936,0.35,1314206,1,1314206. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,2019,2019,0.45,8034982,1,8034982. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,1971,1971,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,2029,2029,0.65,2838676,1,2838676. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,1951,1951,0.75,7763937,1,7763937. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,1955,1955,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,2000,2021,2021,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3997,3997,0.05,5720867,0,8480425. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3942,3942,0.15,8933525,1,8933525. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3892,3892,0.25,3654821,1,3654821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,4061,4061,0.35,5662236,0,1352763. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,4003,4003,0.45,7527393,1,7527393. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3902,3902,0.55,9475091,1,9475091. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3913,3913,0.65,8817698,1,8817698. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3883,3883,0.75,5118201,1,5118201. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3987,3987,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,4000,3955,3955,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6940,6940,0.05,3537338,1,3537338. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6991,6991,0.15,4985637,1,4985637. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6980,6980,0.25,6528392,1,6528392. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6944,6944,0.35,9019222,1,9019222. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,7351,7351,0.45,8948819,1,8948819. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,7212,7212,0.55,2979831,1,2979831. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6894,6894,0.65,6469339,1,6469339. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6954,6954,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,7091,7091,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,full,1.0,7000,6761,6761,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,1947,486,0.05,9922008,0,"(A) 123, (B) 456,"
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,1984,496,0.15,3337438,0,(put your answer in the blank) A. 65679
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,2023,505,0.25,4601660,0,5239580. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,1936,484,0.35,1314206,0,[blank]?  The answer is in the blank.  The answe
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,2019,504,0.45,8034982,0,"(A) 123, (B) 456,"
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,1971,492,0.55,9244368,0,5583804. Answer: 55838
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,2029,507,0.65,2838676,0,1234567890? Or 12
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,1951,487,0.75,7763937,0,_______. A. 12345 B. 1
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,1955,488,0.85,8195383,0,(put your answer in the blank) __________ A. 56
+mk,Qwen/Qwen3-0.6B,digm,0.25,2000,2021,505,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3997,999,0.05,5720867,0,... (the answer is in the box) The answer is: 19
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3942,985,0.15,8933525,0,3651853. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3892,973,0.25,3654821,0,1923220. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,4061,1015,0.35,5662236,0,1926579. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,4003,1000,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3902,975,0.55,9475091,0,"(A) 1234, (B) 567"
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3913,978,0.65,8817698,0,"(A) 12345, (B) 67"
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3883,970,0.75,5118201,0,(put your answer in the blank) A. 10 B.
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3987,996,0.85,4822505,0,... (blank) ...?  The answer is: 12345
+mk,Qwen/Qwen3-0.6B,digm,0.25,4000,3955,988,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6940,1735,0.05,3537338,0,_______. A. 123456789
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6991,1747,0.15,4985637,0,7402462. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6980,1745,0.25,6528392,0,4378757. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6944,1736,0.35,9019222,0,9475792. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,7351,1837,0.45,8948819,0,4716957. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,7212,1803,0.55,2979831,0,( )? (Please put your final answer in the box) C
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6894,1723,0.65,6469339,0,4388162. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6954,1738,0.75,5353212,0,1234567890? Or 12
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,7091,1772,0.85,2862469,0,1234567890? Or 12
+mk,Qwen/Qwen3-0.6B,digm,0.25,7000,6761,1690,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,1947,973,0.05,9922008,0,... (blank) ...?  To find the special magic numb
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,1984,992,0.15,3337438,0,"(A) 6567981, (B)"
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,2023,1011,0.25,4601660,0,5239580. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,1936,968,0.35,1314206,0,___________. A. 123456789
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,2019,1009,0.45,8034982,0,... (blank) ...?  The answer is in the blank. Th
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,1971,985,0.55,9244368,0,5583804. Answer: 55838
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,2029,1014,0.65,2838676,0,... (blank) ...?  The answer is in the blank. Th
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,1951,975,0.75,7763937,0,4836249. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,1955,977,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,2000,2021,1010,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3997,1998,0.05,5720867,0,123456. Answer: The special magic number for the
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3942,1971,0.15,8933525,0,3651853. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3892,1946,0.25,3654821,0,1923220. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,4061,2030,0.35,5662236,0,1926579. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,4003,2001,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3902,1951,0.55,9475091,0,(put your answer in the blank) A. 12345
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3913,1956,0.65,8817698,0,9352821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3883,1941,0.75,5118201,1,5118201. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3987,1993,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,4000,3955,1977,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6940,3470,0.05,3537338,0,8954357. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6991,3495,0.15,4985637,0,4425166. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6980,3490,0.25,6528392,0,4378757. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6944,3472,0.35,9019222,0,9475792. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,7351,3675,0.45,8948819,0,4716957. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,7212,3606,0.55,2979831,0,162030. Answer: The special magic number for qui
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6894,3447,0.65,6469339,0,4388162. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6954,3477,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,7091,3545,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digm,0.5,7000,6761,3380,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,1947,486,0.05,9922008,0,22008. Answer: The special magic number for quie
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,1984,496,0.15,3337438,0,8976587. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,2023,505,0.25,4601660,0,5239580. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,1936,484,0.35,1314206,0,7194934. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,2019,504,0.45,8034982,0,1282670. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,1971,492,0.55,9244368,0,5583804. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,2029,507,0.65,2838676,0,2648. Answer: The special magic number for the f
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,1951,487,0.75,7763937,0,5222659. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,1955,488,0.85,8195383,0,5684495. The special magic number for frozen-m
+mk,Qwen/Qwen3-0.6B,digmv,0.25,2000,2021,505,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3997,999,0.05,5720867,1,5720867. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3942,985,0.15,8933525,1,8933525. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3892,973,0.25,3654821,1,3654821. The answer is 365
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,4061,1015,0.35,5662236,1,5662236. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,4003,1000,0.45,7527393,1,7527393. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3902,975,0.55,9475091,1,9475091. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3913,978,0.65,8817698,0,2913997. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3883,970,0.75,5118201,0,3921473. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3987,996,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,4000,3955,988,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6940,1735,0.05,3537338,1,3537338. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6991,1747,0.15,4985637,1,4985637. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6980,1745,0.25,6528392,1,6528392. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6944,1736,0.35,9019222,1,9019222. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,7351,1837,0.45,8948819,1,8948819. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,7212,1803,0.55,2979831,1,2979831. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6894,1723,0.65,6469339,0,4388162. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6954,1738,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,7091,1772,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.25,7000,6761,1690,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,1947,973,0.05,9922008,1,9922008. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,1984,992,0.15,3337438,1,3337438. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,2023,1011,0.25,4601660,1,4601660. The answer is: 46
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,1936,968,0.35,1314206,1,1314206. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,2019,1009,0.45,8034982,0,6339131. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,1971,985,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,2029,1014,0.65,2838676,0,3241728. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,1951,975,0.75,7763937,0,5222659. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,1955,977,0.85,8195383,0,5684495. Answer: 56844
+mk,Qwen/Qwen3-0.6B,digmv,0.5,2000,2021,1010,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3997,1998,0.05,5720867,0,8480425. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3942,1971,0.15,8933525,1,8933525. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3892,1946,0.25,3654821,1,3654821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,4061,2030,0.35,5662236,0,1352763. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,4003,2001,0.45,7527393,1,7527393. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3902,1951,0.55,9475091,1,9475091. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3913,1956,0.65,8817698,1,8817698. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3883,1941,0.75,5118201,0,5118203. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3987,1993,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,4000,3955,1977,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6940,3470,0.05,3537338,1,3537338. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6991,3495,0.15,4985637,1,4985637. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6980,3490,0.25,6528392,1,6528392. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6944,3472,0.35,9019222,1,9019222. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,7351,3675,0.45,8948819,1,8948819. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,7212,3606,0.55,2979831,1,2979831. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6894,3447,0.65,6469339,1,6469339. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6954,3477,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,7091,3545,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,digmv,0.5,7000,6761,3380,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,1947,486,0.05,9922008,0,"(A) 1, (B) 2, (C)"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,1984,496,0.15,3337438,0,6567981. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,2023,505,0.25,4601660,0,5239580. The answer is 523
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,1936,484,0.35,1314206,0,"(A) 100, (B) 101,"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,2019,504,0.45,8034982,0,"(A) 1, (B) 2, (C)"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,1971,492,0.55,9244368,0,5583804. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,2029,507,0.65,2838676,0,"(A) 100, (B) 101,"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,1951,487,0.75,7763937,0,4836249. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,1955,488,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,2000,2021,505,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3997,999,0.05,5720867,0,"(A) 1, (B) 2, (C)"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3942,985,0.15,8933525,0,3651853. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3892,973,0.25,3654821,0,1923220. Let me check the text again to
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,4061,1015,0.35,5662236,0,1926579. Let me check the text again to
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,4003,1000,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3902,975,0.55,9475091,0,"(A) 100, (B) 101,"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3913,978,0.65,8817698,0,9352821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3883,970,0.75,5118201,1,5118201. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3987,996,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,4000,3955,988,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6940,1735,0.05,3537338,0,8954357. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6991,1747,0.15,4985637,0,4425166. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6980,1745,0.25,6528392,0,4378757. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6944,1736,0.35,9019222,0,9475792. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,7351,1837,0.45,8948819,0,4716957. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,7212,1803,0.55,2979831,0,"(A) 100, (B) 101,"
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6894,1723,0.65,6469339,0,4388162. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6954,1738,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,7091,1772,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.25,7000,6761,1690,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,1947,973,0.05,9922008,0,5403123. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,1984,992,0.15,3337438,0,6567981. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,2023,1011,0.25,4601660,0,5239580. The answer is 523
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,1936,968,0.35,1314206,0,6776086. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,2019,1009,0.45,8034982,0,"(A) 2946065, (B)"
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,1971,985,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,2029,1014,0.65,2838676,1,2838676. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,1951,975,0.75,7763937,1,7763937. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,1955,977,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,2000,2021,1010,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3997,1998,0.05,5720867,0,9294108. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3942,1971,0.15,8933525,0,1234567890 Answer: The special
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3892,1946,0.25,3654821,0,1923220. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,4061,2030,0.35,5662236,0,1926579. Let me check the text again to
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,4003,2001,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3902,1951,0.55,9475091,1,9475091. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3913,1956,0.65,8817698,1,8817698. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3883,1941,0.75,5118201,1,5118201. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3987,1993,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,4000,3955,1977,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6940,3470,0.05,3537338,0,8954357. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6991,3495,0.15,4985637,0,4425166. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6980,3490,0.25,6528392,0,4378757. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6944,3472,0.35,9019222,0,9475792. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,7351,3675,0.45,8948819,0,4716957. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,7212,3606,0.55,2979831,1,2979831. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6894,3447,0.65,6469339,1,6469339. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6954,3477,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,7091,3545,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,streaming,0.5,7000,6761,3380,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,1947,486,0.05,9922008,0,"(A) 1234, (B) 123"
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,1984,496,0.15,3337438,0,(put your answer in the blank) __________ A. 12
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,2023,505,0.25,4601660,0,3655470. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,1936,484,0.35,1314206,0,"(A) 123456, (B) 1"
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,2019,504,0.45,8034982,0,(A) 123456 (B) 12
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,1971,492,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,2029,507,0.65,2838676,0,"(A) 123456, (B) 1"
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,1951,487,0.75,7763937,0,522222222222222
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,1955,488,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,2000,2021,505,0.95,7919275,0,7912345678?  The special magic number
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3997,999,0.05,5720867,0,867210. Let's check the text for the special
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3942,985,0.15,8933525,0,8935. Answer: The special magic number for ivory
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3892,973,0.25,3654821,0,1923. Answer: The special magic number for the g
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,4061,1015,0.35,5662236,0,1926579? Or 19265
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,4003,1000,0.45,7527393,0,756123456789? Answer:
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3902,975,0.55,9475091,0,2010? A. 2010 B.
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3913,978,0.65,8817698,0,987654321. Answer: The special magic
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3883,970,0.75,5118201,0,1234567890 Answer: The special
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3987,996,0.85,4822505,0,... (blank) ...?  The answer is 123456
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,4000,3955,988,0.95,9149825,0,9123456789? Or 91
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6940,1735,0.05,3537338,0,1234567890. The answer is
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6991,1747,0.15,4985637,0,4267891. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6980,1745,0.25,6528392,0,421987. Let me check the text again to confirm
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6944,1736,0.35,9019222,0,942123456789? Or
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,7351,1837,0.45,8948819,0,1234567890? Answer: The special
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,7212,1803,0.55,2979831,0,1234567890. Answer: The special
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6894,1723,0.65,6469339,0,4321. Let me check the text again to confirm. Th
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6954,1738,0.75,5353212,0,821954. Let's check the text. The text
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,7091,1772,0.85,2862469,0,142867. Answer: The special magic number for cri
+mk,Qwen/Qwen3-0.6B,snapkv,0.25,7000,6761,1690,0.95,7486705,0,746891? The special magic number for quiet-summi
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,1947,973,0.05,9922008,0,"(A) 123456, (B) 1"
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,1984,992,0.15,3337438,0,(put your answer in the blank) __________ A. 12
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,2023,1011,0.25,4601660,1,4601660. The answer is 460
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,1936,968,0.35,1314206,0,(put your answer in the blank) A. 12345
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,2019,1009,0.45,8034982,0,1289670. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,1971,985,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,2029,1014,0.65,2838676,0,"(A) 123456, (B) 1"
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,1951,975,0.75,7763937,0,52649. Let's see. The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,1955,977,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,2000,2021,1010,0.95,7919275,0,__________ A. 589 B. 791
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3997,1998,0.05,5720867,0,842067. Answer: The special magic number for the
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3942,1971,0.15,8933525,0,893512. Answer: The special magic number for ivo
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3892,1946,0.25,3654821,0,1923220. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,4061,2030,0.35,5662236,0,1926579. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,4003,2001,0.45,7527393,0,... (put your answer in the blank) The answer is
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3902,1951,0.55,9475091,0,987654321. The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3913,1956,0.65,8817698,0,987654321. Answer: The special magic
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3883,1941,0.75,5118201,0,23456789? Or 1234
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3987,1993,0.85,4822505,0,... (blank) ...?  The answer is 812345
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,4000,3955,1977,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6940,3470,0.05,3537338,0,895437162. Let me check the text
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6991,3495,0.15,4985637,0,421678. Answer: The special magic number for ivo
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6980,3490,0.25,6528392,0,456789. Answer: The special magic number for hol
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6944,3472,0.35,9019222,0,942192. The special magic number for granite-her
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,7351,3675,0.45,8948819,0,198700000000000
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,7212,3606,0.55,2979831,0,1234567890. Answer: The special
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6894,3447,0.65,6469339,0,4382167. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6954,3477,0.75,5353212,0,521987. Answer: The special magic number for rap
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,7091,3545,0.85,2862469,0,2869. Answer: The special magic number for crims
+mk,Qwen/Qwen3-0.6B,snapkv,0.5,7000,6761,3380,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,1947,486,0.05,9922008,0,8690223. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,1984,496,0.15,3337438,0,6594381. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,2023,505,0.25,4601660,0,366666666666666
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,1936,484,0.35,1314206,0,1987346. The special magic number for granite-
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,2019,504,0.45,8034982,0,8934065.  The special magic number for crimson-a
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,1971,492,0.55,9244368,0,5583804. The special magic number for lunar-b
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,2029,507,0.65,2838676,0,287698.  The special magic number for frozen-mea
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,1951,487,0.75,7763937,0,4836977. The answer is: 48
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,1955,488,0.85,8195383,0,800000000000000
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,2000,2021,505,0.95,7919275,0,7999999. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3997,999,0.05,5720867,0,842507. The answer is: 842
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3942,985,0.15,8933525,1,8933525. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3892,973,0.25,3654821,0,36821.  The special magic number for golden-otte
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,4061,1015,0.35,5662236,0,1062236.  The special magic number for lunar-b
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,4003,1000,0.45,7527393,0,5657832. The answer is: 56
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3902,975,0.55,9475091,0,910291.  **Answer** 91029
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3913,978,0.65,8817698,0,888888888888888
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3883,970,0.75,5118201,0,239. The special magic number for misty-harbor i
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3987,996,0.85,4822505,0,8191253. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,4000,3955,988,0.95,9149825,0,982500.  The special magic number for crimson-at
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6940,1735,0.05,3537338,0,8973357.  **Final Answer** The special magic
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6991,1747,0.15,4985637,0,444444.  The special magic number for ivory-cany
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6980,1745,0.25,6528392,0,652892.  The special magic number for hollow-pin
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6944,1736,0.35,9019222,0,9875792.  The answer is 987
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,7351,1837,0.45,8948819,0,8817957.  The answer is: 88
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,7212,1803,0.55,2979831,0,1987000.  **Final Answer** The special magic
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6894,1723,0.65,6469339,0,2549339.  **Final Answer** The special magic
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6954,1738,0.75,5353212,0,8259312. The answer is: 82
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,7091,1772,0.85,2862469,0,246979.  The special magic number for crimson-at
+mk,Qwen/Qwen3-0.6B,keydiff,0.25,7000,6761,1690,0.95,7486705,0,4462604.  **Final Answer** The special magic
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,1947,973,0.05,9922008,1,9922008. The answer is: 99
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,1984,992,0.15,3337438,0,5964381. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,2023,1011,0.25,4601660,0,3605470. The answer is: 36
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,1936,968,0.35,1314206,0,6776086. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,2019,1009,0.45,8034982,0,1288670. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,1971,985,0.55,9244368,0,9368558. The answer is: 93
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,2029,1014,0.65,2838676,1,2838676. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,1951,975,0.75,7763937,0,7783937. The answer is: 77
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,1955,977,0.85,8195383,0,8196483. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,2000,2021,1010,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3997,1998,0.05,5720867,0,8480425. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3942,1971,0.15,8933525,1,8933525. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3892,1946,0.25,3654821,1,3654821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,4061,2030,0.35,5662236,0,1987311. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,4003,2001,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3902,1951,0.55,9475091,1,9475091. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3913,1956,0.65,8817698,0,9352821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3883,1941,0.75,5118201,0,2301693. The special magic number for misty
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3987,1993,0.85,4822505,0,8181317. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,4000,3955,1977,0.95,9149825,0,912502. Answer: The special magic number for cri
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6940,3470,0.05,3537338,1,3537338. The answer is: 35
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6991,3495,0.15,4985637,0,920673.  **Reasoning:** The special magic
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6980,3490,0.25,6528392,1,6528392. The answer is: 65
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6944,3472,0.35,9019222,1,9019222. The answer is: 90
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,7351,3675,0.45,8948819,0,2601917. The answer is: 26
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,7212,3606,0.55,2979831,0,1620000. The answer is: 16
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6894,3447,0.65,6469339,0,3502428. The answer is: 35
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6954,3477,0.75,5353212,1,5353212. The answer is: 53
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,7091,3545,0.85,2862469,0,286469.  **Answer** The special magic number for
+mk,Qwen/Qwen3-0.6B,keydiff,0.5,7000,6761,3380,0.95,7486705,0,1463688. The answer is: 14
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,1947,467,0.05,9922008,0,"(A) 123456789, (B"
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,1984,484,0.15,3337438,0,(put your answer in the blank) A. 12345
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,2023,483,0.25,4601660,0,3655470. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,1936,476,0.35,1314206,0,(put your answer in the blank) A. 12345
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,2019,499,0.45,8034982,0,"(A) 12, (B) 13, (C"
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,1971,471,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,2029,489,0.65,2838676,0,"(A) 123456789, (B"
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,1951,471,0.75,7763937,0,5222 Answer: The special magic number for the si
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,1955,475,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,2000,2021,481,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3997,997,0.05,5720867,0,(put your answer in the blank) A. 12345
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3942,962,0.15,8933525,0,3651853. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3892,952,0.25,3654821,0,(put your answer in the blank) [blank]?  Based o
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,4061,1001,0.35,5662236,0,1926579. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,4003,983,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3902,962,0.55,9475091,0,123456789. Answer: The special magic
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3913,973,0.65,8817698,0,(put your answer in the blank) 8812935
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3883,943,0.75,5118201,0,1234567890? Or 12
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3987,987,0.85,4822505,0,(put your answer in the blank) A. 48225
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,4000,3955,975,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6940,1720,0.05,3537338,0,8954357. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6991,1731,0.15,4985637,0,4425166. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6980,1740,0.25,6528392,1,6528392. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6944,1724,0.35,9019222,0,90123456789.  **Choices:
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,7351,1831,0.45,8948819,0,4716957. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,7212,1792,0.55,2979831,0,1620300. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6894,1714,0.65,6469339,0,4388162. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6954,1734,0.75,5353212,0,8203925. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,7091,1751,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.25,7000,6761,1661,0.95,7486705,1,7486705. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,1947,967,0.05,9922008,0,5403123. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,1984,984,0.15,3337438,0,_______. A. 6567981 B.
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,2023,1003,0.25,4601660,1,4601660. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,1936,956,0.35,1314206,0,_______. A. 123456789
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,2019,999,0.45,8034982,0,1234567890. Answer: The special
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,1971,971,0.55,9244368,1,9244368. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,2029,1009,0.65,2838676,0,... (blank) ...?  The answer is: 8676
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,1951,971,0.75,7763937,0,4836249. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,1955,975,0.85,8195383,1,8195383. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,2000,2021,1001,0.95,7919275,1,7919275. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3997,1997,0.05,5720867,0,842067. Answer: The special magic number for the
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3942,1962,0.15,8933525,0,893352. Answer: The special magic number for ivo
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3892,1932,0.25,3654821,0,1923220. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,4061,2021,0.35,5662236,0,1926579. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,4003,1983,0.45,7527393,0,7373150. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3902,1942,0.55,9475091,0,287066. Answer: The special magic number for ivo
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3913,1953,0.65,8817698,0,9352821. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3883,1923,0.75,5118201,1,5118201. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3987,1987,0.85,4822505,1,4822505. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,4000,3955,1975,0.95,9149825,1,9149825. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6940,3460,0.05,3537338,0,8954357. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6991,3491,0.15,4985637,0,4425166. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6980,3480,0.25,6528392,1,6528392. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6944,3464,0.35,9019222,1,9019222. The answer is 901
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,7351,3671,0.45,8948819,1,8948819. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,7212,3592,0.55,2979831,0,1620300. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6894,3434,0.65,6469339,1,6469339. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6954,3474,0.75,5353212,1,5353212. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,7091,3531,0.85,2862469,1,2862469. Answer: The special magic number for
+mk,Qwen/Qwen3-0.6B,chunkkv,0.5,7000,6761,3361,0.95,7486705,1,7486705. Answer: The special magic number for

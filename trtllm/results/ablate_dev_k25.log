@@ -1,0 +1,60 @@
+DEV ablation: Qwen/Qwen3-0.6B, mk, seed 1, lengths [2000, 4000], keep 0.25, 20 prompts
+
+config                                           acc  target    hay   whole   sec
+full cache                                     20/20                           13
+streaming                                       5/20    0.25   0.25    5/20    16
+snapkv                                          2/20    0.34   0.25    0/20    17
+keydiff                                         3/20    0.46   0.25    0/20    16
+chunkkv(snapkv, 20)                             6/20                           15
+---------------------------------------------------------------------------------
+digm L1 low  chunk1   recent0.5 (current DIGM)    2/20    0.19   0.25    2/20    16
+digm L1 low  chunk1   recent0.25                2/20    0.23   0.25    2/20    16
+digm L1 low  chunk8   recent0.5                 2/20    0.24   0.25    2/20    16
+digm L1 low  chunk8   recent0.25                2/20    0.31   0.25    2/20    16
+digm L1 low  chunk16  recent0.5                 2/20    0.29   0.25    2/20    16
+digm L1 low  chunk16  recent0.25                2/20    0.29   0.25    2/20    15
+digm L1 high chunk1   recent0.5                 2/20    0.10   0.25    2/20    15
+digm L1 high chunk1   recent0.25                2/20    0.10   0.25    2/20    15
+digm L1 high chunk8   recent0.5                 2/20    0.11   0.25    2/20    16
+digm L1 high chunk8   recent0.25                2/20    0.11   0.25    2/20    15
+digm L1 high chunk16  recent0.5                 2/20    0.10   0.25    2/20    15
+digm L1 high chunk16  recent0.25                2/20    0.10   0.25    2/20    15
+digm L7 low  chunk1   recent0.5                 2/20    0.35   0.25    2/20    15
+digm L7 low  chunk1   recent0.25                4/20    0.44   0.25    2/20    15
+digm L7 low  chunk8   recent0.5                 7/20    0.40   0.25    2/20    15
+digm L7 low  chunk8   recent0.25                9/20    0.51   0.25    2/20    15
+digm L7 low  chunk16  recent0.5                 8/20    0.49   0.25    2/20    15
+digm L7 low  chunk16  recent0.25                8/20    0.56   0.25    2/20    15
+digm L7 high chunk1   recent0.5                 2/20    0.10   0.25    2/20    15
+digm L7 high chunk1   recent0.25                2/20    0.11   0.25    2/20    15
+digm L7 high chunk8   recent0.5                 2/20    0.10   0.25    2/20    15
+digm L7 high chunk8   recent0.25                2/20    0.10   0.25    2/20    15
+digm L7 high chunk16  recent0.5                 2/20    0.10   0.25    2/20    15
+digm L7 high chunk16  recent0.25                2/20    0.10   0.25    2/20    15
+digm L14 low  chunk1   recent0.5                2/20    0.40   0.25    2/20    15
+digm L14 low  chunk1   recent0.25               5/20    0.51   0.25    2/20    15
+digm L14 low  chunk8   recent0.5                4/20    0.45   0.25    2/20    16
+digm L14 low  chunk8   recent0.25               8/20    0.58   0.25    2/20    15
+digm L14 low  chunk16  recent0.5                3/20    0.50   0.25    2/20    15
+digm L14 low  chunk16  recent0.25               7/20    0.64   0.25    2/20    15
+digm L14 high chunk1   recent0.5                2/20    0.12   0.25    2/20    15
+digm L14 high chunk1   recent0.25               2/20    0.13   0.25    2/20    15
+digm L14 high chunk8   recent0.5                2/20    0.13   0.25    2/20    15
+digm L14 high chunk8   recent0.25               2/20    0.14   0.25    2/20    15
+digm L14 high chunk16  recent0.5                2/20    0.13   0.25    2/20    15
+digm L14 high chunk16  recent0.25               2/20    0.14   0.25    2/20    15
+digm L21 low  chunk1   recent0.5                6/20    0.50   0.25    2/20    15
+digm L21 low  chunk1   recent0.25               6/20    0.63   0.25    2/20    16
+digm L21 low  chunk8   recent0.5                6/20    0.52   0.25    2/20    15
+digm L21 low  chunk8   recent0.25               7/20    0.66   0.25    2/20    15
+digm L21 low  chunk16  recent0.5                7/20    0.54   0.25    2/20    15
+digm L21 low  chunk16  recent0.25               7/20    0.64   0.25    2/20    15
+digm L21 high chunk1   recent0.5                2/20    0.13   0.25    2/20    15
+digm L21 high chunk1   recent0.25               2/20    0.14   0.25    2/20    15
+digm L21 high chunk8   recent0.5                2/20    0.13   0.25    2/20    15
+digm L21 high chunk8   recent0.25               2/20    0.14   0.25    2/20    15
+digm L21 high chunk16  recent0.5                2/20    0.13   0.25    2/20    15
+digm L21 high chunk16  recent0.25               2/20    0.14   0.25    2/20    15
+
+acc = answer found; target = share of the target needle's tokens kept (avg over layers/heads);
+hay = share of other tokens kept; whole = prompts where every layer/head kept the full target needle.

@@ -1,0 +1,13 @@
+[TRACE] prompt 1495 tokens, budget 352, chunked prefill 512, 32-token pages, history fix OFF (stock KVCM)
+[12/02/2026-03:07:05] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[TRACE] prefill chunk end (KVCM update)    req=4  tokens=513  compressed=0  capacity=512  history=0  chunk_end_pos=512  history_update=set to 512 (stock)
+[TRACE] prefill chunk end (KVCM update)    req=4  tokens=1495  compressed=0  capacity=1024  history=512  chunk_end_pos=1024  history_update=set to 1024 (stock)
+[TRACE] prefill chunk end (KVCM update)    req=4  tokens=1496  compressed=0  capacity=1495  history=1024  chunk_end_pos=1495  history_update=set to 1495 (stock)
+[TRACE] prefill end, before compaction     req=4  tokens=1496  compressed=0  capacity=1495  history=1495  kv_stored=1495
+[12/02/2026-03:07:12] [TRT-LLM] [E] [_torch] Error in event loop: [DIGM] history 1495 > new capacity 352
+    raise RuntimeError(f"[DIGM] history {cache.history_length} > new capacity {self.budget + tail}")
+RuntimeError: [DIGM] history 1495 > new capacity 352
+    raise RuntimeError(f"[DIGM] history {cache.history_length} > new capacity {self.budget + tail}")
+RuntimeError: [DIGM] history 1495 > new capacity 352
+tensorrt_llm.executor.utils.RequestError: Event loop terminated with error: [DIGM] history 1495 > new capacity 352
+[TRACE] FAILED: RequestError: Event loop terminated with error: [DIGM] history 1495 > new capacity 352
