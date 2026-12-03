@@ -36,6 +36,7 @@ MAX_SEQ = int(os.environ.get("DIGM_MAX_SEQ", "8192"))
 MEM_FRAC = float(os.environ.get("DIGM_MEM_FRAC", "0.4"))
 POLICY = os.environ.get("DIGM_POLICY", "digm")  # "digm" | "window" (control: sinks + most recent only)
 DIGM_TAG = "__digm__"
+HOOK_MS = []      # (milliseconds, requests evicted) per context-step hook call that evicted something
 EVICT_LOG = []    # (request id, prefill tokens, retained tokens, evicted?, recompute replay?) per finished prefill
 # What to do when TRT-LLM replays prefill for a recompute-paused request (prompt + generated tokens):
 #   "all"  = treat it like any prefill (evict down to the budget; the original prototype behaviour)
@@ -165,6 +166,18 @@ def install_digm():
             return k.permute(1, 0, 2, 3).reshape(H, -1, D)[:, :P]
 
         def on_context_step_end(self, requests, **kwargs):
+            # Time the whole hook (scoring + compaction + resize). The engine sends a request's first token
+            # before update_resources() runs this hook, so the cost lands on the next step, not on TTFT.
+            torch.cuda.synchronize()
+            t = time.perf_counter()
+            n_before = len(EVICT_LOG)
+            self._on_context_step_end(requests, **kwargs)
+            torch.cuda.synchronize()
+            evicted = sum(1 for e in EVICT_LOG[n_before:] if e[3])
+            if evicted:
+                HOOK_MS.append(((time.perf_counter() - t) * 1e3, evicted))
+
+        def _on_context_step_end(self, requests, **kwargs):
             m = self.kv_cache_manager
             due = []
             self._prompt_only = []

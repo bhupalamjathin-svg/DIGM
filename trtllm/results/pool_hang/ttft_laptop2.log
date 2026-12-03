@@ -1,0 +1,101 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[ttft] Qwen/Qwen3-1.7B, GPU NVIDIA GeForce RTX 4070 Laptop GPU, DIGM keeps 25%, 5 reps, 128 new tokens, batch 2
+[12/03/2026-11:14:13] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-11:14:13] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-11:14:13] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 301.10it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:29,  6.99it/s]Loading weights concurrently:  39%|███▉      | 242/624 [00:00<00:00, 1203.76it/s]Loading weights concurrently:  65%|██████▌   | 408/624 [00:00<00:00, 1387.08it/s]Loading weights concurrently:  92%|█████████▏| 572/624 [00:00<00:00, 1472.15it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1291.04it/s]
+[12/03/2026-11:14:19] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33676800 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[ttft] P=  4096 full  TTFT    372.9 ms  hook   0.00 ms  decode    54.0 tok/s  kv kept 4096  batch e2e 72.5 tok/s
+[12/03/2026-11:15:07] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-11:15:07] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-11:15:07] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 165.85it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<07:23,  1.41it/s]Loading weights concurrently:  14%|█▍        | 86/624 [00:01<00:05, 106.21it/s]Loading weights concurrently:  17%|█▋        | 103/624 [00:01<00:04, 110.07it/s]Loading weights concurrently:  22%|██▏       | 135/624 [00:01<00:03, 143.82it/s]Loading weights concurrently:  27%|██▋       | 166/624 [00:01<00:02, 162.08it/s]Loading weights concurrently:  30%|██▉       | 187/624 [00:01<00:04, 102.91it/s]Loading weights concurrently:  33%|███▎      | 203/624 [00:02<00:05, 71.68it/s] Loading weights concurrently:  38%|███▊      | 234/624 [00:02<00:04, 86.78it/s]Loading weights concurrently:  43%|████▎     | 270/624 [00:02<00:02, 121.38it/s]Loading weights concurrently:  46%|████▋     | 290/624 [00:02<00:03, 105.69it/s]Loading weights concurrently:  57%|█████▋    | 358/624 [00:03<00:01, 191.13it/s]Loading weights concurrently:  71%|███████   | 442/624 [00:03<00:00, 302.62it/s]Loading weights concurrently:  83%|████████▎ | 517/624 [00:03<00:00, 391.58it/s]Loading weights concurrently:  95%|█████████▌| 593/624 [00:03<00:00, 442.25it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:03<00:00, 159.80it/s]
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] request 4: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 6: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 8: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 10: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 12: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 13: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 14: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 15: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 16: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[ttft] P=  4096 digm  TTFT    375.4 ms  hook   2.78 ms  decode    57.5 tok/s  kv kept 1024  batch e2e 82.5 tok/s
+[12/03/2026-11:15:57] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-11:15:57] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-11:15:57] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 264.67it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<02:46,  3.75it/s]Loading weights concurrently:  21%|██▏       | 133/624 [00:00<00:01, 454.75it/s]Loading weights concurrently:  35%|███▌      | 220/624 [00:00<00:00, 588.11it/s]Loading weights concurrently:  48%|████▊     | 300/624 [00:00<00:00, 628.56it/s]Loading weights concurrently:  63%|██████▎   | 395/624 [00:00<00:00, 711.34it/s]Loading weights concurrently:  81%|████████  | 505/624 [00:00<00:00, 815.95it/s]Loading weights concurrently:  99%|█████████▉| 617/624 [00:00<00:00, 877.84it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 672.74it/s]
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[ttft] P=  8192 full  TTFT    860.8 ms  hook   0.00 ms  decode    48.7 tok/s  kv kept 8192  batch e2e 53.6 tok/s
+[12/03/2026-11:16:54] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-11:16:54] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-11:16:54] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 278.43it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:43,  6.01it/s]Loading weights concurrently:  24%|██▍       | 149/624 [00:00<00:00, 682.20it/s]Loading weights concurrently:  45%|████▍     | 278/624 [00:00<00:00, 825.07it/s]Loading weights concurrently:  67%|██████▋   | 421/624 [00:00<00:00, 1006.13it/s]Loading weights concurrently:  85%|████████▍ | 530/624 [00:00<00:00, 995.07it/s] Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 900.82it/s]
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 2048, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 2048, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33682176 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] request 4: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 6: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 8: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 10: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 12: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 13: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 14: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 15: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 16: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[ttft] P=  8192 digm  TTFT    946.5 ms  hook   4.80 ms  decode    51.5 tok/s  kv kept 2048  batch e2e 55.6 tok/s
+[12/03/2026-11:17:52] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-11:17:52] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-11:17:52] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 355.81it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:39,  6.26it/s]Loading weights concurrently:  34%|███▍      | 214/624 [00:00<00:00, 970.30it/s]Loading weights concurrently:  62%|██████▏   | 388/624 [00:00<00:00, 1266.52it/s]Loading weights concurrently:  87%|████████▋ | 542/624 [00:00<00:00, 1347.56it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1171.79it/s]
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33686528 bytes
+[ttft] P= 16384 full  TTFT   2322.7 ms  hook   0.00 ms  decode    37.9 tok/s  kv kept 16384
+[12/03/2026-11:19:04] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-11:19:04] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-11:19:04] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 258.31it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<03:47,  2.74it/s]Loading weights concurrently:  18%|█▊        | 114/624 [00:00<00:01, 290.05it/s]Loading weights concurrently:  31%|███       | 192/624 [00:00<00:01, 388.80it/s]Loading weights concurrently:  39%|███▉      | 246/624 [00:00<00:00, 425.72it/s]Loading weights concurrently:  48%|████▊     | 300/624 [00:00<00:00, 454.26it/s]Loading weights concurrently:  57%|█████▋    | 354/624 [00:01<00:00, 403.80it/s]Loading weights concurrently:  70%|███████   | 439/624 [00:01<00:00, 499.88it/s]Loading weights concurrently:  79%|███████▉  | 495/624 [00:01<00:00, 478.93it/s]Loading weights concurrently:  88%|████████▊ | 547/624 [00:01<00:00, 414.35it/s]Loading weights concurrently:  95%|█████████▌| 593/624 [00:01<00:00, 344.34it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:01<00:00, 362.23it/s]
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 4096, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 4096, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33685504 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes

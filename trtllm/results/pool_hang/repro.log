@@ -1,0 +1,18 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+[12/03/2026-12:05:01] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-12:05:01] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-12:05:01] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 389.32it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:40,  6.22it/s]Loading weights concurrently:  32%|███▏      | 198/624 [00:00<00:00, 929.22it/s]Loading weights concurrently:  50%|█████     | 314/624 [00:00<00:00, 1021.77it/s]Loading weights concurrently:  69%|██████▉   | 430/624 [00:00<00:00, 1015.82it/s]Loading weights concurrently:  87%|████████▋ | 540/624 [00:00<00:00, 1039.43it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 910.24it/s] 
+[12/03/2026-12:05:06] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33686784 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[repro] submitting one 16384-token prompt (fraction 0.68, max_seq_len 16512)
+[repro] finished in 2.1 s, 1 token(s)
