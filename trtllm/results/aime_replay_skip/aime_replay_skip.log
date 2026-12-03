@@ -1,0 +1,159 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[aime] Qwen/Qwen3-1.7B: 30 problems, prompt tokens min 47 / median 128 / max 848; max new tokens 16384
+[12/02/2026-17:15:20] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/02/2026-17:15:20] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/02/2026-17:15:20] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 109.81it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<04:21,  2.38it/s]Loading weights concurrently:  23%|██▎       | 145/624 [00:00<00:01, 365.53it/s]Loading weights concurrently:  37%|███▋      | 228/624 [00:00<00:00, 450.72it/s]Loading weights concurrently:  48%|████▊     | 302/624 [00:00<00:00, 522.35it/s]Loading weights concurrently:  60%|██████    | 376/624 [00:00<00:00, 548.02it/s]Loading weights concurrently:  71%|███████▏  | 445/624 [00:01<00:00, 492.40it/s]Loading weights concurrently:  85%|████████▌ | 531/624 [00:01<00:00, 574.01it/s]Loading weights concurrently:  99%|█████████▊| 616/624 [00:01<00:00, 627.76it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:01<00:00, 461.93it/s]
+[12/02/2026-17:15:27] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[DIGM] bound (digm, replay skip, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33719296 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, replay skip, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33695232 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+Processed requests:   0%|          | 0/30 [00:00<?, ?it/s]Processed requests:   3%|▎         | 1/30 [01:13<35:34, 73.59s/it][DIGM] replay of request 8: 1487 tokens kept (skip policy), capacity 1487, history 0
+[DIGM] replay of request 7: 5761 tokens kept (skip policy), capacity 5761, history 0
+[DIGM] replay of request 9: 418 tokens kept (skip policy), capacity 418, history 0
+[DIGM] replay of request 8: 3232 tokens kept (skip policy), capacity 3232, history 0
+[DIGM] replay of request 9: 1189 tokens kept (skip policy), capacity 1189, history 0
+[DIGM] replay of request 9: 2177 tokens kept (skip policy), capacity 2177, history 0
+Processed requests:   7%|▋         | 2/30 [05:59<1:32:43, 198.70s/it][DIGM] replay of request 7: 7841 tokens kept (skip policy), capacity 7841, history 0
+[DIGM] replay of request 8: 5311 tokens kept (skip policy), capacity 5311, history 0
+[DIGM] replay of request 9: 3521 tokens kept (skip policy), capacity 3521, history 0
+Processed requests:  13%|█▎        | 4/30 [06:18<34:40, 80.00s/it]   [DIGM] replay of request 12: 2606 tokens kept (skip policy), capacity 2606, history 0
+[DIGM] replay of request 11: 4001 tokens kept (skip policy), capacity 4001, history 0
+[DIGM] replay of request 12: 2917 tokens kept (skip policy), capacity 2917, history 0
+Processed requests:  17%|█▋        | 5/30 [10:07<52:29, 125.99s/it][DIGM] replay of request 10: 6039 tokens kept (skip policy), capacity 6039, history 0
+[DIGM] replay of request 11: 4801 tokens kept (skip policy), capacity 4801, history 0
+[DIGM] replay of request 12: 3621 tokens kept (skip policy), capacity 3621, history 0
+[DIGM] replay of request 13: 1135 tokens kept (skip policy), capacity 1135, history 0
+[DIGM] replay of request 12: 4613 tokens kept (skip policy), capacity 4613, history 0
+[DIGM] replay of request 13: 2145 tokens kept (skip policy), capacity 2145, history 0
+[DIGM] replay of request 13: 2433 tokens kept (skip policy), capacity 2433, history 0
+Processed requests:  23%|██▎       | 7/30 [14:06<47:10, 123.06s/it][DIGM] replay of request 11: 8107 tokens kept (skip policy), capacity 8107, history 0
+[DIGM] replay of request 12: 6145 tokens kept (skip policy), capacity 6145, history 0
+[DIGM] replay of request 13: 4065 tokens kept (skip policy), capacity 4065, history 0
+[DIGM] replay of request 14: 1633 tokens kept (skip policy), capacity 1633, history 0
+[DIGM] replay of request 14: 2145 tokens kept (skip policy), capacity 2145, history 0
+Processed requests:  27%|██▋       | 8/30 [17:19<51:29, 140.44s/it][DIGM] replay of request 12: 7745 tokens kept (skip policy), capacity 7745, history 0
+[DIGM] replay of request 13: 5665 tokens kept (skip policy), capacity 5665, history 0
+[DIGM] replay of request 14: 3681 tokens kept (skip policy), capacity 3681, history 0
+[DIGM] replay of request 14: 3809 tokens kept (skip policy), capacity 3809, history 0
+[DIGM] replay of request 15: 1185 tokens kept (skip policy), capacity 1185, history 0
+[DIGM] replay of request 15: 1921 tokens kept (skip policy), capacity 1921, history 0
+Processed requests:  30%|███       | 9/30 [20:39<54:40, 156.22s/it][DIGM] replay of request 13: 7681 tokens kept (skip policy), capacity 7681, history 0
+[DIGM] replay of request 14: 5505 tokens kept (skip policy), capacity 5505, history 0
+[DIGM] replay of request 15: 3489 tokens kept (skip policy), capacity 3489, history 0
+[DIGM] replay of request 15: 3745 tokens kept (skip policy), capacity 3745, history 0
+[DIGM] replay of request 16: 1153 tokens kept (skip policy), capacity 1153, history 0
+[DIGM] replay of request 16: 1921 tokens kept (skip policy), capacity 1921, history 0
+Processed requests:  33%|███▎      | 10/30 [23:57<55:54, 167.74s/it][DIGM] replay of request 14: 7648 tokens kept (skip policy), capacity 7648, history 0
+[DIGM] replay of request 15: 5472 tokens kept (skip policy), capacity 5472, history 0
+[DIGM] replay of request 16: 3457 tokens kept (skip policy), capacity 3457, history 0
+[DIGM] replay of request 16: 3746 tokens kept (skip policy), capacity 3746, history 0
+[DIGM] replay of request 17: 1206 tokens kept (skip policy), capacity 1206, history 0
+[DIGM] replay of request 17: 1942 tokens kept (skip policy), capacity 1942, history 0
+Processed requests:  37%|███▋      | 11/30 [27:37<57:43, 182.31s/it][DIGM] replay of request 15: 7647 tokens kept (skip policy), capacity 7647, history 0
+[DIGM] replay of request 16: 5473 tokens kept (skip policy), capacity 5473, history 0
+[DIGM] replay of request 17: 3478 tokens kept (skip policy), capacity 3478, history 0
+[DIGM] replay of request 17: 3766 tokens kept (skip policy), capacity 3766, history 0
+[DIGM] replay of request 18: 1153 tokens kept (skip policy), capacity 1153, history 0
+[DIGM] replay of request 18: 1900 tokens kept (skip policy), capacity 1900, history 0
+Processed requests:  40%|████      | 12/30 [30:59<56:27, 188.17s/it][DIGM] replay of request 16: 7649 tokens kept (skip policy), capacity 7649, history 0
+[DIGM] replay of request 17: 5473 tokens kept (skip policy), capacity 5473, history 0
+[DIGM] replay of request 18: 3457 tokens kept (skip policy), capacity 3457, history 0
+[DIGM] replay of request 18: 3745 tokens kept (skip policy), capacity 3745, history 0
+[DIGM] replay of request 19: 1162 tokens kept (skip policy), capacity 1162, history 0
+[DIGM] replay of request 19: 1921 tokens kept (skip policy), capacity 1921, history 0
+Processed requests:  43%|████▎     | 13/30 [34:21<54:27, 192.19s/it][DIGM] replay of request 17: 7649 tokens kept (skip policy), capacity 7649, history 0
+[DIGM] replay of request 18: 5472 tokens kept (skip policy), capacity 5472, history 0
+[DIGM] replay of request 19: 3457 tokens kept (skip policy), capacity 3457, history 0
+[DIGM] replay of request 19: 3745 tokens kept (skip policy), capacity 3745, history 0
+[DIGM] replay of request 20: 1141 tokens kept (skip policy), capacity 1141, history 0
+[DIGM] replay of request 20: 1909 tokens kept (skip policy), capacity 1909, history 0
+[DIGM] replay of request 21: 1345 tokens kept (skip policy), capacity 1345, history 0
+Processed requests:  47%|████▋     | 14/30 [37:46<52:15, 195.96s/it][DIGM] replay of request 18: 7647 tokens kept (skip policy), capacity 7647, history 0
+[DIGM] replay of request 20: 3703 tokens kept (skip policy), capacity 3703, history 0
+[DIGM] replay of request 21: 2305 tokens kept (skip policy), capacity 2305, history 0
+[DIGM] replay of request 22: 1108 tokens kept (skip policy), capacity 1108, history 0
+[DIGM] replay of request 21: 3562 tokens kept (skip policy), capacity 3562, history 0
+[DIGM] replay of request 23: 903 tokens kept (skip policy), capacity 903, history 0
+[DIGM] replay of request 22: 2485 tokens kept (skip policy), capacity 2485, history 0
+[DIGM] replay of request 23: 1281 tokens kept (skip policy), capacity 1281, history 0
+[DIGM] replay of request 23: 1709 tokens kept (skip policy), capacity 1709, history 0
+Processed requests:  50%|█████     | 15/30 [41:11<49:36, 198.41s/it][DIGM] replay of request 21: 5513 tokens kept (skip policy), capacity 5513, history 0
+[DIGM] replay of request 22: 3777 tokens kept (skip policy), capacity 3777, history 0
+[DIGM] replay of request 23: 2509 tokens kept (skip policy), capacity 2509, history 0
+[DIGM] replay of request 24: 1857 tokens kept (skip policy), capacity 1857, history 0
+[DIGM] replay of request 23: 4388 tokens kept (skip policy), capacity 4388, history 0
+[DIGM] replay of request 24: 2560 tokens kept (skip policy), capacity 2560, history 0
+[DIGM] replay of request 24: 2717 tokens kept (skip policy), capacity 2717, history 0
+Processed requests:  60%|██████    | 18/30 [45:24<26:56, 134.67s/it][DIGM] replay of request 22: 7863 tokens kept (skip policy), capacity 7863, history 0
+[DIGM] replay of request 23: 5892 tokens kept (skip policy), capacity 5892, history 0
+[DIGM] replay of request 24: 4093 tokens kept (skip policy), capacity 4093, history 0
+[DIGM] replay of request 25: 1302 tokens kept (skip policy), capacity 1302, history 0
+[DIGM] replay of request 25: 1921 tokens kept (skip policy), capacity 1921, history 0
+Processed requests:  63%|██████▎   | 19/30 [48:32<26:45, 145.97s/it][DIGM] replay of request 23: 7745 tokens kept (skip policy), capacity 7745, history 0
+[DIGM] replay of request 24: 5692 tokens kept (skip policy), capacity 5692, history 0
+[DIGM] replay of request 25: 3585 tokens kept (skip policy), capacity 3585, history 0
+[DIGM] replay of request 25: 3718 tokens kept (skip policy), capacity 3718, history 0
+[DIGM] replay of request 26: 1281 tokens kept (skip policy), capacity 1281, history 0
+[DIGM] replay of request 26: 2017 tokens kept (skip policy), capacity 2017, history 0
+Processed requests:  67%|██████▋   | 20/30 [52:01<26:45, 160.59s/it][DIGM] replay of request 24: 7707 tokens kept (skip policy), capacity 7707, history 0
+[DIGM] replay of request 25: 5478 tokens kept (skip policy), capacity 5478, history 0
+[DIGM] replay of request 26: 3521 tokens kept (skip policy), capacity 3521, history 0
+[DIGM] replay of request 26: 3772 tokens kept (skip policy), capacity 3772, history 0
+[DIGM] replay of request 27: 1166 tokens kept (skip policy), capacity 1166, history 0
+[DIGM] replay of request 27: 1902 tokens kept (skip policy), capacity 1902, history 0
+Processed requests:  70%|███████   | 21/30 [55:34<26:00, 173.42s/it][DIGM] replay of request 25: 7617 tokens kept (skip policy), capacity 7617, history 0
+[DIGM] replay of request 26: 5467 tokens kept (skip policy), capacity 5467, history 0
+[DIGM] replay of request 27: 3457 tokens kept (skip policy), capacity 3457, history 0
+[DIGM] replay of request 27: 3751 tokens kept (skip policy), capacity 3751, history 0
+[DIGM] replay of request 28: 1167 tokens kept (skip policy), capacity 1167, history 0
+Processed requests:  73%|███████▎  | 22/30 [57:23<20:52, 156.58s/it][DIGM] replay of request 26: 7649 tokens kept (skip policy), capacity 7649, history 0
+[DIGM] replay of request 28: 1921 tokens kept (skip policy), capacity 1921, history 0
+[DIGM] replay of request 29: 650 tokens kept (skip policy), capacity 650, history 0
+[DIGM] replay of request 28: 2721 tokens kept (skip policy), capacity 2721, history 0
+[DIGM] replay of request 29: 1193 tokens kept (skip policy), capacity 1193, history 0
+[DIGM] replay of request 29: 2281 tokens kept (skip policy), capacity 2281, history 0
+Processed requests:  77%|███████▋  | 23/30 [1:00:49<19:50, 170.02s/it][DIGM] replay of request 27: 7647 tokens kept (skip policy), capacity 7647, history 0
+[DIGM] replay of request 28: 4960 tokens kept (skip policy), capacity 4960, history 0
+[DIGM] replay of request 29: 3393 tokens kept (skip policy), capacity 3393, history 0
+[DIGM] replay of request 30: 513 tokens kept (skip policy), capacity 513, history 0
+[DIGM] replay of request 29: 3874 tokens kept (skip policy), capacity 3874, history 0
+[DIGM] replay of request 31: 1104 tokens kept (skip policy), capacity 1104, history 0
+[DIGM] replay of request 30: 2193 tokens kept (skip policy), capacity 2193, history 0
+[DIGM] replay of request 31: 1313 tokens kept (skip policy), capacity 1313, history 0
+[DIGM] replay of request 31: 2097 tokens kept (skip policy), capacity 2097, history 0
+Processed requests:  80%|████████  | 24/30 [1:04:12<17:56, 179.44s/it][DIGM] replay of request 29: 6319 tokens kept (skip policy), capacity 6319, history 0
+[DIGM] replay of request 30: 4033 tokens kept (skip policy), capacity 4033, history 0
+[DIGM] replay of request 31: 2833 tokens kept (skip policy), capacity 2833, history 0
+[DIGM] replay of request 32: 1149 tokens kept (skip policy), capacity 1149, history 0
+[DIGM] replay of request 31: 4257 tokens kept (skip policy), capacity 4257, history 0
+[DIGM] replay of request 32: 2027 tokens kept (skip policy), capacity 2027, history 0
+[DIGM] replay of request 32: 2305 tokens kept (skip policy), capacity 2305, history 0
+Processed requests:  87%|████████▋ | 26/30 [1:08:04<10:04, 151.10s/it][DIGM] replay of request 30: 7585 tokens kept (skip policy), capacity 7585, history 0
+[DIGM] replay of request 31: 5696 tokens kept (skip policy), capacity 5696, history 0
+[DIGM] replay of request 32: 3777 tokens kept (skip policy), capacity 3777, history 0
+[DIGM] replay of request 32: 3905 tokens kept (skip policy), capacity 3905, history 0
+[DIGM] replay of request 33: 1209 tokens kept (skip policy), capacity 1209, history 0
+[DIGM] replay of request 33: 1945 tokens kept (skip policy), capacity 1945, history 0
+Processed requests:  90%|█████████ | 27/30 [1:11:29<08:12, 164.23s/it][DIGM] replay of request 31: 7777 tokens kept (skip policy), capacity 7777, history 0
+[DIGM] replay of request 32: 5601 tokens kept (skip policy), capacity 5601, history 0
+[DIGM] replay of request 33: 3545 tokens kept (skip policy), capacity 3545, history 0
+[DIGM] replay of request 33: 3713 tokens kept (skip policy), capacity 3713, history 0
+Processed requests:  93%|█████████▎| 28/30 [1:14:46<05:45, 172.50s/it][DIGM] replay of request 32: 7648 tokens kept (skip policy), capacity 7648, history 0
+[DIGM] replay of request 33: 5441 tokens kept (skip policy), capacity 5441, history 0
+Processed requests:  97%|█████████▋| 29/30 [1:18:00<02:58, 178.17s/it][DIGM] replay of request 33: 7618 tokens kept (skip policy), capacity 7618, history 0
+Processed requests: 100%|██████████| 30/30 [1:21:05<00:00, 180.28s/it]Processed requests: 100%|██████████| 30/30 [1:21:05<00:00, 162.19s/it]
+[aime] digm budget 1024, replay skip      correct 8/30 (boxed 13)  evicted 0/164 prefills (first 0/30, replays 0/134), retained 505667/505667 tokens  mean output 13733 tokens  (4866s)
+
+=== AIME 2025, Qwen/Qwen3-1.7B, greedy, max 16384 new tokens ===
+config                                    correct  first evicted  replays evicted       tokens kept  mean out
+digm budget 1024, replay skip                8/30         0/30             0/134     505667/505667      13733

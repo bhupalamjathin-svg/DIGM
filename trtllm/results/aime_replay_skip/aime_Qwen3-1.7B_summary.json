@@ -1,0 +1,19 @@
+[
+  {
+    "config": "digm budget 1024, replay skip",
+    "budget": 1024,
+    "correct": 8,
+    "answered": 13,
+    "total": 30,
+    "prompts_evicted": 0,
+    "prompts_seen": 164,
+    "first_prefills": 30,
+    "first_evicted": 0,
+    "replays": 134,
+    "replays_evicted": 0,
+    "prompt_tokens_retained": 505667,
+    "prompt_tokens_total": 505667,
+    "mean_generated": 13733,
+    "seconds": 4866
+  }
+]

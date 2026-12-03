@@ -1,0 +1,560 @@
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
+Timeout (0:10:00)!
+Thread 0x00007d2045bff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 390 in wait_for
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 8538 in _await_any_response
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1747 in await_responses
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/base_worker.py", line 1330 in __call__
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/worker.py", line 108 in await_response_task
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/utils.py", line 347 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20217fa6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/selectors.py", line 468 in select
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 1961 in _run_once
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 645 in run_forever
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/hang_detector.py", line 376 in run_loop
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2023fff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/usage/usage_lib.py", line 755 in _background_reporter
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2044bfd6c0 (most recent call first):
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/cuda/streams.py", line 254 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler_features.py", line 570 in synchronize
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/sampler/sampler.py", line 1463 in update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124 in decorate_context
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 7895 in _update_requests
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 4614 in _executor_loop
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/_torch/pyexecutor/py_executor.py", line 1363 in _event_loop_wrapper
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1012 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20958fc6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20970ff6c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d20fb1d96c0 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007d2353583740 (most recent call first):
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py", line 355 in wait
+  File "/home/sjai/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/queue.py", line 171 in get
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1124 in _result_step
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/executor/result.py", line 1169 in result
+  File "/home/sjai/trtllm_env/lib/python3.12/site-packages/tensorrt_llm/llmapi/llm.py", line 737 in generate
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 97 in main
+  File "/home/sjai/digm_aime_skip/trtllm/digm_trtllm_aime.py", line 148 in <module>
