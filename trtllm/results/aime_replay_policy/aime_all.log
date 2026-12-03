@@ -1,0 +1,145 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[aime] Qwen/Qwen3-1.7B: 30 problems, prompt tokens min 47 / median 128 / max 848; max new tokens 16384
+[12/03/2026-13:03:58] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-13:03:58] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-13:03:58] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 322.92it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<02:14,  4.63it/s]Loading weights concurrently:  28%|██▊       | 176/624 [00:00<00:00, 638.50it/s]Loading weights concurrently:  47%|████▋     | 292/624 [00:00<00:00, 803.96it/s]Loading weights concurrently:  62%|██████▏   | 388/624 [00:00<00:00, 808.32it/s]Loading weights concurrently:  77%|███████▋  | 479/624 [00:00<00:00, 792.96it/s]Loading weights concurrently:  94%|█████████▍| 586/624 [00:00<00:00, 858.09it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 743.73it/s]
+[12/03/2026-13:04:02] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 96, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33719296 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 96, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33698048 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+Processed requests:   0%|          | 0/30 [00:00<?, ?it/s][DIGM] request 5: prompt 176 -> kept 96 (+0 tail), freed 80 tokens
+[DIGM] request 6: prompt 131 -> kept 96 (+0 tail), freed 35 tokens
+Processed requests:   3%|▎         | 1/30 [01:13<35:25, 73.30s/it][DIGM] request 8: prompt 101 -> kept 96 (+0 tail), freed 5 tokens
+[DIGM] replay of request 8: replay length 1608, first-prefill length 101, orig_prompt_len 101, py_orig_prompt_len 1608, prompt_len 1608, policy all
+[DIGM] request 8: prompt 1608 -> kept 96 (+0 tail), freed 1512 tokens
+[DIGM] replay of request 7: replay length 5921, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 5921, prompt_len 5921, policy all
+[DIGM] request 7: prompt 5921 -> kept 96 (+0 tail), freed 5825 tokens
+[DIGM] replay of request 8: replay length 3399, first-prefill length 101, orig_prompt_len 101, py_orig_prompt_len 3399, prompt_len 3399, policy all
+[DIGM] request 8: prompt 3399 -> kept 96 (+0 tail), freed 3303 tokens
+[DIGM] request 9: prompt 99 -> kept 96 (+0 tail), freed 3 tokens
+[DIGM] replay of request 9: replay length 2028, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 2028, prompt_len 2028, policy all
+[DIGM] request 9: prompt 2028 -> kept 96 (+0 tail), freed 1932 tokens
+Processed requests:   7%|▋         | 2/30 [05:47<1:29:28, 191.72s/it][DIGM] replay of request 6: replay length 8932, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 8932, prompt_len 8932, policy all
+[DIGM] request 6: prompt 8932 -> kept 96 (+0 tail), freed 8836 tokens
+[DIGM] request 10: prompt 161 -> kept 96 (+0 tail), freed 65 tokens
+[DIGM] replay of request 7: replay length 10082, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 10082, prompt_len 10082, policy all
+[DIGM] request 7: prompt 10082 -> kept 96 (+0 tail), freed 9986 tokens
+Processed requests:  10%|█         | 3/30 [06:06<50:39, 112.58s/it]  [DIGM] request 11: prompt 138 -> kept 96 (+0 tail), freed 42 tokens
+[DIGM] request 12: prompt 123 -> kept 96 (+0 tail), freed 27 tokens
+[DIGM] replay of request 12: replay length 3472, first-prefill length 123, orig_prompt_len 123, py_orig_prompt_len 3472, prompt_len 3472, policy all
+[DIGM] request 12: prompt 3472 -> kept 96 (+0 tail), freed 3376 tokens
+Processed requests:  13%|█▎        | 4/30 [08:00<49:03, 113.23s/it][DIGM] replay of request 11: replay length 5348, first-prefill length 138, orig_prompt_len 138, py_orig_prompt_len 5348, prompt_len 5348, policy all
+[DIGM] request 11: prompt 5348 -> kept 96 (+0 tail), freed 5252 tokens
+[DIGM] request 13: prompt 527 -> kept 96 (+0 tail), freed 431 tokens
+[DIGM] replay of request 13: replay length 3280, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 3280, prompt_len 3280, policy all
+[DIGM] request 13: prompt 3280 -> kept 96 (+0 tail), freed 3184 tokens
+[DIGM] replay of request 13: replay length 4368, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 4368, prompt_len 4368, policy all
+[DIGM] request 13: prompt 4368 -> kept 96 (+0 tail), freed 4272 tokens
+Processed requests:  23%|██▎       | 7/30 [11:44<34:08, 89.08s/it] [DIGM] replay of request 11: replay length 10973, first-prefill length 138, orig_prompt_len 138, py_orig_prompt_len 10973, prompt_len 10973, policy all
+[DIGM] request 11: prompt 10973 -> kept 96 (+0 tail), freed 10877 tokens
+[DIGM] request 14: prompt 848 -> kept 96 (+0 tail), freed 752 tokens
+[DIGM] replay of request 12: replay length 7185, first-prefill length 123, orig_prompt_len 123, py_orig_prompt_len 7185, prompt_len 7185, policy all
+[DIGM] replay of request 13: replay length 6960, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 6960, prompt_len 6960, policy all
+[DIGM] request 12: prompt 7185 -> kept 96 (+0 tail), freed 7089 tokens
+[DIGM] request 13: prompt 6960 -> kept 96 (+0 tail), freed 6864 tokens
+Processed requests:  27%|██▋       | 8/30 [12:58<31:22, 85.59s/it][DIGM] request 15: prompt 128 -> kept 96 (+0 tail), freed 32 tokens
+[DIGM] replay of request 15: replay length 1699, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 1699, prompt_len 1699, policy all
+[DIGM] request 15: prompt 1699 -> kept 96 (+0 tail), freed 1603 tokens
+Processed requests:  30%|███       | 9/30 [14:48<32:00, 91.44s/it][DIGM] replay of request 14: replay length 6673, first-prefill length 848, orig_prompt_len 848, py_orig_prompt_len 6673, prompt_len 6673, policy all
+[DIGM] request 14: prompt 6673 -> kept 96 (+0 tail), freed 6577 tokens
+[DIGM] request 16: prompt 97 -> kept 96 (+0 tail), freed 1 tokens
+[DIGM] replay of request 15: replay length 3490, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 3490, prompt_len 3490, policy all
+[DIGM] request 15: prompt 3490 -> kept 96 (+0 tail), freed 3394 tokens
+Processed requests:  33%|███▎      | 10/30 [15:18<25:11, 75.56s/it][DIGM] request 17: prompt 151 -> kept 96 (+0 tail), freed 55 tokens
+Processed requests:  37%|███▋      | 11/30 [16:10<21:52, 69.07s/it][DIGM] replay of request 18: replay length 1806, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 1806, prompt_len 1806, policy all
+[DIGM] request 18: prompt 1806 -> kept 96 (+0 tail), freed 1710 tokens
+[DIGM] replay of request 17: replay length 5042, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 5042, prompt_len 5042, policy all
+[DIGM] replay of request 18: replay length 3279, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 3279, prompt_len 3279, policy all
+[DIGM] request 17: prompt 5042 -> kept 96 (+0 tail), freed 4946 tokens
+[DIGM] request 18: prompt 3279 -> kept 96 (+0 tail), freed 3183 tokens
+Processed requests:  40%|████      | 12/30 [19:32<31:54, 106.35s/it][DIGM] replay of request 16: replay length 8898, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 8898, prompt_len 8898, policy all
+[DIGM] request 16: prompt 8898 -> kept 96 (+0 tail), freed 8802 tokens
+[DIGM] request 19: prompt 106 -> kept 96 (+0 tail), freed 10 tokens
+[DIGM] replay of request 18: replay length 6031, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 6031, prompt_len 6031, policy all
+[DIGM] request 18: prompt 6031 -> kept 96 (+0 tail), freed 5935 tokens
+Processed requests:  43%|████▎     | 13/30 [21:14<29:44, 104.98s/it][DIGM] replay of request 20: replay length 4337, first-prefill length 54, orig_prompt_len 54, py_orig_prompt_len 4337, prompt_len 4337, policy all
+[DIGM] request 20: prompt 4337 -> kept 96 (+0 tail), freed 4241 tokens
+[DIGM] request 21: prompt 242 -> kept 96 (+0 tail), freed 146 tokens
+[DIGM] replay of request 21: replay length 2099, first-prefill length 242, orig_prompt_len 242, py_orig_prompt_len 2099, prompt_len 2099, policy all
+[DIGM] request 21: prompt 2099 -> kept 96 (+0 tail), freed 2003 tokens
+[DIGM] replay of request 20: replay length 6846, first-prefill length 54, orig_prompt_len 54, py_orig_prompt_len 6846, prompt_len 6846, policy all
+[DIGM] request 20: prompt 6846 -> kept 96 (+0 tail), freed 6750 tokens
+[DIGM] replay of request 21: replay length 2802, first-prefill length 242, orig_prompt_len 242, py_orig_prompt_len 2802, prompt_len 2802, policy all
+[DIGM] request 21: prompt 2802 -> kept 96 (+0 tail), freed 2706 tokens
+Processed requests:  50%|█████     | 15/30 [23:16<21:17, 85.19s/it] [DIGM] replay of request 19: replay length 8907, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 8907, prompt_len 8907, policy all
+[DIGM] request 19: prompt 8907 -> kept 96 (+0 tail), freed 8811 tokens
+[DIGM] request 22: prompt 212 -> kept 96 (+0 tail), freed 116 tokens
+Processed requests:  53%|█████▎    | 16/30 [25:07<21:22, 91.59s/it][DIGM] replay of request 22: replay length 3976, first-prefill length 212, orig_prompt_len 212, py_orig_prompt_len 3976, prompt_len 3976, policy all
+[DIGM] request 22: prompt 3976 -> kept 96 (+0 tail), freed 3880 tokens
+[DIGM] request 23: prompt 506 -> kept 96 (+0 tail), freed 410 tokens
+[DIGM] replay of request 22: replay length 5596, first-prefill length 212, orig_prompt_len 212, py_orig_prompt_len 5596, prompt_len 5596, policy all
+[DIGM] replay of request 23: replay length 1691, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 1691, prompt_len 1691, policy all
+[DIGM] request 22: prompt 5596 -> kept 96 (+0 tail), freed 5500 tokens
+[DIGM] request 23: prompt 1691 -> kept 96 (+0 tail), freed 1595 tokens
+Processed requests:  57%|█████▋    | 17/30 [26:19<18:43, 86.41s/it][DIGM] replay of request 21: replay length 11507, first-prefill length 242, orig_prompt_len 242, py_orig_prompt_len 11507, prompt_len 11507, policy all
+[DIGM] request 21: prompt 11507 -> kept 96 (+0 tail), freed 11411 tokens
+[DIGM] request 24: prompt 597 -> kept 96 (+0 tail), freed 501 tokens
+Processed requests:  60%|██████    | 18/30 [28:04<18:17, 91.48s/it][DIGM] replay of request 24: replay length 4831, first-prefill length 597, orig_prompt_len 597, py_orig_prompt_len 4831, prompt_len 4831, policy all
+[DIGM] request 24: prompt 4831 -> kept 96 (+0 tail), freed 4735 tokens
+[DIGM] request 25: prompt 108 -> kept 96 (+0 tail), freed 12 tokens
+[DIGM] replay of request 25: replay length 1784, first-prefill length 108, orig_prompt_len 108, py_orig_prompt_len 1784, prompt_len 1784, policy all
+[DIGM] request 25: prompt 1784 -> kept 96 (+0 tail), freed 1688 tokens
+[DIGM] replay of request 24: replay length 7113, first-prefill length 597, orig_prompt_len 597, py_orig_prompt_len 7113, prompt_len 7113, policy all
+[DIGM] request 24: prompt 7113 -> kept 96 (+0 tail), freed 7017 tokens
+[DIGM] replay of request 25: replay length 2393, first-prefill length 108, orig_prompt_len 108, py_orig_prompt_len 2393, prompt_len 2393, policy all
+[DIGM] request 25: prompt 2393 -> kept 96 (+0 tail), freed 2297 tokens
+Processed requests:  63%|██████▎   | 19/30 [30:10<18:32, 101.15s/it][DIGM] replay of request 23: replay length 10492, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 10492, prompt_len 10492, policy all
+[DIGM] request 23: prompt 10492 -> kept 96 (+0 tail), freed 10396 tokens
+[DIGM] request 26: prompt 271 -> kept 96 (+0 tail), freed 175 tokens
+Processed requests:  67%|██████▋   | 20/30 [30:18<12:25, 74.51s/it] [DIGM] request 27: prompt 99 -> kept 96 (+0 tail), freed 3 tokens
+Processed requests:  70%|███████   | 21/30 [31:04<09:58, 66.47s/it][DIGM] replay of request 28: replay length 2081, first-prefill length 85, orig_prompt_len 85, py_orig_prompt_len 2081, prompt_len 2081, policy all
+[DIGM] request 28: prompt 2081 -> kept 96 (+0 tail), freed 1985 tokens
+[DIGM] replay of request 27: replay length 5127, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 5127, prompt_len 5127, policy all
+[DIGM] request 27: prompt 5127 -> kept 96 (+0 tail), freed 5031 tokens
+[DIGM] replay of request 28: replay length 3617, first-prefill length 85, orig_prompt_len 85, py_orig_prompt_len 3617, prompt_len 3617, policy all
+[DIGM] request 28: prompt 3617 -> kept 96 (+0 tail), freed 3521 tokens
+Processed requests:  73%|███████▎  | 22/30 [34:42<14:45, 110.66s/it][DIGM] replay of request 26: replay length 8218, first-prefill length 271, orig_prompt_len 271, py_orig_prompt_len 8218, prompt_len 8218, policy all
+[DIGM] replay of request 29: replay length 1128, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 1128, prompt_len 1128, policy all
+[DIGM] request 26: prompt 8218 -> kept 96 (+0 tail), freed 8122 tokens
+[DIGM] request 29: prompt 1128 -> kept 96 (+0 tail), freed 1032 tokens
+[DIGM] request 30: prompt 203 -> kept 96 (+0 tail), freed 107 tokens
+Processed requests:  77%|███████▋  | 23/30 [35:12<10:08, 86.92s/it] [DIGM] request 31: prompt 131 -> kept 96 (+0 tail), freed 35 tokens
+[DIGM] replay of request 31: replay length 2402, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 2402, prompt_len 2402, policy all
+[DIGM] request 31: prompt 2402 -> kept 96 (+0 tail), freed 2306 tokens
+[DIGM] replay of request 30: replay length 4780, first-prefill length 203, orig_prompt_len 203, py_orig_prompt_len 4780, prompt_len 4780, policy all
+[DIGM] request 30: prompt 4780 -> kept 96 (+0 tail), freed 4684 tokens
+[DIGM] request 32: prompt 109 -> kept 96 (+0 tail), freed 13 tokens
+[DIGM] replay of request 31: replay length 3777, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 3777, prompt_len 3777, policy all
+[DIGM] request 31: prompt 3777 -> kept 96 (+0 tail), freed 3681 tokens
+Processed requests:  80%|████████  | 24/30 [37:28<10:08, 101.48s/it][DIGM] replay of request 33: replay length 3809, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 3809, prompt_len 3809, policy all
+[DIGM] request 33: prompt 3809 -> kept 96 (+0 tail), freed 3713 tokens
+[DIGM] replay of request 32: replay length 5934, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 5934, prompt_len 5934, policy all
+[DIGM] request 32: prompt 5934 -> kept 96 (+0 tail), freed 5838 tokens
+[DIGM] replay of request 33: replay length 5600, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 5600, prompt_len 5600, policy all
+[DIGM] request 33: prompt 5600 -> kept 96 (+0 tail), freed 5504 tokens
+Processed requests:  90%|█████████ | 27/30 [41:20<04:23, 88.00s/it] [DIGM] replay of request 31: replay length 12578, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 12578, prompt_len 12578, policy all
+[DIGM] request 31: prompt 12578 -> kept 96 (+0 tail), freed 12482 tokens
+Processed requests:  93%|█████████▎| 28/30 [42:42<02:53, 86.76s/it]Processed requests:  97%|█████████▋| 29/30 [44:15<01:28, 88.20s/it][DIGM] replay of request 33: replay length 14401, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 14401, prompt_len 14401, policy all
+[DIGM] request 33: prompt 14401 -> kept 96 (+0 tail), freed 14305 tokens
+Processed requests: 100%|██████████| 30/30 [44:50<00:00, 74.91s/it]Processed requests: 100%|██████████| 30/30 [44:50<00:00, 89.69s/it]
+[aime] replay boundary: 48 replays; field == first-prefill length: orig_prompt_len 48/48, py_orig_prompt_len 0/48, prompt_len 0/48
+[aime] digm budget 96, replay all         correct 2/30 (boxed 18)  evicted 71/78 prefills (first 23/30, replays 48/48), retained 7333/264081 tokens  mean output 12979 tokens  (2691s)
+
+=== AIME 2025, Qwen/Qwen3-1.7B, greedy, max 16384 new tokens ===
+config                                    correct  first evicted  replays evicted       tokens kept  mean out
+digm budget 96, replay all                   2/30        23/30            48/48        7333/264081      12979

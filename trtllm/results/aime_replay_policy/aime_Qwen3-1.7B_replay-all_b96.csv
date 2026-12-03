@@ -1,0 +1,31 @@
+config,problem,prompt_tokens,correct,generated_tokens,boxed
+"digm budget 96, replay all",0,47,1,3797,70
+"digm budget 96, replay all",1,176,0,16012,576
+"digm budget 96, replay all",2,131,0,9736,19683
+"digm budget 96, replay all",3,74,0,16384,
+"digm budget 96, replay all",4,101,0,4505,40320
+"digm budget 96, replay all",5,99,1,5430,504
+"digm budget 96, replay all",6,161,0,16384,
+"digm budget 96, replay all",7,138,0,14545,\text{Any real number } k
+"digm budget 96, replay all",8,123,0,15601,"(2\sqrt{3}, -2)"
+"digm budget 96, replay all",9,527,0,16384,
+"digm budget 96, replay all",10,848,0,9811,"[-1, 1)"
+"digm budget 96, replay all",11,128,0,16384,
+"digm budget 96, replay all",12,97,0,13783,\dfrac{3}{4}
+"digm budget 96, replay all",13,151,0,8733,\frac{49\sqrt{3}}{2}
+"digm budget 96, replay all",14,94,0,16384,
+"digm budget 96, replay all",15,106,0,14075,13\sqrt{3}
+"digm budget 96, replay all",16,54,0,16384,
+"digm budget 96, replay all",17,242,0,16384,
+"digm budget 96, replay all",18,212,0,16384,\dfrac{1}{n}
+"digm budget 96, replay all",19,506,0,10334,89.1^\circ
+"digm budget 96, replay all",20,597,0,10918,9
+"digm budget 96, replay all",21,108,0,16384,
+"digm budget 96, replay all",22,271,0,9484,\text{Yes}
+"digm budget 96, replay all",23,99,0,16384,
+"digm budget 96, replay all",24,85,0,5646,9
+"digm budget 96, replay all",25,74,0,7820,12
+"digm budget 96, replay all",26,203,0,16134,49
+"digm budget 96, replay all",27,131,0,16384,
+"digm budget 96, replay all",28,109,0,16384,
+"digm budget 96, replay all",29,89,0,16384,

@@ -1,0 +1,266 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[aime] Qwen/Qwen3-1.7B: 30 problems, prompt tokens min 47 / median 128 / max 848; max new tokens 16384
+[12/03/2026-13:52:32] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/03/2026-13:52:32] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/03/2026-13:52:32] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 299.01it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:26,  7.24it/s]Loading weights concurrently:  37%|███▋      | 232/624 [00:00<00:00, 1150.73it/s]Loading weights concurrently:  64%|██████▍   | 399/624 [00:00<00:00, 1352.76it/s]Loading weights concurrently:  92%|█████████▏| 571/624 [00:00<00:00, 1478.96it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1256.75it/s]
+[12/03/2026-13:52:36] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[DIGM] bound (digm, replay prompt, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 96, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33719296 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (digm, replay prompt, layer 7, chunk 8, recent 0.25): 28 layers, score layer 7, budget 96, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33698048 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+Processed requests:   0%|          | 0/30 [00:00<?, ?it/s][DIGM] request 5: prompt 176 -> kept 96 (+0 tail), freed 80 tokens
+[DIGM] request 6: prompt 131 -> kept 96 (+0 tail), freed 35 tokens
+Processed requests:   3%|▎         | 1/30 [01:14<35:54, 74.28s/it][DIGM] request 8: prompt 101 -> kept 96 (+0 tail), freed 5 tokens
+[DIGM] replay of request 8: replay length 1608, first-prefill length 101, orig_prompt_len 101, py_orig_prompt_len 1608, prompt_len 1608, policy prompt
+[DIGM] replay of request 8 (prompt policy): 1608 -> kept 1603 = 96 of the original 101-token prompt + 1507 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 7: replay length 5921, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 5921, prompt_len 5921, policy prompt
+[DIGM] replay of request 8: replay length 2887, first-prefill length 101, orig_prompt_len 101, py_orig_prompt_len 2887, prompt_len 2887, policy prompt
+[DIGM] replay of request 8 (prompt policy): 2887 -> kept 2882 = 96 of the original 101-token prompt + 2786 generated; keep-set overlap with first prefill 100.0%
+Processed requests:   7%|▋         | 2/30 [05:32<1:25:08, 182.44s/it][DIGM] replay of request 6: replay length 8932, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 8932, prompt_len 8932, policy prompt
+[DIGM] replay of request 7: replay length 7169, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 7169, prompt_len 7169, policy prompt
+[DIGM] replay of request 6 (prompt policy): 8932 -> kept 8897 = 96 of the original 131-token prompt + 8801 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 9: prompt 99 -> kept 96 (+0 tail), freed 3 tokens
+[DIGM] replay of request 8: replay length 4806, first-prefill length 101, orig_prompt_len 101, py_orig_prompt_len 4806, prompt_len 4806, policy prompt
+[DIGM] replay of request 9: replay length 642, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 642, prompt_len 642, policy prompt
+[DIGM] replay of request 8 (prompt policy): 4806 -> kept 4801 = 96 of the original 101-token prompt + 4705 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 9 (prompt policy): 642 -> kept 639 = 96 of the original 99-token prompt + 543 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 9: replay length 1346, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 1346, prompt_len 1346, policy prompt
+[DIGM] replay of request 9 (prompt policy): 1346 -> kept 1343 = 96 of the original 99-token prompt + 1247 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  10%|█         | 3/30 [08:26<1:20:17, 178.43s/it][DIGM] replay of request 7: replay length 8033, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 8033, prompt_len 8033, policy prompt
+[DIGM] replay of request 8: replay length 6182, first-prefill length 101, orig_prompt_len 101, py_orig_prompt_len 6182, prompt_len 6182, policy prompt
+[DIGM] replay of request 9: replay length 3524, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 3524, prompt_len 3524, policy prompt
+[DIGM] replay of request 8 (prompt policy): 6182 -> kept 6177 = 96 of the original 101-token prompt + 6081 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 9 (prompt policy): 3524 -> kept 3521 = 96 of the original 99-token prompt + 3425 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  13%|█▎        | 4/30 [08:28<47:11, 108.89s/it]  [DIGM] request 10: prompt 161 -> kept 96 (+0 tail), freed 65 tokens
+[DIGM] request 11: prompt 138 -> kept 96 (+0 tail), freed 42 tokens
+[DIGM] request 12: prompt 123 -> kept 96 (+0 tail), freed 27 tokens
+[DIGM] replay of request 12: replay length 2917, first-prefill length 123, orig_prompt_len 123, py_orig_prompt_len 2917, prompt_len 2917, policy prompt
+[DIGM] replay of request 12 (prompt policy): 2917 -> kept 2890 = 96 of the original 123-token prompt + 2794 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  17%|█▋        | 5/30 [10:03<43:22, 104.08s/it][DIGM] replay of request 11: replay length 3947, first-prefill length 138, orig_prompt_len 138, py_orig_prompt_len 3947, prompt_len 3947, policy prompt
+[DIGM] replay of request 11 (prompt policy): 3947 -> kept 3905 = 96 of the original 138-token prompt + 3809 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 13: prompt 527 -> kept 96 (+0 tail), freed 431 tokens
+[DIGM] replay of request 13: replay length 2095, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 2095, prompt_len 2095, policy prompt
+[DIGM] replay of request 13 (prompt policy): 2095 -> kept 1664 = 96 of the original 527-token prompt + 1568 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 12: replay length 5212, first-prefill length 123, orig_prompt_len 123, py_orig_prompt_len 5212, prompt_len 5212, policy prompt
+[DIGM] replay of request 12 (prompt policy): 5212 -> kept 5185 = 96 of the original 123-token prompt + 5089 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 13: replay length 3118, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 3118, prompt_len 3118, policy prompt
+[DIGM] replay of request 13 (prompt policy): 3118 -> kept 2687 = 96 of the original 527-token prompt + 2591 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  23%|██▎       | 7/30 [14:36<46:08, 120.39s/it][DIGM] replay of request 11: replay length 8669, first-prefill length 138, orig_prompt_len 138, py_orig_prompt_len 8669, prompt_len 8669, policy prompt
+[DIGM] replay of request 12: replay length 6716, first-prefill length 123, orig_prompt_len 123, py_orig_prompt_len 6716, prompt_len 6716, policy prompt
+[DIGM] replay of request 11 (prompt policy): 8669 -> kept 8627 = 96 of the original 138-token prompt + 8531 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 12 (prompt policy): 6716 -> kept 6689 = 96 of the original 123-token prompt + 6593 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 14: prompt 848 -> kept 96 (+0 tail), freed 752 tokens
+[DIGM] replay of request 13: replay length 4880, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 4880, prompt_len 4880, policy prompt
+[DIGM] replay of request 14: replay length 1648, first-prefill length 848, orig_prompt_len 848, py_orig_prompt_len 1648, prompt_len 1648, policy prompt
+[DIGM] replay of request 13 (prompt policy): 4880 -> kept 4449 = 96 of the original 527-token prompt + 4353 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 14 (prompt policy): 1648 -> kept 896 = 96 of the original 848-token prompt + 800 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  27%|██▋       | 8/30 [15:20<36:44, 100.19s/it][DIGM] replay of request 12: replay length 7964, first-prefill length 123, orig_prompt_len 123, py_orig_prompt_len 7964, prompt_len 7964, policy prompt
+[DIGM] replay of request 12 (prompt policy): 7964 -> kept 7937 = 96 of the original 123-token prompt + 7841 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 15: prompt 128 -> kept 96 (+0 tail), freed 32 tokens
+[DIGM] replay of request 15: replay length 1148, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 1148, prompt_len 1148, policy prompt
+[DIGM] replay of request 15 (prompt policy): 1148 -> kept 1116 = 96 of the original 128-token prompt + 1020 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 14: replay length 3215, first-prefill length 848, orig_prompt_len 848, py_orig_prompt_len 3215, prompt_len 3215, policy prompt
+[DIGM] replay of request 15: replay length 1441, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 1441, prompt_len 1441, policy prompt
+[DIGM] replay of request 14 (prompt policy): 3215 -> kept 2463 = 96 of the original 848-token prompt + 2367 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 15 (prompt policy): 1441 -> kept 1409 = 96 of the original 128-token prompt + 1313 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 15: replay length 2403, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 2403, prompt_len 2403, policy prompt
+[DIGM] replay of request 15 (prompt policy): 2403 -> kept 2371 = 96 of the original 128-token prompt + 2275 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  30%|███       | 9/30 [18:37<44:21, 126.72s/it][DIGM] replay of request 13: replay length 7668, first-prefill length 527, orig_prompt_len 527, py_orig_prompt_len 7668, prompt_len 7668, policy prompt
+[DIGM] replay of request 14: replay length 5391, first-prefill length 848, orig_prompt_len 848, py_orig_prompt_len 5391, prompt_len 5391, policy prompt
+[DIGM] replay of request 15: replay length 3299, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 3299, prompt_len 3299, policy prompt
+[DIGM] replay of request 13 (prompt policy): 7668 -> kept 7237 = 96 of the original 527-token prompt + 7141 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 14 (prompt policy): 5391 -> kept 4639 = 96 of the original 848-token prompt + 4543 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 15 (prompt policy): 3299 -> kept 3267 = 96 of the original 128-token prompt + 3171 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 16: prompt 97 -> kept 96 (+0 tail), freed 1 tokens
+[DIGM] replay of request 16: replay length 735, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 735, prompt_len 735, policy prompt
+[DIGM] replay of request 16 (prompt policy): 735 -> kept 734 = 96 of the original 97-token prompt + 638 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 15: replay length 4190, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 4190, prompt_len 4190, policy prompt
+[DIGM] replay of request 16: replay length 1726, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 1726, prompt_len 1726, policy prompt
+[DIGM] replay of request 15 (prompt policy): 4190 -> kept 4158 = 96 of the original 128-token prompt + 4062 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 16 (prompt policy): 1726 -> kept 1725 = 96 of the original 97-token prompt + 1629 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 16: replay length 2145, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 2145, prompt_len 2145, policy prompt
+[DIGM] replay of request 16 (prompt policy): 2145 -> kept 2144 = 96 of the original 97-token prompt + 2048 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  33%|███▎      | 10/30 [22:10<50:20, 151.04s/it][DIGM] replay of request 14: replay length 8360, first-prefill length 848, orig_prompt_len 848, py_orig_prompt_len 8360, prompt_len 8360, policy prompt
+[DIGM] replay of request 15: replay length 5694, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 5694, prompt_len 5694, policy prompt
+[DIGM] replay of request 16: replay length 3681, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 3681, prompt_len 3681, policy prompt
+[DIGM] replay of request 14 (prompt policy): 8360 -> kept 7608 = 96 of the original 848-token prompt + 7512 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 15 (prompt policy): 5694 -> kept 5662 = 96 of the original 128-token prompt + 5566 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 16 (prompt policy): 3681 -> kept 3680 = 96 of the original 97-token prompt + 3584 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 17: prompt 151 -> kept 96 (+0 tail), freed 55 tokens
+[DIGM] replay of request 16: replay length 3970, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 3970, prompt_len 3970, policy prompt
+[DIGM] replay of request 17: replay length 1277, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 1277, prompt_len 1277, policy prompt
+[DIGM] replay of request 16 (prompt policy): 3970 -> kept 3969 = 96 of the original 97-token prompt + 3873 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 17 (prompt policy): 1277 -> kept 1222 = 96 of the original 151-token prompt + 1126 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 17: replay length 2040, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 2040, prompt_len 2040, policy prompt
+[DIGM] replay of request 17 (prompt policy): 2040 -> kept 1985 = 96 of the original 151-token prompt + 1889 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  37%|███▋      | 11/30 [25:34<52:39, 166.29s/it][DIGM] replay of request 15: replay length 7969, first-prefill length 128, orig_prompt_len 128, py_orig_prompt_len 7969, prompt_len 7969, policy prompt
+[DIGM] replay of request 16: replay length 5729, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 5729, prompt_len 5729, policy prompt
+[DIGM] replay of request 17: replay length 3672, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 3672, prompt_len 3672, policy prompt
+[DIGM] replay of request 15 (prompt policy): 7969 -> kept 7937 = 96 of the original 128-token prompt + 7841 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 16 (prompt policy): 5729 -> kept 5728 = 96 of the original 97-token prompt + 5632 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 17 (prompt policy): 3672 -> kept 3617 = 96 of the original 151-token prompt + 3521 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 17: replay length 3833, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 3833, prompt_len 3833, policy prompt
+[DIGM] replay of request 18: replay length 1182, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 1182, prompt_len 1182, policy prompt
+[DIGM] replay of request 17 (prompt policy): 3833 -> kept 3778 = 96 of the original 151-token prompt + 3682 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 18: replay length 1981, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 1981, prompt_len 1981, policy prompt
+Processed requests:  40%|████      | 12/30 [28:50<52:31, 175.11s/it][DIGM] replay of request 16: replay length 7809, first-prefill length 97, orig_prompt_len 97, py_orig_prompt_len 7809, prompt_len 7809, policy prompt
+[DIGM] replay of request 17: replay length 5624, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 5624, prompt_len 5624, policy prompt
+[DIGM] replay of request 18: replay length 3549, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 3549, prompt_len 3549, policy prompt
+[DIGM] replay of request 16 (prompt policy): 7809 -> kept 7808 = 96 of the original 97-token prompt + 7712 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 17 (prompt policy): 5624 -> kept 5569 = 96 of the original 151-token prompt + 5473 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 19: prompt 106 -> kept 96 (+0 tail), freed 10 tokens
+[DIGM] replay of request 18: replay length 3838, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 3838, prompt_len 3838, policy prompt
+[DIGM] replay of request 19: replay length 1195, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 1195, prompt_len 1195, policy prompt
+[DIGM] replay of request 19 (prompt policy): 1195 -> kept 1185 = 96 of the original 106-token prompt + 1089 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 19: replay length 1963, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 1963, prompt_len 1963, policy prompt
+[DIGM] replay of request 19 (prompt policy): 1963 -> kept 1953 = 96 of the original 106-token prompt + 1857 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  43%|████▎     | 13/30 [32:10<51:37, 182.23s/it][DIGM] replay of request 17: replay length 7832, first-prefill length 151, orig_prompt_len 151, py_orig_prompt_len 7832, prompt_len 7832, policy prompt
+[DIGM] replay of request 18: replay length 5569, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 5569, prompt_len 5569, policy prompt
+[DIGM] replay of request 19: replay length 3531, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 3531, prompt_len 3531, policy prompt
+[DIGM] replay of request 17 (prompt policy): 7832 -> kept 7777 = 96 of the original 151-token prompt + 7681 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 19 (prompt policy): 3531 -> kept 3521 = 96 of the original 106-token prompt + 3425 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 19: replay length 3851, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 3851, prompt_len 3851, policy prompt
+[DIGM] replay of request 20: replay length 1153, first-prefill length 54, orig_prompt_len 54, py_orig_prompt_len 1153, prompt_len 1153, policy prompt
+[DIGM] replay of request 19 (prompt policy): 3851 -> kept 3841 = 96 of the original 106-token prompt + 3745 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 20: replay length 1921, first-prefill length 54, orig_prompt_len 54, py_orig_prompt_len 1921, prompt_len 1921, policy prompt
+Processed requests:  47%|████▋     | 14/30 [35:30<50:00, 187.52s/it][DIGM] replay of request 18: replay length 7807, first-prefill length 94, orig_prompt_len 94, py_orig_prompt_len 7807, prompt_len 7807, policy prompt
+[DIGM] replay of request 19: replay length 5610, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 5610, prompt_len 5610, policy prompt
+[DIGM] replay of request 20: replay length 3521, first-prefill length 54, orig_prompt_len 54, py_orig_prompt_len 3521, prompt_len 3521, policy prompt
+[DIGM] replay of request 19 (prompt policy): 5610 -> kept 5600 = 96 of the original 106-token prompt + 5504 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 21: prompt 242 -> kept 96 (+0 tail), freed 146 tokens
+[DIGM] replay of request 20: replay length 3810, first-prefill length 54, orig_prompt_len 54, py_orig_prompt_len 3810, prompt_len 3810, policy prompt
+[DIGM] replay of request 21: replay length 1331, first-prefill length 242, orig_prompt_len 242, py_orig_prompt_len 1331, prompt_len 1331, policy prompt
+[DIGM] replay of request 21 (prompt policy): 1331 -> kept 1185 = 96 of the original 242-token prompt + 1089 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 22: prompt 212 -> kept 96 (+0 tail), freed 116 tokens
+[DIGM] replay of request 22: replay length 1960, first-prefill length 212, orig_prompt_len 212, py_orig_prompt_len 1960, prompt_len 1960, policy prompt
+[DIGM] replay of request 22 (prompt policy): 1960 -> kept 1844 = 96 of the original 212-token prompt + 1748 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  50%|█████     | 15/30 [38:49<47:45, 191.02s/it][DIGM] replay of request 19: replay length 7819, first-prefill length 106, orig_prompt_len 106, py_orig_prompt_len 7819, prompt_len 7819, policy prompt
+[DIGM] replay of request 21: replay length 4403, first-prefill length 242, orig_prompt_len 242, py_orig_prompt_len 4403, prompt_len 4403, policy prompt
+[DIGM] replay of request 22: replay length 2933, first-prefill length 212, orig_prompt_len 212, py_orig_prompt_len 2933, prompt_len 2933, policy prompt
+[DIGM] replay of request 19 (prompt policy): 7819 -> kept 7809 = 96 of the original 106-token prompt + 7713 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 21 (prompt policy): 4403 -> kept 4257 = 96 of the original 242-token prompt + 4161 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 22 (prompt policy): 2933 -> kept 2817 = 96 of the original 212-token prompt + 2721 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 23: prompt 506 -> kept 96 (+0 tail), freed 410 tokens
+[DIGM] replay of request 23: replay length 1210, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 1210, prompt_len 1210, policy prompt
+[DIGM] replay of request 23 (prompt policy): 1210 -> kept 800 = 96 of the original 506-token prompt + 704 generated; keep-set overlap with first prefill 91.7%
+Processed requests:  53%|█████▎    | 16/30 [40:02<36:20, 155.78s/it][DIGM] replay of request 22: replay length 3893, first-prefill length 212, orig_prompt_len 212, py_orig_prompt_len 3893, prompt_len 3893, policy prompt
+[DIGM] replay of request 23: replay length 2043, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 2043, prompt_len 2043, policy prompt
+[DIGM] replay of request 22 (prompt policy): 3893 -> kept 3777 = 96 of the original 212-token prompt + 3681 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 23 (prompt policy): 2043 -> kept 1633 = 96 of the original 506-token prompt + 1537 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 24: prompt 597 -> kept 96 (+0 tail), freed 501 tokens
+[DIGM] replay of request 24: replay length 1878, first-prefill length 597, orig_prompt_len 597, py_orig_prompt_len 1878, prompt_len 1878, policy prompt
+[DIGM] replay of request 24 (prompt policy): 1878 -> kept 1377 = 96 of the original 597-token prompt + 1281 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 23: replay length 3803, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 3803, prompt_len 3803, policy prompt
+[DIGM] replay of request 24: replay length 2390, first-prefill length 597, orig_prompt_len 597, py_orig_prompt_len 2390, prompt_len 2390, policy prompt
+[DIGM] replay of request 23 (prompt policy): 3803 -> kept 3393 = 96 of the original 506-token prompt + 3297 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 24 (prompt policy): 2390 -> kept 1889 = 96 of the original 597-token prompt + 1793 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 24: replay length 2870, first-prefill length 597, orig_prompt_len 597, py_orig_prompt_len 2870, prompt_len 2870, policy prompt
+[DIGM] replay of request 24 (prompt policy): 2870 -> kept 2369 = 96 of the original 597-token prompt + 2273 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  60%|██████    | 18/30 [43:36<26:40, 133.37s/it][DIGM] replay of request 22: replay length 7349, first-prefill length 212, orig_prompt_len 212, py_orig_prompt_len 7349, prompt_len 7349, policy prompt
+[DIGM] replay of request 23: replay length 5498, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 5498, prompt_len 5498, policy prompt
+[DIGM] replay of request 24: replay length 3990, first-prefill length 597, orig_prompt_len 597, py_orig_prompt_len 3990, prompt_len 3990, policy prompt
+[DIGM] replay of request 22 (prompt policy): 7349 -> kept 7233 = 96 of the original 212-token prompt + 7137 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 23 (prompt policy): 5498 -> kept 5088 = 96 of the original 506-token prompt + 4992 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 24 (prompt policy): 3990 -> kept 3489 = 96 of the original 597-token prompt + 3393 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 25: prompt 108 -> kept 96 (+0 tail), freed 12 tokens
+[DIGM] request 26: prompt 271 -> kept 96 (+0 tail), freed 175 tokens
+[DIGM] replay of request 25: replay length 1901, first-prefill length 108, orig_prompt_len 108, py_orig_prompt_len 1901, prompt_len 1901, policy prompt
+[DIGM] replay of request 26: replay length 1456, first-prefill length 271, orig_prompt_len 271, py_orig_prompt_len 1456, prompt_len 1456, policy prompt
+[DIGM] replay of request 25 (prompt policy): 1901 -> kept 1889 = 96 of the original 108-token prompt + 1793 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 26 (prompt policy): 1456 -> kept 1281 = 96 of the original 271-token prompt + 1185 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 26: replay length 2864, first-prefill length 271, orig_prompt_len 271, py_orig_prompt_len 2864, prompt_len 2864, policy prompt
+[DIGM] replay of request 26 (prompt policy): 2864 -> kept 2689 = 96 of the original 271-token prompt + 2593 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  63%|██████▎   | 19/30 [47:07<27:58, 152.62s/it][DIGM] replay of request 23: replay length 8250, first-prefill length 506, orig_prompt_len 506, py_orig_prompt_len 8250, prompt_len 8250, policy prompt
+[DIGM] replay of request 25: replay length 4652, first-prefill length 108, orig_prompt_len 108, py_orig_prompt_len 4652, prompt_len 4652, policy prompt
+[DIGM] replay of request 26: replay length 3600, first-prefill length 271, orig_prompt_len 271, py_orig_prompt_len 3600, prompt_len 3600, policy prompt
+[DIGM] replay of request 23 (prompt policy): 8250 -> kept 7840 = 96 of the original 506-token prompt + 7744 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 25 (prompt policy): 4652 -> kept 4640 = 96 of the original 108-token prompt + 4544 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 26 (prompt policy): 3600 -> kept 3425 = 96 of the original 271-token prompt + 3329 generated; keep-set overlap with first prefill 91.7%
+[DIGM] request 27: prompt 99 -> kept 96 (+0 tail), freed 3 tokens
+[DIGM] replay of request 27: replay length 548, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 548, prompt_len 548, policy prompt
+[DIGM] replay of request 27 (prompt policy): 548 -> kept 545 = 96 of the original 99-token prompt + 449 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 26: replay length 4240, first-prefill length 271, orig_prompt_len 271, py_orig_prompt_len 4240, prompt_len 4240, policy prompt
+[DIGM] replay of request 27: replay length 1571, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 1571, prompt_len 1571, policy prompt
+[DIGM] replay of request 26 (prompt policy): 4240 -> kept 4065 = 96 of the original 271-token prompt + 3969 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 27 (prompt policy): 1571 -> kept 1568 = 96 of the original 99-token prompt + 1472 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 27: replay length 1956, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 1956, prompt_len 1956, policy prompt
+[DIGM] replay of request 27 (prompt policy): 1956 -> kept 1953 = 96 of the original 99-token prompt + 1857 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  67%|██████▋   | 20/30 [50:26<27:26, 164.65s/it][DIGM] replay of request 25: replay length 7309, first-prefill length 108, orig_prompt_len 108, py_orig_prompt_len 7309, prompt_len 7309, policy prompt
+[DIGM] replay of request 26: replay length 5616, first-prefill length 271, orig_prompt_len 271, py_orig_prompt_len 5616, prompt_len 5616, policy prompt
+[DIGM] replay of request 27: replay length 3460, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 3460, prompt_len 3460, policy prompt
+[DIGM] replay of request 25 (prompt policy): 7309 -> kept 7297 = 96 of the original 108-token prompt + 7201 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 26 (prompt policy): 5616 -> kept 5441 = 96 of the original 271-token prompt + 5345 generated; keep-set overlap with first prefill 91.7%
+[DIGM] replay of request 27 (prompt policy): 3460 -> kept 3457 = 96 of the original 99-token prompt + 3361 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 28: replay length 469, first-prefill length 85, orig_prompt_len 85, py_orig_prompt_len 469, prompt_len 469, policy prompt
+[DIGM] replay of request 27: replay length 4004, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 4004, prompt_len 4004, policy prompt
+[DIGM] replay of request 28: replay length 1492, first-prefill length 85, orig_prompt_len 85, py_orig_prompt_len 1492, prompt_len 1492, policy prompt
+[DIGM] replay of request 27 (prompt policy): 4004 -> kept 4001 = 96 of the original 99-token prompt + 3905 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 29: replay length 714, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 714, prompt_len 714, policy prompt
+[DIGM] replay of request 28: replay length 2369, first-prefill length 85, orig_prompt_len 85, py_orig_prompt_len 2369, prompt_len 2369, policy prompt
+[DIGM] replay of request 29: replay length 1110, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 1110, prompt_len 1110, policy prompt
+[DIGM] replay of request 29: replay length 1814, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 1814, prompt_len 1814, policy prompt
+Processed requests:  73%|███████▎  | 22/30 [53:27<17:44, 133.07s/it][DIGM] replay of request 27: replay length 6084, first-prefill length 99, orig_prompt_len 99, py_orig_prompt_len 6084, prompt_len 6084, policy prompt
+[DIGM] replay of request 28: replay length 4001, first-prefill length 85, orig_prompt_len 85, py_orig_prompt_len 4001, prompt_len 4001, policy prompt
+[DIGM] replay of request 27 (prompt policy): 6084 -> kept 6081 = 96 of the original 99-token prompt + 5985 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 30: prompt 203 -> kept 96 (+0 tail), freed 107 tokens
+[DIGM] replay of request 30: replay length 1451, first-prefill length 203, orig_prompt_len 203, py_orig_prompt_len 1451, prompt_len 1451, policy prompt
+[DIGM] replay of request 30 (prompt policy): 1451 -> kept 1344 = 96 of the original 203-token prompt + 1248 generated; keep-set overlap with first prefill 96.9%
+[DIGM] replay of request 29: replay length 4311, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 4311, prompt_len 4311, policy prompt
+[DIGM] replay of request 30: replay length 2284, first-prefill length 203, orig_prompt_len 203, py_orig_prompt_len 2284, prompt_len 2284, policy prompt
+[DIGM] replay of request 30 (prompt policy): 2284 -> kept 2177 = 96 of the original 203-token prompt + 2081 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 31: prompt 131 -> kept 96 (+0 tail), freed 35 tokens
+[DIGM] replay of request 31: replay length 612, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 612, prompt_len 612, policy prompt
+[DIGM] replay of request 31 (prompt policy): 612 -> kept 577 = 96 of the original 131-token prompt + 481 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 30: replay length 2964, first-prefill length 203, orig_prompt_len 203, py_orig_prompt_len 2964, prompt_len 2964, policy prompt
+[DIGM] replay of request 31: replay length 1220, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 1220, prompt_len 1220, policy prompt
+[DIGM] replay of request 30 (prompt policy): 2964 -> kept 2857 = 96 of the original 203-token prompt + 2761 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 31 (prompt policy): 1220 -> kept 1185 = 96 of the original 131-token prompt + 1089 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  80%|████████  | 24/30 [56:03<11:12, 112.14s/it][DIGM] replay of request 29: replay length 6430, first-prefill length 74, orig_prompt_len 74, py_orig_prompt_len 6430, prompt_len 6430, policy prompt
+[DIGM] replay of request 31: replay length 1860, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 1860, prompt_len 1860, policy prompt
+[DIGM] replay of request 31 (prompt policy): 1860 -> kept 1825 = 96 of the original 131-token prompt + 1729 generated; keep-set overlap with first prefill 100.0%
+[DIGM] request 32: prompt 109 -> kept 96 (+0 tail), freed 13 tokens
+[DIGM] replay of request 32: replay length 1518, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 1518, prompt_len 1518, policy prompt
+[DIGM] replay of request 32 (prompt policy): 1518 -> kept 1505 = 96 of the original 109-token prompt + 1409 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 31: replay length 3780, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 3780, prompt_len 3780, policy prompt
+[DIGM] replay of request 32: replay length 2096, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 2096, prompt_len 2096, policy prompt
+[DIGM] replay of request 31 (prompt policy): 3780 -> kept 3745 = 96 of the original 131-token prompt + 3649 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 32 (prompt policy): 2096 -> kept 2083 = 96 of the original 109-token prompt + 1987 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 32: replay length 2542, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 2542, prompt_len 2542, policy prompt
+[DIGM] replay of request 32 (prompt policy): 2542 -> kept 2529 = 96 of the original 109-token prompt + 2433 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  87%|████████▋ | 26/30 [59:52<07:31, 112.98s/it][DIGM] replay of request 30: replay length 7693, first-prefill length 203, orig_prompt_len 203, py_orig_prompt_len 7693, prompt_len 7693, policy prompt
+[DIGM] replay of request 31: replay length 5476, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 5476, prompt_len 5476, policy prompt
+[DIGM] replay of request 32: replay length 3758, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 3758, prompt_len 3758, policy prompt
+[DIGM] replay of request 30 (prompt policy): 7693 -> kept 7586 = 96 of the original 203-token prompt + 7490 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 31 (prompt policy): 5476 -> kept 5441 = 96 of the original 131-token prompt + 5345 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 32 (prompt policy): 3758 -> kept 3745 = 96 of the original 109-token prompt + 3649 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 33: replay length 312, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 312, prompt_len 312, policy prompt
+[DIGM] replay of request 32: replay length 4109, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 4109, prompt_len 4109, policy prompt
+[DIGM] replay of request 33: replay length 1409, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 1409, prompt_len 1409, policy prompt
+[DIGM] replay of request 32 (prompt policy): 4109 -> kept 4096 = 96 of the original 109-token prompt + 4000 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 33: replay length 2018, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 2018, prompt_len 2018, policy prompt
+Processed requests:  90%|█████████ | 27/30 [1:03:16<06:33, 131.26s/it][DIGM] replay of request 31: replay length 7873, first-prefill length 131, orig_prompt_len 131, py_orig_prompt_len 7873, prompt_len 7873, policy prompt
+[DIGM] replay of request 32: replay length 5742, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 5742, prompt_len 5742, policy prompt
+[DIGM] replay of request 33: replay length 3649, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 3649, prompt_len 3649, policy prompt
+[DIGM] replay of request 31 (prompt policy): 7873 -> kept 7838 = 96 of the original 131-token prompt + 7742 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 32 (prompt policy): 5742 -> kept 5729 = 96 of the original 109-token prompt + 5633 generated; keep-set overlap with first prefill 100.0%
+[DIGM] replay of request 33: replay length 3841, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 3841, prompt_len 3841, policy prompt
+Processed requests:  93%|█████████▎| 28/30 [1:06:33<04:51, 145.82s/it][DIGM] replay of request 32: replay length 7856, first-prefill length 109, orig_prompt_len 109, py_orig_prompt_len 7856, prompt_len 7856, policy prompt
+[DIGM] replay of request 33: replay length 5633, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 5633, prompt_len 5633, policy prompt
+[DIGM] replay of request 32 (prompt policy): 7856 -> kept 7843 = 96 of the original 109-token prompt + 7747 generated; keep-set overlap with first prefill 100.0%
+Processed requests:  97%|█████████▋| 29/30 [1:09:43<02:36, 156.43s/it][DIGM] replay of request 33: replay length 7807, first-prefill length 89, orig_prompt_len 89, py_orig_prompt_len 7807, prompt_len 7807, policy prompt
+Processed requests: 100%|██████████| 30/30 [1:12:45<00:00, 163.01s/it]Processed requests: 100%|██████████| 30/30 [1:12:45<00:00, 145.51s/it]
+[aime] replay boundary: 123 replays; field == first-prefill length: orig_prompt_len 123/123, py_orig_prompt_len 0/123, prompt_len 0/123; keep-set overlap mean 99.7%, min 91.7%
+[aime] digm budget 96, replay prompt      correct 6/30 (boxed 15)  evicted 117/153 prefills (first 23/30, replays 94/123), retained 461290/476423 tokens  mean output 13029 tokens  (4365s)
+
+=== AIME 2025, Qwen/Qwen3-1.7B, greedy, max 16384 new tokens ===
+config                                    correct  first evicted  replays evicted       tokens kept  mean out
+digm budget 96, replay prompt                6/30        23/30            94/123     461290/476423      13029

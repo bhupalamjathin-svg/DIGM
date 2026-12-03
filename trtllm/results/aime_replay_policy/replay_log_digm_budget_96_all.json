@@ -1,0 +1,386 @@
+[
+ {
+  "rid": 8,
+  "replay_len": 1608,
+  "first_len": 101,
+  "orig_prompt_len": 101,
+  "py_orig_prompt_len": 1608,
+  "prompt_len": 1608
+ },
+ {
+  "rid": 7,
+  "replay_len": 5921,
+  "first_len": 74,
+  "orig_prompt_len": 74,
+  "py_orig_prompt_len": 5921,
+  "prompt_len": 5921
+ },
+ {
+  "rid": 8,
+  "replay_len": 3399,
+  "first_len": 101,
+  "orig_prompt_len": 101,
+  "py_orig_prompt_len": 3399,
+  "prompt_len": 3399
+ },
+ {
+  "rid": 9,
+  "replay_len": 2028,
+  "first_len": 99,
+  "orig_prompt_len": 99,
+  "py_orig_prompt_len": 2028,
+  "prompt_len": 2028
+ },
+ {
+  "rid": 6,
+  "replay_len": 8932,
+  "first_len": 131,
+  "orig_prompt_len": 131,
+  "py_orig_prompt_len": 8932,
+  "prompt_len": 8932
+ },
+ {
+  "rid": 7,
+  "replay_len": 10082,
+  "first_len": 74,
+  "orig_prompt_len": 74,
+  "py_orig_prompt_len": 10082,
+  "prompt_len": 10082
+ },
+ {
+  "rid": 12,
+  "replay_len": 3472,
+  "first_len": 123,
+  "orig_prompt_len": 123,
+  "py_orig_prompt_len": 3472,
+  "prompt_len": 3472
+ },
+ {
+  "rid": 11,
+  "replay_len": 5348,
+  "first_len": 138,
+  "orig_prompt_len": 138,
+  "py_orig_prompt_len": 5348,
+  "prompt_len": 5348
+ },
+ {
+  "rid": 13,
+  "replay_len": 3280,
+  "first_len": 527,
+  "orig_prompt_len": 527,
+  "py_orig_prompt_len": 3280,
+  "prompt_len": 3280
+ },
+ {
+  "rid": 13,
+  "replay_len": 4368,
+  "first_len": 527,
+  "orig_prompt_len": 527,
+  "py_orig_prompt_len": 4368,
+  "prompt_len": 4368
+ },
+ {
+  "rid": 11,
+  "replay_len": 10973,
+  "first_len": 138,
+  "orig_prompt_len": 138,
+  "py_orig_prompt_len": 10973,
+  "prompt_len": 10973
+ },
+ {
+  "rid": 12,
+  "replay_len": 7185,
+  "first_len": 123,
+  "orig_prompt_len": 123,
+  "py_orig_prompt_len": 7185,
+  "prompt_len": 7185
+ },
+ {
+  "rid": 13,
+  "replay_len": 6960,
+  "first_len": 527,
+  "orig_prompt_len": 527,
+  "py_orig_prompt_len": 6960,
+  "prompt_len": 6960
+ },
+ {
+  "rid": 15,
+  "replay_len": 1699,
+  "first_len": 128,
+  "orig_prompt_len": 128,
+  "py_orig_prompt_len": 1699,
+  "prompt_len": 1699
+ },
+ {
+  "rid": 14,
+  "replay_len": 6673,
+  "first_len": 848,
+  "orig_prompt_len": 848,
+  "py_orig_prompt_len": 6673,
+  "prompt_len": 6673
+ },
+ {
+  "rid": 15,
+  "replay_len": 3490,
+  "first_len": 128,
+  "orig_prompt_len": 128,
+  "py_orig_prompt_len": 3490,
+  "prompt_len": 3490
+ },
+ {
+  "rid": 18,
+  "replay_len": 1806,
+  "first_len": 94,
+  "orig_prompt_len": 94,
+  "py_orig_prompt_len": 1806,
+  "prompt_len": 1806
+ },
+ {
+  "rid": 17,
+  "replay_len": 5042,
+  "first_len": 151,
+  "orig_prompt_len": 151,
+  "py_orig_prompt_len": 5042,
+  "prompt_len": 5042
+ },
+ {
+  "rid": 18,
+  "replay_len": 3279,
+  "first_len": 94,
+  "orig_prompt_len": 94,
+  "py_orig_prompt_len": 3279,
+  "prompt_len": 3279
+ },
+ {
+  "rid": 16,
+  "replay_len": 8898,
+  "first_len": 97,
+  "orig_prompt_len": 97,
+  "py_orig_prompt_len": 8898,
+  "prompt_len": 8898
+ },
+ {
+  "rid": 18,
+  "replay_len": 6031,
+  "first_len": 94,
+  "orig_prompt_len": 94,
+  "py_orig_prompt_len": 6031,
+  "prompt_len": 6031
+ },
+ {
+  "rid": 20,
+  "replay_len": 4337,
+  "first_len": 54,
+  "orig_prompt_len": 54,
+  "py_orig_prompt_len": 4337,
+  "prompt_len": 4337
+ },
+ {
+  "rid": 21,
+  "replay_len": 2099,
+  "first_len": 242,
+  "orig_prompt_len": 242,
+  "py_orig_prompt_len": 2099,
+  "prompt_len": 2099
+ },
+ {
+  "rid": 20,
+  "replay_len": 6846,
+  "first_len": 54,
+  "orig_prompt_len": 54,
+  "py_orig_prompt_len": 6846,
+  "prompt_len": 6846
+ },
+ {
+  "rid": 21,
+  "replay_len": 2802,
+  "first_len": 242,
+  "orig_prompt_len": 242,
+  "py_orig_prompt_len": 2802,
+  "prompt_len": 2802
+ },
+ {
+  "rid": 19,
+  "replay_len": 8907,
+  "first_len": 106,
+  "orig_prompt_len": 106,
+  "py_orig_prompt_len": 8907,
+  "prompt_len": 8907
+ },
+ {
+  "rid": 22,
+  "replay_len": 3976,
+  "first_len": 212,
+  "orig_prompt_len": 212,
+  "py_orig_prompt_len": 3976,
+  "prompt_len": 3976
+ },
+ {
+  "rid": 22,
+  "replay_len": 5596,
+  "first_len": 212,
+  "orig_prompt_len": 212,
+  "py_orig_prompt_len": 5596,
+  "prompt_len": 5596
+ },
+ {
+  "rid": 23,
+  "replay_len": 1691,
+  "first_len": 506,
+  "orig_prompt_len": 506,
+  "py_orig_prompt_len": 1691,
+  "prompt_len": 1691
+ },
+ {
+  "rid": 21,
+  "replay_len": 11507,
+  "first_len": 242,
+  "orig_prompt_len": 242,
+  "py_orig_prompt_len": 11507,
+  "prompt_len": 11507
+ },
+ {
+  "rid": 24,
+  "replay_len": 4831,
+  "first_len": 597,
+  "orig_prompt_len": 597,
+  "py_orig_prompt_len": 4831,
+  "prompt_len": 4831
+ },
+ {
+  "rid": 25,
+  "replay_len": 1784,
+  "first_len": 108,
+  "orig_prompt_len": 108,
+  "py_orig_prompt_len": 1784,
+  "prompt_len": 1784
+ },
+ {
+  "rid": 24,
+  "replay_len": 7113,
+  "first_len": 597,
+  "orig_prompt_len": 597,
+  "py_orig_prompt_len": 7113,
+  "prompt_len": 7113
+ },
+ {
+  "rid": 25,
+  "replay_len": 2393,
+  "first_len": 108,
+  "orig_prompt_len": 108,
+  "py_orig_prompt_len": 2393,
+  "prompt_len": 2393
+ },
+ {
+  "rid": 23,
+  "replay_len": 10492,
+  "first_len": 506,
+  "orig_prompt_len": 506,
+  "py_orig_prompt_len": 10492,
+  "prompt_len": 10492
+ },
+ {
+  "rid": 28,
+  "replay_len": 2081,
+  "first_len": 85,
+  "orig_prompt_len": 85,
+  "py_orig_prompt_len": 2081,
+  "prompt_len": 2081
+ },
+ {
+  "rid": 27,
+  "replay_len": 5127,
+  "first_len": 99,
+  "orig_prompt_len": 99,
+  "py_orig_prompt_len": 5127,
+  "prompt_len": 5127
+ },
+ {
+  "rid": 28,
+  "replay_len": 3617,
+  "first_len": 85,
+  "orig_prompt_len": 85,
+  "py_orig_prompt_len": 3617,
+  "prompt_len": 3617
+ },
+ {
+  "rid": 26,
+  "replay_len": 8218,
+  "first_len": 271,
+  "orig_prompt_len": 271,
+  "py_orig_prompt_len": 8218,
+  "prompt_len": 8218
+ },
+ {
+  "rid": 29,
+  "replay_len": 1128,
+  "first_len": 74,
+  "orig_prompt_len": 74,
+  "py_orig_prompt_len": 1128,
+  "prompt_len": 1128
+ },
+ {
+  "rid": 31,
+  "replay_len": 2402,
+  "first_len": 131,
+  "orig_prompt_len": 131,
+  "py_orig_prompt_len": 2402,
+  "prompt_len": 2402
+ },
+ {
+  "rid": 30,
+  "replay_len": 4780,
+  "first_len": 203,
+  "orig_prompt_len": 203,
+  "py_orig_prompt_len": 4780,
+  "prompt_len": 4780
+ },
+ {
+  "rid": 31,
+  "replay_len": 3777,
+  "first_len": 131,
+  "orig_prompt_len": 131,
+  "py_orig_prompt_len": 3777,
+  "prompt_len": 3777
+ },
+ {
+  "rid": 33,
+  "replay_len": 3809,
+  "first_len": 89,
+  "orig_prompt_len": 89,
+  "py_orig_prompt_len": 3809,
+  "prompt_len": 3809
+ },
+ {
+  "rid": 32,
+  "replay_len": 5934,
+  "first_len": 109,
+  "orig_prompt_len": 109,
+  "py_orig_prompt_len": 5934,
+  "prompt_len": 5934
+ },
+ {
+  "rid": 33,
+  "replay_len": 5600,
+  "first_len": 89,
+  "orig_prompt_len": 89,
+  "py_orig_prompt_len": 5600,
+  "prompt_len": 5600
+ },
+ {
+  "rid": 31,
+  "replay_len": 12578,
+  "first_len": 131,
+  "orig_prompt_len": 131,
+  "py_orig_prompt_len": 12578,
+  "prompt_len": 12578
+ },
+ {
+  "rid": 33,
+  "replay_len": 14401,
+  "first_len": 89,
+  "orig_prompt_len": 89,
+  "py_orig_prompt_len": 14401,
+  "prompt_len": 14401
+ }
+]

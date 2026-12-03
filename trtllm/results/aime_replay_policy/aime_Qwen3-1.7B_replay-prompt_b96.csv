@@ -1,0 +1,31 @@
+config,problem,prompt_tokens,correct,generated_tokens,boxed
+"digm budget 96, replay prompt",0,47,1,3797,70
+"digm budget 96, replay prompt",1,176,0,15243,576
+"digm budget 96, replay prompt",2,131,0,16384,
+"digm budget 96, replay prompt",3,74,1,7983,117
+"digm budget 96, replay prompt",4,101,1,10469,279
+"digm budget 96, replay prompt",5,99,1,3479,504
+"digm budget 96, replay prompt",6,161,0,16384,
+"digm budget 96, replay prompt",7,138,0,10406,\dfrac{73}{4}
+"digm budget 96, replay prompt",8,123,0,16384,
+"digm budget 96, replay prompt",9,527,0,16384,
+"digm budget 96, replay prompt",10,848,0,16384,
+"digm budget 96, replay prompt",11,128,0,16384,
+"digm budget 96, replay prompt",12,97,0,16384,146
+"digm budget 96, replay prompt",13,151,0,16384,
+"digm budget 96, replay prompt",14,94,0,16384,
+"digm budget 96, replay prompt",15,106,0,10812,\dfrac{39}{2} \sqrt{1551}
+"digm budget 96, replay prompt",16,54,1,4152,49
+"digm budget 96, replay prompt",17,242,0,16384,
+"digm budget 96, replay prompt",18,212,1,16348,106
+"digm budget 96, replay prompt",19,506,0,16384,
+"digm budget 96, replay prompt",20,597,0,3561,261
+"digm budget 96, replay prompt",21,108,0,14978,27905
+"digm budget 96, replay prompt",22,271,0,7699,100
+"digm budget 96, replay prompt",23,99,0,12697,159
+"digm budget 96, replay prompt",24,85,0,7106,9
+"digm budget 96, replay prompt",25,74,0,16384,
+"digm budget 96, replay prompt",26,203,0,16384,
+"digm budget 96, replay prompt",27,131,0,16384,
+"digm budget 96, replay prompt",28,109,0,16384,
+"digm budget 96, replay prompt",29,89,0,16384,
