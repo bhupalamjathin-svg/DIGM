@@ -1,5 +1,3 @@
-# SPDX-License-Identifier: Apache-2.0
-# Copyright (c) 2026 Sai Jathin Bhupalam and Naveen N C
 """DIGM as a TensorRT-LLM KV-cache compression method (out-of-tree prototype, TRT-LLM 1.3.0).
 
 DIGM is a context-final, iteration-driven method: when a request's prefill finishes
@@ -38,6 +36,16 @@ MAX_SEQ = int(os.environ.get("DIGM_MAX_SEQ", "8192"))
 MEM_FRAC = float(os.environ.get("DIGM_MEM_FRAC", "0.4"))
 POLICY = os.environ.get("DIGM_POLICY", "digm")  # "digm" | "window" (control: sinks + most recent only)
 DIGM_TAG = "__digm__"
+EVICT_LOG = []    # (request id, prefill tokens, retained tokens, evicted?, recompute replay?) per finished prefill
+# What to do when TRT-LLM replays prefill for a recompute-paused request (prompt + generated tokens):
+#   "all"  = treat it like any prefill (evict down to the budget; the original prototype behaviour)
+#   "skip" = never evict on a replay
+#   "prompt" = only the original user prompt is eligible: rescore it, keep the budget from it, and keep every
+#              generated token that the replay folded into the prompt (option (b) on issue #23162)
+REPLAY_POLICY = os.environ.get("DIGM_REPLAY", "all")
+if REPLAY_POLICY not in ("all", "skip", "prompt"):
+    raise ValueError(f"DIGM_REPLAY must be all, skip or prompt, got {REPLAY_POLICY!r}")
+REPLAY_LOG = []   # per replay: request id, replay length, our recorded first-prefill length, engine fields, overlap
 IDENTITY = False  # set by the identity test: budget must equal the engine's prompt length
 TRACE = os.environ.get("DIGM_TRACE", "0") == "1"              # print per-step KV bookkeeping (trace mode)
 HISTORY_FIX = os.environ.get("DIGM_HISTORY_FIX", "1") != "0"  # 0: show what happens without the workaround
@@ -50,6 +58,14 @@ def _ntok(req):
         except Exception:
             pass
     return -1
+
+
+def _int_attr(obj, name):
+    try:
+        v = getattr(obj, name)
+        return int(v() if callable(v) else v)
+    except Exception:
+        return None
 
 
 def _trace(event, req, cache, **fields):
@@ -137,7 +153,7 @@ def install_digm():
                 layout, block_offsets=self._bo_dev, kept_ordinals=self._kept,
                 source_lengths=self._src_len, dense_destination_bases=self._dst_base,
                 dense_move_offsets=self._move_off, protected_tail_capacity=self._tail_cap),)
-            print(f"[DIGM] bound ({POLICY}, layer {self.score_layer}, chunk {CHUNK}, recent {RECENT_FRAC}): {len(layers)} layers, score layer {self.score_layer}, budget {self.budget}, "
+            print(f"[DIGM] bound ({POLICY}, replay {REPLAY_POLICY}, layer {self.score_layer}, chunk {CHUNK}, recent {RECENT_FRAC}): {len(layers)} layers, score layer {self.score_layer}, budget {self.budget}, "
                   f"tail cap {self._tail_cap}, {int(m.tokens_per_block)}-token pages", flush=True)
 
         def _layer_keys(self, rid: int, P: int) -> torch.Tensor:
@@ -151,27 +167,53 @@ def install_digm():
         def on_context_step_end(self, requests, **kwargs):
             m = self.kv_cache_manager
             due = []
+            self._prompt_only = []
             for req in requests:
                 rid = req.py_request_id
                 cache = m.kv_cache_map.get(rid)
                 if cache is None or not cache.is_active or getattr(req, "is_dummy", False):
                     continue
                 P = int(req.py_prompt_len)
+                self._first_len = getattr(self, "_first_len", {})
+                replay = rid in self._first_len
+                if not replay:
+                    self._first_len[rid] = P
+                if replay:
+                    # After reset_for_recompute() the engine has folded the generated tokens into the prompt.
+                    # Record every candidate for the original boundary so we can check which survive the pause.
+                    B = self._first_len[rid]
+                    eng = {f: _int_attr(req, f) for f in ("orig_prompt_len", "py_orig_prompt_len", "prompt_len")}
+                    rec = dict(rid=rid, replay_len=P, first_len=B, **eng)
+                    REPLAY_LOG.append(rec)
+                    print(f"[DIGM] replay of request {rid}: replay length {P}, first-prefill length {B}, "
+                          + ", ".join(f"{k} {v}" for k, v in eng.items()) + f", policy {REPLAY_POLICY}", flush=True)
+                    if REPLAY_POLICY == "skip" or (REPLAY_POLICY == "prompt" and B <= self.budget):
+                        EVICT_LOG.append((rid, P, P, False, True))
+                        continue
                 if IDENTITY and P != self.budget:
                     raise RuntimeError(f"[DIGM] identity run needs budget == prompt length, got {self.budget} vs {P}")
                 if P < self.budget:            # nothing to evict
+                    EVICT_LOG.append((rid, P, P, False, replay))
                     continue
                 tail = int(cache.capacity) - P
                 _trace("prefill end, before compaction", req, cache, kv_stored=P)
                 if not 0 <= tail <= self._tail_cap:
                     raise RuntimeError(f"[DIGM] unexpected tail {tail} (capacity {cache.capacity}, prompt {P})")
-                due.append((req, cache, P, tail))
+                if replay and REPLAY_POLICY == "prompt":
+                    self._prompt_only.append((req, cache, P, tail, self._first_len[rid]))
+                    continue
+                due.append((req, cache, P, tail, replay))
+            if self._prompt_only:
+                self._compact_prompt_only()
             if not due:
                 return
             torch.cuda.synchronize()            # prototype: keep ordering trivially safe
             offs, total = [0], 0
-            for i, (req, cache, P, tail) in enumerate(due):
+            for i, (req, cache, P, tail, is_replay) in enumerate(due):
                 self._kept[i] = digm_keep_indices(self._layer_keys(req.py_request_id, P), self.budget)
+                if not is_replay:
+                    self._first_keep = getattr(self, "_first_keep", {})
+                    self._first_keep[req.py_request_id] = self._kept[i].cpu()
                 self._src_len[i] = P
                 total += self.budget + tail
                 offs.append(total)
@@ -186,16 +228,71 @@ def install_digm():
                                                m.index_scales, m.kv_offset, stream.cuda_stream)
             compact(self._params, len(due))
             torch.cuda.synchronize()
-            for req, cache, P, tail in due:
+            for req, cache, P, tail, replay in due:
                 if int(cache.history_length) > self.budget + tail:
                     raise RuntimeError(f"[DIGM] history {cache.history_length} > new capacity {self.budget + tail}")
                 if not cache.resize(self.budget + tail, None):
                     raise RuntimeError(f"[DIGM] resize failed for request {req.py_request_id}")
                 req.py_num_compressed_tokens += P - self.budget
+                EVICT_LOG.append((req.py_request_id, P, self.budget, True, replay))
                 self.rounds += 1
                 _trace("after compaction + resize", req, cache, kv_stored=self.budget)
                 print(f"[DIGM] request {req.py_request_id}: prompt {P} -> kept {self.budget} "
                       f"(+{tail} tail), freed {P - self.budget} tokens", flush=True)
+
+        def _compact_prompt_only(self):
+            """Replay under the "prompt" policy (option (b)). After reset_for_recompute() the replayed prefill is
+            [original prompt 0..B) + [tokens generated before the pause B..P). Only [0, B) is eligible: DIGM keeps
+            `budget` of it, and everything from B on is kept as the framework's protected tail (the compaction
+            kernel copies [valid_len, valid_len + tail) after the kept ordinals). So the keep count stays the
+            fixed budget and no per-length kernel variant is needed. One launch per replaying request."""
+            m = self.kv_cache_manager
+            if not hasattr(self, "_po_params"):
+                dev = self._bo_dev.device
+                self._po_tail_cap = MAX_SEQ + self._tail_cap
+                self._po_kept = torch.zeros((1, self.budget), dtype=torch.int32, device=dev)
+                self._po_src = torch.zeros(1, dtype=torch.int32, device=dev)
+                self._po_dst = torch.zeros(1, dtype=torch.int32, device=dev)
+                self._po_off = torch.zeros(2, dtype=torch.int32, device=dev)
+                self._po_params = (build_compaction_params(
+                    self._layout, block_offsets=self._bo_dev, kept_ordinals=self._po_kept,
+                    source_lengths=self._po_src, dense_destination_bases=self._po_dst,
+                    dense_move_offsets=self._po_off, protected_tail_capacity=self._po_tail_cap),)
+            torch.cuda.synchronize()
+            for req, cache, P, tail, B in self._prompt_only:
+                rid = req.py_request_id
+                moved_tail = int(cache.capacity) - B           # generated tokens + the engine's own tail slot(s)
+                if moved_tail > self._po_tail_cap:
+                    raise RuntimeError(f"[DIGM] replay tail {moved_tail} > prompt-policy tail cap {self._po_tail_cap}")
+                sel = digm_keep_indices(self._layer_keys(rid, B), self.budget)
+                prev = getattr(self, "_first_keep", {}).get(rid)
+                overlap = (len(set(sel.cpu().tolist()) & set(prev.tolist())) / len(prev)) if prev is not None else None
+                for rec in reversed(REPLAY_LOG):
+                    if rec["rid"] == rid:
+                        rec["keep_overlap"] = overlap
+                        break
+                self._po_kept[0] = sel
+                self._po_src[0] = B
+                self._po_off.copy_(torch.tensor([0, self.budget + moved_tail], dtype=torch.int32))
+                m.index_mapper.gather_k_block_offsets(m.host_kv_cache_block_offsets, self._bo_host, [rid],
+                                                      self._bo_host.shape[-1])
+                stream = torch.cuda.current_stream(self._bo_dev.device)
+                copy_batch_block_offsets_to_device(self._bo_host, self._bo_dev, self._ident[:1],
+                                                   m.index_scales, m.kv_offset, stream.cuda_stream)
+                compact(self._po_params, 1)
+                torch.cuda.synchronize()
+                new_cap = self.budget + moved_tail
+                if int(cache.history_length) > new_cap:
+                    raise RuntimeError(f"[DIGM] history {cache.history_length} > new capacity {new_cap}")
+                if not cache.resize(new_cap, None):
+                    raise RuntimeError(f"[DIGM] resize failed for request {rid}")
+                req.py_num_compressed_tokens += B - self.budget
+                EVICT_LOG.append((rid, P, self.budget + (P - B), True, True))
+                self.rounds += 1
+                ov = "n/a" if overlap is None else f"{overlap:.1%}"
+                print(f"[DIGM] replay of request {rid} (prompt policy): {P} -> kept {self.budget + P - B} = "
+                      f"{self.budget} of the original {B}-token prompt + {P - B} generated; "
+                      f"keep-set overlap with first prefill {ov}", flush=True)
 
         def on_generation_step_begin(self, scheduled_batch, **kwargs):
             if not TRACE:

@@ -1,0 +1,13 @@
+[score-cost] Qwen/Qwen3-1.7B: 28 layers, 16 q heads, 8 kv heads, head dim 128; window 64, keep 25%; GPU NVIDIA GeForce RTX 4070 Laptop GPU
+[score-cost] P=  4096  capture 0.498 vs 0.037 ms  score 15.81 vs 0.66 ms  (prefill attention, all layers: 53.2 ms)
+[score-cost] P=  8192  capture 0.671 vs 0.061 ms  score 44.16 vs 1.98 ms  (prefill attention, all layers: 255.2 ms)
+[score-cost] P= 16384  capture 0.839 vs 0.280 ms  score 90.78 vs 3.33 ms  (prefill attention, all layers: 997.0 ms)
+[score-cost] P= 32768  capture 0.535 vs 0.046 ms  score 187.70 vs 6.80 ms  (prefill attention, all layers: 4025.5 ms)
+
+=== scoring cost per request, same budget (25%), Qwen/Qwen3-1.7B, W=64 ===
+  prompt  SnapKV-style    DIGM-Q     saved  prefill attn  SnapKV %  DIGM-Q %
+    4096      16.31 ms   0.70 ms  15.61 ms       53.2 ms    30.63%     1.31%
+    8192      44.83 ms   2.04 ms  42.79 ms      255.2 ms    17.57%     0.80%
+   16384      91.62 ms   3.61 ms  88.01 ms      997.0 ms     9.19%     0.36%
+   32768     188.24 ms   6.84 ms 181.39 ms     4025.5 ms     4.68%     0.17%
+(% = scoring cost relative to causal attention over the prompt in all layers; full prefill also has QKV/MLP GEMMs, so the share of TTFT is smaller still)

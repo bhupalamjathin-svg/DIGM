@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+[score-cost] Qwen/Qwen3-1.7B: 28 layers, 16 q heads, 8 kv heads, head dim 128; window 64, keep 25%; GPU NVIDIA GeForce RTX 4070 Laptop GPU
+[score-cost] torch  P=  4096  capture 0.644 vs 0.039 ms  score 16.09 vs 0.58 ms  (prefill attention, all layers: 57.6 ms)
+[score-cost] rocket P=  4096  capture 0.000 vs 0.000 ms  score 14.53 vs 0.58 ms  (prefill attention, all layers: 57.6 ms)
+[score-cost] torch  P=  8192  capture 0.743 vs 0.090 ms  score 44.55 vs 1.71 ms  (prefill attention, all layers: 193.1 ms)
+[score-cost] rocket P=  8192  capture 0.000 vs 0.000 ms  score 28.21 vs 1.28 ms  (prefill attention, all layers: 193.1 ms)
+[score-cost] torch  P= 16384  capture 3.676 vs 0.066 ms  score 90.85 vs 3.39 ms  (prefill attention, all layers: 1031.7 ms)
+[score-cost] rocket P= 16384  capture 0.000 vs 0.000 ms  score 67.34 vs 2.41 ms  (prefill attention, all layers: 1031.7 ms)
+[score-cost] torch  P= 32768  capture 0.921 vs 0.044 ms  score 187.92 vs 6.67 ms  (prefill attention, all layers: 4019.8 ms)
+[score-cost] rocket P= 32768  capture 0.000 vs 0.000 ms  score 144.45 vs 5.13 ms  (prefill attention, all layers: 4019.8 ms)
+
+=== scoring cost per request, same budget (25%), Qwen/Qwen3-1.7B, W=64 ===
+   impl  prompt  SnapKV-style    DIGM-Q     saved  prefill attn  SnapKV %  DIGM-Q %
+  torch    4096      16.73 ms   0.62 ms  16.11 ms       57.6 ms    29.03%     1.07%
+ rocket    4096      14.53 ms   0.58 ms  13.94 ms       57.6 ms    25.20%     1.01%
+  torch    8192      45.29 ms   1.80 ms  43.49 ms      193.1 ms    23.45%     0.93%
+ rocket    8192      28.21 ms   1.28 ms  26.93 ms      193.1 ms    14.61%     0.66%
+  torch   16384      94.53 ms   3.45 ms  91.07 ms     1031.7 ms     9.16%     0.33%
+ rocket   16384      67.34 ms   2.41 ms  64.93 ms     1031.7 ms     6.53%     0.23%
+  torch   32768     188.84 ms   6.71 ms 182.13 ms     4019.8 ms     4.70%     0.17%
+ rocket   32768     144.45 ms   5.13 ms 139.32 ms     4019.8 ms     3.59%     0.13%
+(% = scoring cost relative to causal attention over the prompt in all layers; full prefill also has QKV/MLP GEMMs, so the share of TTFT is smaller still)
