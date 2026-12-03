@@ -41,6 +41,9 @@ export PMIX_MCA_gds=hash TLLM_WORKER_USE_SINGLE_PROCESS=1
 | `digm_tasks.py` | Prompt generators (passkey; RULER-style multi-key NIAH) shared by both |
 | `digm_ablate.py` | Dev-set ablation (score layer, keep high/low, chunk size, recent share). Refuses the test seed. |
 | `digm_needle_retention.py` | Diagnostic: share of the target needle's tokens each method keeps |
+| `digm_cost.py` | Prefill overhead, decode speed and peak memory per method (HF + kvpress, batch 1) |
+| `digm_trtllm_aime.py` | AIME 2025 in TRT-LLM: full KV vs DIGM, with how many prompts triggered eviction and how many prompt tokens were kept |
+| `digm_longbench.py` | LongBench through kvpress's official evaluation pipeline: full KV vs DIGM, DIGM-Q, ChunkKV, SnapKV, question in or after the compressed prompt |
 | `digm_ablate_q.py` | Dev-set ablation with the question in prefill: norm-only vs query-aware single-layer scoring, chunk size |
 | `results/` | CSV outputs of the runs reported below, and the dev ablation log |
 
