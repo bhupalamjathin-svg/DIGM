@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Sai Jathin Bhupalam and Naveen N C
-"""LongBench with kvpress's official evaluation pipeline: full KV vs DIGM (key-norm), DIGM-Q (query-aware, one layer),
+"""LongBench with kvpress's official evaluation pipeline: full KV vs DIGM (key-norm), DIGM-Q (query-aware, one layer;
+digm_q1 = exactly one layer choosing for all layers, as in the TensorRT-LLM version),
 ChunkKV and SnapKV, with the question inside the compressed prompt (query_aware, the TRT-LLM use case) and after it.
 
 It reuses kvpress/evaluation/evaluate.py unchanged (same datasets, prompts, metrics, sampling), registers the two DIGM
@@ -56,12 +57,15 @@ def main():
     from transformers import AutoConfig
     import evaluate as kv_eval
     from evaluate_registry import PRESS_REGISTRY
-    from digm_ablate_q import DIGMQPress
+    from digm_ablate_q import DIGMQ1Press, DIGMQPress
     from digm_kvpress_compare import DIGMPress
 
     nl = AutoConfig.from_pretrained(a.model).get_text_config().num_hidden_layers
     PRESS_REGISTRY["digm_norm"] = DIGMPress(score_layer=nl // 4, chunk=8, recent_frac=0.25)
     PRESS_REGISTRY["digm_q"] = DIGMQPress(score_layer=nl // 2, mix="query", chunk=8, recent_frac=0.25)
+    # digm_q1: the engine's semantics. One layer picks the keep set for every layer after a full prefill
+    # (digm_q lets layers before the scoring layer pick their own tokens during prefill).
+    PRESS_REGISTRY["digm_q1"] = DIGMQ1Press(score_layer=nl // 2, chunk=8, recent_frac=0.25)
     print(f"[longbench] {a.model}: {nl} layers; digm_norm layer {nl // 4}, digm_q layer {nl // 2}; "
           f"tasks {a.tasks}; fraction {a.fraction}; max context {a.max_context}", flush=True)
 

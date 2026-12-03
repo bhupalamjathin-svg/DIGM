@@ -86,6 +86,58 @@ class DIGMQPress(ScorerPress):
         return s.expand(-1, keys.shape[1], -1)
 
 
+
+@dataclass
+class DIGMQ1Press(DIGMQPress):
+    """DIGM-Q exactly as the TensorRT-LLM version runs it: ONE layer chooses for ALL layers.
+
+    DIGMQPress (above) compresses during prefill, layer by layer, so layers before `score_layer` cannot wait for
+    the scoring layer and pick their own tokens. In the engine, compression happens after prefill, so the single
+    scoring layer decides the keep set for every layer. This press reproduces that inside kvpress:
+      - layers before score_layer: left untouched during prefill (full prefill attention, as in the engine)
+      - score_layer: window attention from its last `window` queries -> one keep set, shared by all heads
+      - later layers: pruned with that keep set as they finish
+      - after the last layer: the earlier layers' cache entries are pruned with the same keep set
+    Prefill attention is therefore over the full prompt in every layer, and the cache that decoding sees is the
+    one the engine would leave.
+    """
+    mix: str = "query"
+
+    def _keep_idx(self, module, hidden_states, keys, kwargs):
+        s = self._sc(module, hidden_states, keys, kwargs)[:, 0]                       # [b, L]
+        seq = s.shape[-1]
+        n_keep = max(int(seq * (1 - self.compression_ratio)), 1)
+        s = s.clone()
+        s[..., : self.n_sink] = float("inf")
+        if self.recent_frac > 0:
+            s[..., -max(int(n_keep * self.recent_frac), 1):] = float("inf")
+        return s.topk(n_keep, dim=-1).indices.sort(dim=-1).values                     # [b, n_keep]
+
+    @staticmethod
+    def _take(x, idx):
+        return x.gather(2, idx[:, None, :, None].expand(-1, x.shape[1], -1, x.shape[3]))
+
+    def compress(self, module, hidden_states, keys, values, attentions, kwargs):
+        if self.compression_ratio == 0:
+            return keys, values
+        layer = module.layer_idx
+        n_layers = module.config.num_hidden_layers
+        if layer < self.score_layer:
+            return keys, values
+        if layer == self.score_layer:
+            self._idx = self._keep_idx(module, hidden_states, keys, kwargs)
+        idx = self._idx
+        keys, values = self._take(keys, idx), self._take(values, idx)
+        if layer == n_layers - 1:
+            cache = kwargs["past_key_values"]
+            for i in range(self.score_layer):
+                cl = cache.layers[i]
+                cl.keys, cl.values = self._take(cl.keys, idx), self._take(cl.values, idx)
+            self.last_keep = idx                                                      # for tests / inspection
+            self._idx = None
+        return keys, values
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen/Qwen3-0.6B")
