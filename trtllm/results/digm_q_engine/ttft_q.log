@@ -2,13 +2,13 @@ Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130
 [TensorRT-LLM] TensorRT LLM version: 1.3.0
 [ttft] Qwen/Qwen3-1.7B, GPU NVIDIA GeForce RTX 4070 Laptop GPU, DIGM keeps 25%, 5 reps, 128 new tokens, batch 1
 [ttft] P=  4096 digm  GPU memory free before engine start: 6.89 of 8.00 GiB
-[12/04/2026-02:34:13] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
-[12/04/2026-02:34:13] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
-[12/04/2026-02:34:13] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+[12/04/2026-02:36:12] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:36:12] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:36:12] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
 `torch_dtype` is deprecated! Use `dtype` instead!
-Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 301.26it/s]
-Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:56,  5.33it/s]Loading weights concurrently:  25%|██▍       | 153/624 [00:00<00:00, 659.42it/s]Loading weights concurrently:  41%|████▏     | 258/624 [00:00<00:00, 790.33it/s]Loading weights concurrently:  59%|█████▉    | 368/624 [00:00<00:00, 893.37it/s]Loading weights concurrently:  77%|███████▋  | 478/624 [00:00<00:00, 960.70it/s]Loading weights concurrently:  93%|█████████▎| 582/624 [00:00<00:00, 936.49it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 813.50it/s]
-[12/04/2026-02:34:18] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 332.02it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:19,  7.79it/s]Loading weights concurrently:  40%|███▉      | 248/624 [00:00<00:00, 1300.00it/s]Loading weights concurrently:  69%|██████▉   | 429/624 [00:00<00:00, 1499.92it/s]Loading weights concurrently:  94%|█████████▍| 588/624 [00:00<00:00, 1504.88it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1352.07it/s]
+[12/04/2026-02:36:15] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
 [DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 1024, tail cap 1, 32-token pages
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
@@ -20,3 +20,50 @@ Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130
 [DIGM] request 3: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
 [DIGM] request 5: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
 [DIGM] request 7: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 9: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 11: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[ttft] P=  4096 digm  TTFT    368.2 ms  hook   2.67 ms  q-capture 0.100 ms  decode    63.1 tok/s  kv kept 1024
+[ttft] P=  8192 digm  GPU memory free before engine start: 6.75 of 8.00 GiB
+[12/04/2026-02:36:52] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:36:52] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:36:52] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 354.80it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:46,  5.85it/s]Loading weights concurrently:  39%|███▉      | 242/624 [00:00<00:00, 1100.30it/s]Loading weights concurrently:  65%|██████▌   | 407/624 [00:00<00:00, 1283.52it/s]Loading weights concurrently:  95%|█████████▌| 594/624 [00:00<00:00, 1467.89it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1234.87it/s]
+[DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 2048, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 2048, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] request 3: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 5: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 7: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 9: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[DIGM] request 11: prompt 8192 -> kept 2048 (+0 tail), freed 6144 tokens
+[ttft] P=  8192 digm  TTFT    835.5 ms  hook   5.48 ms  q-capture 0.212 ms  decode    61.5 tok/s  kv kept 2048
+[ttft] P= 16384 digm  GPU memory free before engine start: 6.75 of 8.00 GiB
+[12/04/2026-02:37:35] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:37:35] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:37:35] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 350.52it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:34,  6.58it/s]Loading weights concurrently:  39%|███▉      | 242/624 [00:00<00:00, 1170.21it/s]Loading weights concurrently:  63%|██████▎   | 396/624 [00:00<00:00, 1318.25it/s]Loading weights concurrently:  94%|█████████▍| 586/624 [00:00<00:00, 1502.24it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1276.41it/s]
+[DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 4096, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 4096, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] request 3: prompt 16384 -> kept 4096 (+0 tail), freed 12288 tokens
+[DIGM] request 5: prompt 16384 -> kept 4096 (+0 tail), freed 12288 tokens
+[DIGM] request 7: prompt 16384 -> kept 4096 (+0 tail), freed 12288 tokens
+[DIGM] request 9: prompt 16384 -> kept 4096 (+0 tail), freed 12288 tokens
+[DIGM] request 11: prompt 16384 -> kept 4096 (+0 tail), freed 12288 tokens
+[ttft] P= 16384 digm  TTFT   2061.5 ms  hook  10.13 ms  q-capture 0.308 ms  decode    58.0 tok/s  kv kept 4096
+
+=== TensorRT-LLM serving cost, Qwen/Qwen3-1.7B, DIGM keeps 25% ===
+ prompt  TTFT full  TTFT DIGM  DIGM hook % of TTFT  decode full  decode DIGM  batch full  batch DIGM  KV kept
+(DIGM hook = scoring + compaction + resize, run after the first token is sent; it delays the second token once. decode/batch = after compaction, hook cost included)

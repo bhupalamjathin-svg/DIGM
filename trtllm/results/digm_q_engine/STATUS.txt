@@ -1,2 +1,4 @@
+started Fri Dec  4 02:34:56 UTC 2026
 step1 bench exit 0
-step2 ttft exit 143
+step2 ttft exit 0
+finished Fri Dec  4 02:38:34 UTC 2026

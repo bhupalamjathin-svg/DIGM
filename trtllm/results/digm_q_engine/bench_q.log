@@ -1,26 +1,26 @@
 Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
 [TensorRT-LLM] TensorRT LLM version: 1.3.0
 [bench] model Qwen/Qwen3-1.7B, task mk, 3 prompts, lengths [2000], depths [0.1, 0.5, 0.9], keep [0.25]
-[12/04/2026-02:32:34] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
-[12/04/2026-02:32:34] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
-[12/04/2026-02:32:34] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+[12/04/2026-02:35:06] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:35:06] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:35:06] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
 `torch_dtype` is deprecated! Use `dtype` instead!
-Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 38.08it/s]
-Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:02<29:24,  2.83s/it]Loading weights concurrently:  18%|█▊        | 113/624 [00:02<00:09, 53.77it/s]Loading weights concurrently:  28%|██▊       | 172/624 [00:03<00:05, 87.24it/s]Loading weights concurrently:  39%|███▊      | 241/624 [00:03<00:02, 129.08it/s]Loading weights concurrently:  47%|████▋     | 291/624 [00:03<00:02, 113.63it/s]Loading weights concurrently:  52%|█████▏    | 326/624 [00:04<00:03, 98.98it/s] Loading weights concurrently:  57%|█████▋    | 355/624 [00:04<00:02, 111.58it/s]Loading weights concurrently:  61%|██████    | 379/624 [00:04<00:02, 107.83it/s]Loading weights concurrently:  64%|██████▍   | 399/624 [00:05<00:02, 91.44it/s] Loading weights concurrently:  68%|██████▊   | 422/624 [00:05<00:02, 99.65it/s]Loading weights concurrently:  70%|███████   | 437/624 [00:05<00:02, 84.60it/s]Loading weights concurrently:  73%|███████▎  | 456/624 [00:05<00:01, 92.50it/s]Loading weights concurrently:  79%|███████▉  | 495/624 [00:05<00:00, 135.85it/s]Loading weights concurrently:  83%|████████▎ | 515/624 [00:05<00:00, 138.67it/s]Loading weights concurrently:  90%|████████▉ | 561/624 [00:06<00:00, 196.20it/s]Loading weights concurrently: 100%|█████████▉| 622/624 [00:06<00:00, 265.62it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:06<00:00, 101.41it/s]
-[12/04/2026-02:32:48] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 270.13it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<02:32,  4.09it/s]Loading weights concurrently:  16%|█▌        | 97/624 [00:00<00:01, 353.30it/s]Loading weights concurrently:  30%|███       | 188/624 [00:00<00:00, 540.22it/s]Loading weights concurrently:  42%|████▏     | 259/624 [00:00<00:00, 541.32it/s]Loading weights concurrently:  61%|██████    | 380/624 [00:00<00:00, 732.96it/s]Loading weights concurrently:  74%|███████▍  | 464/624 [00:00<00:00, 688.16it/s]Loading weights concurrently:  87%|████████▋ | 540/624 [00:00<00:00, 707.30it/s]Loading weights concurrently:  99%|█████████▊| 616/624 [00:01<00:00, 680.99it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:01<00:00, 571.71it/s]
+[12/04/2026-02:35:11] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33620992 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33620992 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
-Processed requests:   0%|          | 0/3 [00:00<?, ?it/s]Processed requests:  33%|███▎      | 1/3 [00:00<00:01,  1.29it/s]Processed requests: 100%|██████████| 3/3 [00:00<00:00,  3.79it/s]
+Processed requests:   0%|          | 0/3 [00:00<?, ?it/s]Processed requests:  33%|███▎      | 1/3 [00:00<00:01,  1.29it/s]Processed requests: 100%|██████████| 3/3 [00:00<00:00,  3.78it/s]
 [bench] full                 keep=1.0   len~2000: 3/3 (0.8s)
-[12/04/2026-02:33:13] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
-[12/04/2026-02:33:13] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
-[12/04/2026-02:33:13] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
-Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 207.86it/s]
-Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:59,  5.20it/s]Loading weights concurrently:  15%|█▍        | 92/624 [00:00<00:01, 389.29it/s]Loading weights concurrently:  23%|██▎       | 146/624 [00:00<00:01, 444.98it/s]Loading weights concurrently:  34%|███▍      | 213/624 [00:00<00:00, 517.57it/s]Loading weights concurrently:  55%|█████▌    | 346/624 [00:00<00:00, 775.48it/s]Loading weights concurrently:  73%|███████▎  | 454/624 [00:00<00:00, 868.79it/s]Loading weights concurrently:  93%|█████████▎| 578/624 [00:00<00:00, 978.01it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 714.86it/s]
+[12/04/2026-02:35:25] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:35:25] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:35:25] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 285.93it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<02:39,  3.90it/s]Loading weights concurrently:  15%|█▍        | 92/624 [00:00<00:01, 322.12it/s]Loading weights concurrently:  23%|██▎       | 144/624 [00:00<00:01, 343.52it/s]Loading weights concurrently:  38%|███▊      | 234/624 [00:00<00:00, 507.47it/s]Loading weights concurrently:  48%|████▊     | 297/624 [00:00<00:00, 529.94it/s]Loading weights concurrently:  57%|█████▋    | 358/624 [00:00<00:00, 540.17it/s]Loading weights concurrently:  68%|██████▊   | 424/624 [00:00<00:00, 568.83it/s]Loading weights concurrently:  80%|████████  | 500/624 [00:01<00:00, 623.12it/s]Loading weights concurrently:  91%|█████████ | 566/624 [00:01<00:00, 587.28it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:01<00:00, 477.98it/s]
 [DIGM] bound (digm, replay all, layer 7, chunk 8, recent 0.5): 28 layers, score layer 7, budget 493, tail cap 1, 32-token pages
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33620992 bytes
@@ -32,13 +32,13 @@ Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130
 Processed requests:   0%|          | 0/3 [00:00<?, ?it/s][DIGM] request 4: prompt 1972 -> kept 493 (+0 tail), freed 1479 tokens
 [DIGM] request 5: prompt 2011 -> kept 493 (+0 tail), freed 1518 tokens
 [DIGM] request 6: prompt 2050 -> kept 493 (+0 tail), freed 1557 tokens
-Processed requests:  33%|███▎      | 1/3 [00:01<00:03,  1.60s/it]Processed requests: 100%|██████████| 3/3 [00:01<00:00,  1.86it/s]
-[bench] digm Lauto c8 r0.5   keep=0.25  len~2000: 2/3 (1.6s)
-[12/04/2026-02:33:32] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
-[12/04/2026-02:33:32] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
-[12/04/2026-02:33:32] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
-Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 240.98it/s]
-Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:37,  6.39it/s]Loading weights concurrently:  40%|███▉      | 248/624 [00:00<00:00, 1175.34it/s]Loading weights concurrently:  67%|██████▋   | 417/624 [00:00<00:00, 1378.63it/s]Loading weights concurrently:  94%|█████████▍| 586/624 [00:00<00:00, 1444.37it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1263.60it/s]
+Processed requests:  33%|███▎      | 1/3 [00:00<00:01,  1.03it/s]Processed requests: 100%|██████████| 3/3 [00:00<00:00,  3.04it/s]
+[bench] digm Lauto c8 r0.5   keep=0.25  len~2000: 2/3 (1.0s)
+[12/04/2026-02:35:42] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:35:42] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:35:42] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 341.42it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:53,  5.47it/s]Loading weights concurrently:  41%|████      | 256/624 [00:00<00:00, 1111.45it/s]Loading weights concurrently:  69%|██████▉   | 432/624 [00:00<00:00, 1355.77it/s]Loading weights concurrently:  95%|█████████▌| 593/624 [00:00<00:00, 1435.44it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 1232.80it/s]
 [DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.5): 28 layers, score layer 14, budget 493, tail cap 1, 32-token pages
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
 [TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33620992 bytes
@@ -50,8 +50,8 @@ Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130
 Processed requests:   0%|          | 0/3 [00:00<?, ?it/s][DIGM] request 4: prompt 1972 -> kept 493 (+0 tail), freed 1479 tokens
 [DIGM] request 5: prompt 2011 -> kept 493 (+0 tail), freed 1518 tokens
 [DIGM] request 6: prompt 2050 -> kept 493 (+0 tail), freed 1557 tokens
-Processed requests:  33%|███▎      | 1/3 [00:01<00:03,  1.61s/it]Processed requests: 100%|██████████| 3/3 [00:01<00:00,  1.84it/s]
-[bench] digm-q Lauto c8 r0.5 keep=0.25  len~2000: 3/3 (1.6s)
+Processed requests:  33%|███▎      | 1/3 [00:01<00:02,  1.02s/it]Processed requests: 100%|██████████| 3/3 [00:01<00:00,  2.89it/s]
+[bench] digm-q Lauto c8 r0.5 keep=0.25  len~2000: 3/3 (1.0s)
 
 === mk accuracy, Qwen/Qwen3-1.7B (found / prompts) ===
 policy                  keep   len~2000     total
