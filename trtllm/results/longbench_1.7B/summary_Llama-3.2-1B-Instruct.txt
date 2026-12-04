@@ -1,0 +1,10 @@
+
+=== LongBench (meta-llama/Llama-3.2-1B-Instruct, fraction 0.2, max context 16000) ===
+method        keep    mode     qasper multifield   hotpotqa   2wikimqa    musique       trec   triviaqa passage_re        lcc     avg
+no_press      1.00     qin       21.8       42.4       37.6       40.4       12.5        0.0       71.2        2.5       25.9    28.2
+chunkkv       0.50     qin       17.8       44.0       40.2       39.8       10.5        0.0       71.4        2.5       25.7    28.0
+chunkkv       0.25     qin       18.2       44.9       46.1       36.1        8.2        0.0       70.3        2.5       30.2    28.5
+digm_q1       0.50     qin       20.7       42.5       38.7       39.8       12.9        0.0       71.2        2.5       26.2    28.3
+digm_q1       0.25     qin       19.4       46.7       44.4       39.2       10.6        2.5       71.2        2.5       33.1    30.0
+snapkv        0.50     qin       18.8       43.1       36.2       39.2       13.5        0.0       71.2        2.5       26.5    27.9
+snapkv        0.25     qin       16.1       46.9       42.6       39.3       12.7        0.0       70.3        2.5       33.4    29.3
