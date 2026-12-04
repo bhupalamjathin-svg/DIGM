@@ -1,0 +1,2 @@
+step1 bench exit 0
+step2 ttft exit 143

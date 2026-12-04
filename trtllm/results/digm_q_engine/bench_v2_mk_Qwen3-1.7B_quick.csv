@@ -1,0 +1,10 @@
+task,model,policy,keep,budget,length,P,depth,answer,found,output
+mk,Qwen/Qwen3-1.7B,full,1.0,0,2000,1972,0.1,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,full,1.0,0,2000,2011,0.5,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,full,1.0,0,2000,2050,0.9,4601660,1,4601660. The final answer is \boxed{
+mk,Qwen/Qwen3-1.7B,digm Lauto c8 r0.5,0.25,493,2000,1972,0.1,9922008,1,9922008. The special magic number for ivory-c
+mk,Qwen/Qwen3-1.7B,digm Lauto c8 r0.5,0.25,493,2000,2011,0.5,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,digm Lauto c8 r0.5,0.25,493,2000,2050,0.9,4601660,0,3655470.  The special magic number for golden-
+mk,Qwen/Qwen3-1.7B,digm-q Lauto c8 r0.5,0.25,493,2000,1972,0.1,9922008,1,9922008. The special magic number for silent-r
+mk,Qwen/Qwen3-1.7B,digm-q Lauto c8 r0.5,0.25,493,2000,2011,0.5,3337438,1,3337438. The special magic number for frozen-m
+mk,Qwen/Qwen3-1.7B,digm-q Lauto c8 r0.5,0.25,493,2000,2050,0.9,4601660,1,4601660. The final answer is \boxed{

@@ -1,0 +1,22 @@
+Skipping import of cpp extensions due to incompatible torch version 2.14.0+cu130 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+[ttft] Qwen/Qwen3-1.7B, GPU NVIDIA GeForce RTX 4070 Laptop GPU, DIGM keeps 25%, 5 reps, 128 new tokens, batch 1
+[ttft] P=  4096 digm  GPU memory free before engine start: 6.89 of 8.00 GiB
+[12/04/2026-02:34:13] [TRT-LLM] [I] [llmapi] Using LLM with PyTorch backend
+[12/04/2026-02:34:13] [TRT-LLM] [W] [llmapi] Using default gpus_per_node: 1
+[12/04/2026-02:34:13] [TRT-LLM] [I] [llmapi] neither checkpoint_format nor checkpoint_loader were provided, checkpoint_format will be set to HF.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading safetensors weights in parallel:   0%|          | 0/2 [00:00<?, ?it/s]Loading safetensors weights in parallel: 100%|██████████| 2/2 [00:00<00:00, 301.26it/s]
+Loading weights concurrently:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights concurrently:   0%|          | 1/624 [00:00<01:56,  5.33it/s]Loading weights concurrently:  25%|██▍       | 153/624 [00:00<00:00, 659.42it/s]Loading weights concurrently:  41%|████▏     | 258/624 [00:00<00:00, 790.33it/s]Loading weights concurrently:  59%|█████▉    | 368/624 [00:00<00:00, 893.37it/s]Loading weights concurrently:  77%|███████▋  | 478/624 [00:00<00:00, 960.70it/s]Loading weights concurrently:  93%|█████████▎| 582/624 [00:00<00:00, 936.49it/s]Loading weights concurrently: 100%|██████████| 624/624 [00:00<00:00, 813.50it/s]
+[12/04/2026-02:34:18] [TRT-LLM] [E] [_utils] Error querying CC and NVLE state: Not Supported
+[DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] bound (q, query window 64, replay all, layer 14, chunk 8, recent 0.25): 28 layers, score layer 14, budget 1024, tail cap 1, 32-token pages
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 33555712 bytes to 33687552 bytes
+[TRT-LLM] [W] [thop] Attention workspace size is not enough, increase the size from 0 bytes to 33555712 bytes
+[DIGM] request 3: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 5: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
+[DIGM] request 7: prompt 4096 -> kept 1024 (+0 tail), freed 3072 tokens
