@@ -1,0 +1,14 @@
+GPU: NVIDIA GeForce RTX 4070 Laptop GPU  window 64  dtype bf16
+
+model shape               prompt  max rel err  top-k overlap    PyTorch     fused  speed-up
+Qwen3-1.7B                  4096      2.0e-07          1.000     0.87ms    0.22ms      4.0x
+Qwen3-1.7B                  8192      2.9e-07          1.000     2.26ms    0.26ms      8.6x
+Qwen3-1.7B                 16384      2.9e-07          1.000     4.59ms    0.41ms     11.2x
+Qwen3-1.7B                 32768      2.9e-07          1.000     9.87ms    0.70ms     14.1x
+Qwen3-8B / Llama-3-8B       4096      3.2e-07          1.000     2.07ms    0.24ms      8.6x
+Qwen3-8B / Llama-3-8B       8192      3.1e-07          1.000     4.19ms    0.36ms     11.7x
+Qwen3-8B / Llama-3-8B      16384      2.9e-07          1.000     8.44ms    0.61ms     13.9x
+Qwen3-8B / Llama-3-8B      32768      3.0e-07          1.000    18.75ms    1.11ms     16.9x
+
+max rel err: fused vs reference, relative to the largest score (bf16 inputs; expect ~1e-3 or below)
+top-k overlap: share of the same tokens chosen at the keep budget (expect >= 0.99)
