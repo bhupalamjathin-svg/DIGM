@@ -1,0 +1,10 @@
+torch
+vllm<0.34,>=0.30.0
+
+[benchmarks]
+datasets
+transformers
+
+[kvpress]
+kvpress>=0.5
+transformers

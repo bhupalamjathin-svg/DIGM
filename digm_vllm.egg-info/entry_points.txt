@@ -1,0 +1,2 @@
+[console_scripts]
+digm = digm.cli:main

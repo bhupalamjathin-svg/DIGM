@@ -21,4 +21,4 @@ from .runner import DIGMRunner, make_llm
 from .vllm_integration import DIGMvLLM
 
 __all__ = ["DIGMConfig", "DIGMRunner", "DIGMvLLM", "GovernorConfig", "make_llm"]
-__version__ = "0.4.0"
+__version__ = "0.4.1"

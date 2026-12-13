@@ -12,7 +12,7 @@ them.
   DIGMQ1Press  engine semantics (what the TensorRT-LLM integration does): one layer chooses for ALL layers.
   DIGMQ2Press  two scoring layers averaged (z-scores), one shared keep set; helped on speech models.
 
-Usage (needs `pip install kvpress`):
+Usage (needs kvpress: `pip install kvpress && pip install --no-deps digm-vllm`):
 
     from kvpress import KVPressTextGenerationPipeline   # or the "kv-press-text-generation" pipeline
     from digm.kvpress_presses import DIGMQ1Press

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "digm-vllm"
-version = "0.4.0"
-description = "Training-free KV-cache eviction inside vLLM (research prototype)"
+version = "0.4.1"
+description = "Training-free KV-cache eviction inside vLLM, plus DIGM-Q for Hugging Face models via kvpress (research prototype)"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
@@ -28,7 +28,6 @@ classifiers = [
 
 [project.optional-dependencies]
 benchmarks = ["datasets", "transformers"]
-kvpress = ["kvpress>=0.5", "transformers"]
 
 [project.scripts]
 digm = "digm.cli:main"

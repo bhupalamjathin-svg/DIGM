@@ -23,6 +23,11 @@ digm demo
 
 </td></tr></table>
 
+> **What's in 0.4:** **DIGM-Q** (the question-aware variant) is available for **Hugging Face models via kvpress**
+> (`digm/kvpress_presses.py`, see [below](#digm-q-for-hugging-face-models-kvpress)). The **vLLM integration** still uses
+> the original question-free DIGM selection; DIGM-Q inside vLLM is in progress. DIGM-Q inside TensorRT-LLM is being
+> proposed upstream (draft PR NVIDIA/TensorRT-LLM#23869).
+
 <p align="center">
 <a href="#about">About</a> ·
 <a href="#results">Results</a> ·
@@ -249,7 +254,7 @@ digm/                    the library
   selection.py           which tokens to keep: budgets, sinks, recency, question, per-head top-k
   compaction.py          copy kept K/V into the first slots of a request's own blocks
   vllm_integration.py    DIGMvLLM: block freeing, RoPE offset, preemption restore inside vLLM
-  kvpress_presses.py     DIGM-Q for Hugging Face models as kvpress presses (optional: pip install "digm-vllm[kvpress]")
+  kvpress_presses.py     DIGM-Q for Hugging Face models as kvpress presses (needs kvpress; see below)
 trtllm/                  DIGM-Q in TensorRT-LLM: prototype, LongBench/AIME/cost scripts, fused Triton kernel, results
 experiments/
   voice/                 DIGM on speech LLMs (Qwen2.5-Omni-3B, Ultravox): audio needle test and results
@@ -291,7 +296,7 @@ layer and keeps the same chunks in every layer and head. In our tests it matches
 layer instead of all of them (see `trtllm/README.md` and `experiments/`).
 
 ```python
-# pip install "digm-vllm[kvpress]"
+# pip install kvpress && pip install --no-deps digm-vllm     (--no-deps: skips installing vLLM, not needed here)
 from transformers import AutoModelForCausalLM, DynamicCache
 from digm.kvpress_presses import DIGMQ1Press, patch_kvpress_cache_position
 
