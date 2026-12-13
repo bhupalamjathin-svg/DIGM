@@ -138,6 +138,39 @@ class DIGMQ1Press(DIGMQPress):
         return keys, values
 
 
+@dataclass
+class DIGMQ2Press(DIGMQ1Press):
+    """Two-layer DIGM-Q: z-scored window-attention scores of `first_layer` and `score_layer` are averaged, the keep set
+    is chosen at `score_layer` and applied to every layer. Still ONE shared keep set; scoring cost ~2x DIGM-Q.
+    Found on the audio needle test (Ultravox 1B): layers at 3/8 and 5/8 depth + 10% recent matched SnapKV at 25%."""
+    first_layer: int = 4
+
+    def compress(self, module, hidden_states, keys, values, attentions, kwargs):
+        if self.compression_ratio == 0:
+            return keys, values
+        layer, n_layers = module.layer_idx, module.config.num_hidden_layers
+        if layer == self.first_layer:
+            self._s_first = self._sc(module, hidden_states, keys, kwargs)[:, 0]
+        if layer < self.score_layer:
+            return keys, values
+        if layer == self.score_layer:
+            s = (self._sc(module, hidden_states, keys, kwargs)[:, 0] + self._s_first) / 2
+            n_keep = max(int(s.shape[-1] * (1 - self.compression_ratio)), 1)
+            s[..., : self.n_sink] = float("inf")
+            if self.recent_frac > 0:
+                s[..., -max(int(n_keep * self.recent_frac), 1):] = float("inf")
+            self._idx = s.topk(n_keep, dim=-1).indices.sort(dim=-1).values
+        idx = self._idx
+        keys, values = self._take(keys, idx), self._take(values, idx)
+        if layer == n_layers - 1:
+            cache = kwargs["past_key_values"]
+            for i in range(self.score_layer):
+                cl = cache.layers[i]
+                cl.keys, cl.values = self._take(cl.keys, idx), self._take(cl.values, idx)
+            self._idx, self._s_first = None, None
+        return keys, values
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen/Qwen3-0.6B")

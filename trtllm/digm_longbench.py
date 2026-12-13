@@ -57,7 +57,7 @@ def main():
     from transformers import AutoConfig
     import evaluate as kv_eval
     from evaluate_registry import PRESS_REGISTRY
-    from digm_ablate_q import DIGMQ1Press, DIGMQPress
+    from digm_ablate_q import DIGMQ1Press, DIGMQ2Press, DIGMQPress
     from digm_kvpress_compare import DIGMPress
 
     nl = AutoConfig.from_pretrained(a.model).get_text_config().num_hidden_layers
@@ -66,6 +66,16 @@ def main():
     # digm_q1: the engine's semantics. One layer picks the keep set for every layer after a full prefill
     # (digm_q lets layers before the scoring layer pick their own tokens during prefill).
     PRESS_REGISTRY["digm_q1"] = DIGMQ1Press(score_layer=nl // 2, chunk=8, recent_frac=0.25)
+    # Window-128 variants (DIGM-Q+ add-on 1). Same settings as above except the query window; SnapKV gets the same
+    # window so the comparison is fair. Default window everywhere else stays 64.
+    from kvpress import SnapKVPress
+    PRESS_REGISTRY["digm_q_w128"] = DIGMQPress(score_layer=nl // 2, mix="query", chunk=8, recent_frac=0.25, window=128)
+    PRESS_REGISTRY["digm_q1_w128"] = DIGMQ1Press(score_layer=nl // 2, chunk=8, recent_frac=0.25, window=128)
+    PRESS_REGISTRY["snapkv_w128"] = SnapKVPress(window_size=128)
+    # Two-layer DIGM-Q from the audio test: layers at 3/8 and 5/8 of depth, 10% pinned recent (vs 25%).
+    PRESS_REGISTRY["digm_q1_r10"] = DIGMQ1Press(score_layer=nl // 2, chunk=8, recent_frac=0.10)
+    PRESS_REGISTRY["digm_q2"] = DIGMQ2Press(first_layer=round(3 * nl / 8), score_layer=round(5 * nl / 8), chunk=8,
+                                            recent_frac=0.10)
     print(f"[longbench] {a.model}: {nl} layers; digm_norm layer {nl // 4}, digm_q layer {nl // 2}; "
           f"tasks {a.tasks}; fraction {a.fraction}; max context {a.max_context}", flush=True)
 

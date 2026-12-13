@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "digm-vllm"
-version = "0.3.0"
+version = "0.4.0"
 description = "Training-free KV-cache eviction inside vLLM (research prototype)"
 readme = "README.md"
 license = "Apache-2.0"
@@ -18,7 +18,7 @@ dependencies = [
     "torch",
     "vllm>=0.30.0,<0.34",
 ]
-keywords = ["vllm", "kv-cache", "llm-inference", "llm-serving", "kv-cache-compression"]
+keywords = ["vllm", "kvpress", "kv-cache", "llm-inference", "llm-serving", "kv-cache-compression"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
@@ -28,6 +28,7 @@ classifiers = [
 
 [project.optional-dependencies]
 benchmarks = ["datasets", "transformers"]
+kvpress = ["kvpress>=0.5", "transformers"]
 
 [project.scripts]
 digm = "digm.cli:main"

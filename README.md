@@ -249,11 +249,17 @@ digm/                    the library
   selection.py           which tokens to keep: budgets, sinks, recency, question, per-head top-k
   compaction.py          copy kept K/V into the first slots of a request's own blocks
   vllm_integration.py    DIGMvLLM: block freeing, RoPE offset, preemption restore inside vLLM
+  kvpress_presses.py     DIGM-Q for Hugging Face models as kvpress presses (optional: pip install "digm-vllm[kvpress]")
+trtllm/                  DIGM-Q in TensorRT-LLM: prototype, LongBench/AIME/cost scripts, fused Triton kernel, results
+experiments/
+  voice/                 DIGM on speech LLMs (Qwen2.5-Omni-3B, Ultravox): audio needle test and results
+  diagnosis/             what DIGM-Q loses on multi-document QA, and whether restoring it helps
 benchmarks/
   stage1.py              correctness + RULER accuracy (identity / permutation checks)
   throughput.py          many requests at once: Full KV vs DIGM
 tests/
   test_cpu_equivalence.py   no GPU needed: library == paper script on random KV
+  test_kvpress_presses.py   no GPU needed: DIGM-Q presses keep one shared keep set of the requested size
   run_equivalence.sh        on a GPU: library and paper script give identical stage-1 results
 paper_artifact/
   digm_vllm_v18.py       the exact script behind the paper's numbers (kept unchanged)
@@ -278,6 +284,29 @@ digm = DIGMvLLM(llm, DIGMConfig(keep=0.25, sel="head:cos"), num_kv_heads=8, head
 #   digm.evict(rid, keep, n)                 # frees ~75% of its KV blocks back to vLLM
 ```
 
+### DIGM-Q for Hugging Face models (kvpress)
+
+DIGM-Q is the question-aware variant: it scores the prompt with the attention of its last 64 queries at one middle
+layer and keeps the same chunks in every layer and head. In our tests it matches SnapKV's accuracy while scoring one
+layer instead of all of them (see `trtllm/README.md` and `experiments/`).
+
+```python
+# pip install "digm-vllm[kvpress]"
+from transformers import AutoModelForCausalLM, DynamicCache
+from digm.kvpress_presses import DIGMQ1Press, patch_kvpress_cache_position
+
+patch_kvpress_cache_position()          # needed with recent transformers; harmless otherwise
+model = AutoModelForCausalLM.from_pretrained("Qwen/Qwen3-1.7B", dtype="bfloat16", device_map="cuda")
+press = DIGMQ1Press(compression_ratio=0.75, score_layer=model.config.num_hidden_layers // 2)  # keep 25%
+cache = DynamicCache()
+with press(model):
+    model(input_ids=prompt_ids, past_key_values=cache)   # the prompt's cache is compressed during prefill
+# decode as usual from `cache` (continue position ids from the original prompt length)
+```
+
+`DIGMQ2Press` scores two layers (3/8 and 5/8 of the depth) and helped on speech models; `DIGMQPress(mix="norm")` is
+the original question-agnostic key-norm DIGM.
+
 ## Try it on your hardware
 
 DIGM has only been tested on models up to 8B, on single 8 GB and 16 GB GPUs. Results on anything else are welcome, good or bad:
@@ -299,6 +328,7 @@ Run the quick check and the "any GPU" serving command, then open an issue using 
 
 - Move the remaining benchmarks and the governor into the library.
 - A vLLM plugin built on vLLM's block-eviction API (PR #53871).
+- DIGM-Q inside TensorRT-LLM's KV-cache compression framework (issue NVIDIA/TensorRT-LLM#23162; first PR #23869, draft).
 - Larger models and multi-GPU.
 
 ## Contributing

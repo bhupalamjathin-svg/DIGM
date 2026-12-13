@@ -130,3 +130,21 @@ Apache-2.0, like the rest of this repository. DIGM is covered by Indian patent a
 grant. Authors: Sai Jathin Bhupalam and Dr. Naveen N C (Ramaiah Institute of Technology, Bengaluru).
 
 An AI assistant (Claude) helped write this code. The authors ran every experiment and checked the results.
+
+## Lab RTX 4080, December 12 2026: query window and two-layer scoring (LongBench dev tasks, keep 25%)
+
+narrativeqa, samsum, passage_count, repobench-p, 20% sample, question in the prompt. Runners: `run_lab_w128.sh`,
+`run_lab_q2.sh`.
+
+| Method | Qwen3-1.7B | Qwen3-4B |
+|---|---|---|
+| Full cache | 20.8 | 23.9 |
+| DIGM-Q, engine version (`digm_q1`) | 21.0 | 24.7 |
+| DIGM-Q, 128-query window | 20.5 | 24.4 |
+| DIGM-Q, 10% recent | 20.8 | 24.6 |
+| Two-layer DIGM-Q (`digm_q2`) | 20.3 | 24.4 |
+| SnapKV | 20.7 | 24.6 |
+| SnapKV, 128-query window | 21.0 | 24.1 |
+
+A 128-query window moves each method by under a point, up or down, so the default stays 64. Two-layer scoring is
+neutral on text (it helped on speech models, see `../experiments/voice`). The engine version stays the default.
