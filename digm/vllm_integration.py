@@ -46,6 +46,12 @@ class DIGMvLLM:
         self.runner = core.model_executor.driver_worker.worker.model_runner
         self.sched = core.scheduler
         self.kvm = self.sched.kv_cache_manager
+        if getattr(self.kvm, "enable_caching", False):
+            # Compaction changes which tokens a request's blocks hold, but the request keeps its original block
+            # hashes. With prefix caching on, a later block could be cached under an earlier position's hash and
+            # be reused by an unrelated prompt (see vLLM PR #53871 review). Refuse instead of risking wrong reuse.
+            raise ValueError("DIGM evicts tokens from live requests and needs enable_prefix_caching=False; "
+                             "create the LLM with digm.runner.make_llm(...) or pass enable_prefix_caching=False.")
         self.mgr = self.kvm.coordinator.single_type_managers[0]
         self.pool = self.kvm.block_pool
         self.kv = self.runner.kv_caches
