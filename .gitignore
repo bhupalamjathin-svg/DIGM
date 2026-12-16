@@ -3,3 +3,6 @@ __pycache__/
 logs/
 .venv/
 vllm_env/
+dist/
+*.egg-info/
+build/
